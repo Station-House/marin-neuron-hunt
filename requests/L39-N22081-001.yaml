@@ -1,0 +1,57 @@
+# Strict near-miss set, per the design decision: a fire above the threshold on any
+# should_not_fire prompt (including hyphenated compounds) refutes the phrase-only
+# framing and would rewrite the explanation as a general "far" encoder.
+type: activation-test
+neuron: L39-N22081
+side: "+"
+hypothesis: >-
+  The positive side fires above its atlas q99 threshold on " far" in "as far
+  as" (previous token "as"/"As", next token "as"), and stays at or below the
+  threshold on other uses of " far": plain distance and comparative uses,
+  "so far" and "far enough" collocations, "as far" broken mid-phrase, and
+  hyphenated compounds.
+should_fire:
+  - "For now, as[[ far]] as I know, the meeting is still on."
+  - "The shortcut is safe, as[[ far]] as the locals told us."
+  - "Beyond the hills, as[[ far]] as the eye can see, the fields are flat."
+  - "It worked, as[[ far]] as anyone could tell."
+  - "By then, as[[ far]] as her family knew, she was still in Portland."
+  - "The rules apply here, as[[ far]] as the new hires are concerned."
+  - "After the loss, as[[ far]] as the coach was concerned, the season was over."
+  - "The repairs went fine, as[[ far]] as I could see."
+  - "Under the deal, as[[ far]] as the treaty goes, both sides keep their fleets."
+  - "In cooking, as[[ far]] as the recipe matters, the order of steps is key."
+  - "Nothing went wrong, as[[ far]] as the pilot reported."
+  - "Until the sale, as[[ far]] as the neighbors knew, the house was empty."
+  - "The budget holds, as[[ far]] as this quarter goes."
+  - "On paper, as[[ far]] as the students knew, the quiz was optional."
+  - "His memory is fine, as[[ far]] as the doctors can tell."
+  - "In the end, as[[ far]] as the record shows, no one filed a complaint."
+  - "Past the lake, as[[ far]] as the map goes, the trail ends at the ridge."
+  - "The runway stretches as[[ far]] as the coast before it turns inland."
+  - "Legally, as[[ far]] as the contract reads, the deadline is firm."
+  - "Among the papers, as[[ far]] as the archive shows, the letter survived."
+should_not_fire:
+  - "The station is [[far]] from the harbor."
+  - "They hiked [[far]] into the hills before noon."
+  - "The nearest clinic is [[far]] away in the valley."
+  - "We walked [[far]] past the old mill."
+  - "Her new school is [[far]] across town."
+  - "The echo carried [[far]] down the canyon."
+  - "The repairs have gone smoothly so[[ far]] this week."
+  - "Sales are up so[[ far]] this month."
+  - "The negotiations have progressed [[far]] enough to schedule a vote."
+  - "Prices have fallen [[far]] below last year's level."
+  - "That remark went [[far]] beyond a joke."
+  - "This is [[far]] better than the first draft."
+  - "Records show that as[[ far]] back as the 1990s, the mill employed half the town."
+  - "From here, go as[[ far]] north as the bridge, then turn inland."
+  - "He read as[[ far]] into the report as the charts allowed."
+  - "Their influence spread [[far]] and wide."
+  - "The light shone [[far]] out to sea."
+  - "The research is [[far]]-reaching in its implications."
+threshold: atlas-q99
+by:
+  github: Vivian0108
+  method: agent
+  model: "GLM-5.3 Flash Free (OpenCode)"

@@ -5,16 +5,17 @@ Using them is optional: an explanation or analysis is judged on its evidence, no
 
 | Tool | What it does | Runs on | Start here |
 |---|---|---|---|
-| [concept-geometry](concept-geometry/) | Measures how a model lays out a family of related concepts (for example emotions): whether one shared direction detects a member it never saw, whether related members sit close together on a map, and whether position on the shared direction tracks intensity. Every number comes with layer-0 and bag-of-words baselines. | Recording activations: Apple-silicon Mac, MLX models. Analysis: anywhere (numpy). **Not Marin 32B yet.** | [README](concept-geometry/README.md), then its worked example |
+| [concept-geometry](concept-geometry/) | Measures how a model lays out any family of related concepts you have labelled text for: whether one shared direction detects a member it never saw, whether related members sit close together on a map, and whether position on the shared direction tracks intensity. Every number comes with layer-0 and bag-of-words baselines. | Recording activations: Apple-silicon Mac, MLX models. Analysis: anywhere (numpy). **Not Marin 32B yet.** | [README](concept-geometry/README.md), then the [emotions example](concept-geometry/examples/emotions/) |
 
 ## What concept-geometry contains
 
 | Part | Files |
 |---|---|
+| Record activations for any labelled text | `scripts/extract.py` |
+| Analyse any family and write a report | `scripts/analyze.py` |
+| Worked example (13 emotions, public data) | `examples/emotions/` |
 | Analysis library | `src/concept_geometry/`: `shared_axis`, `family_map`, `magnitude`, `specialists`, `directions`, `baselines`, `stats`, `sink`, `synthetic` |
 | Recording and steering (MLX) | `src/concept_geometry/instrument/`: `mlx_capture`, `mlx_moe` |
-| Scripts | `scripts/build_d2_goemotions.py` (dataset), `scripts/extract.py` (record activations), `scripts/analyze_m1.py` (emotion analysis and report) |
-| Reference data | `data/m1/r1_warriner.json` |
 | Method | `docs/METHOD.md` |
 | Tests | `tests/` (run with `uv run pytest -q`) |
 

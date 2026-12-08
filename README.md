@@ -157,6 +157,7 @@ examples/                                       filled-in format examples (don't
 schema/                                         JSON Schemas for the above
 scripts/validate.py                             the check CI runs on every PR
 scripts/check_design.py                         the design check CI runs on request PRs
+tools/                                          optional toolkits for investigations (listed in tools/README.md)
 ```
 
 Run the check locally: `pip install pyyaml jsonschema && python scripts/validate.py`.

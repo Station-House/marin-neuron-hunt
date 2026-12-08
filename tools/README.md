@@ -13,7 +13,7 @@ Using them is optional: an explanation or analysis is judged on its evidence, no
 |---|---|
 | Record activations for any labelled text | `scripts/extract.py` |
 | Analyse any family and write a report | `scripts/analyze.py` |
-| Worked example (13 emotions, public data) | `examples/emotions/` |
+| Worked example (13 emotions, public data), with a finished reference run | `examples/emotions/` |
 | Analysis library | `src/concept_geometry/`: `shared_axis`, `family_map`, `magnitude`, `specialists`, `directions`, `baselines`, `stats`, `sink`, `synthetic` |
 | Recording and steering (MLX) | `src/concept_geometry/instrument/`: `mlx_capture`, `mlx_moe` |
 | Method | `docs/METHOD.md` |

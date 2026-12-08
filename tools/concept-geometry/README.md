@@ -108,7 +108,9 @@ Without `--extra mlx` you get the analysis only (numpy), which runs on any machi
 ## A worked example
 
 [examples/emotions](examples/emotions/) runs the three steps on 13 emotions from a public dataset, with two
-reference graphs, in about 10 minutes.
+reference graphs, in about 10 minutes. It includes the finished report of a reference run
+([reference-run/report.md](examples/emotions/reference-run/report.md)), so you can see what the tool produces before
+you run anything, and check your own run against it.
 
 ## What is here
 
@@ -116,7 +118,7 @@ reference graphs, in about 10 minutes.
 |---|---|
 | `scripts/extract.py` | step 2: record activations for any `units.jsonl` |
 | `scripts/analyze.py` | step 3: the analysis and report for any family |
-| `examples/emotions/` | a worked example: dataset builder, reference graph, commands and expected numbers |
+| `examples/emotions/` | a worked example: a finished reference run, the dataset builder, two reference graphs and the commands |
 | `src/concept_geometry/shared_axis.py` | leave-one-member-out family axis, scored against each background class, with an in-distribution ceiling |
 | `src/concept_geometry/family_map.py` | member map against the family mean, bootstrap intervals by source, community stability, comparison with a reference graph (RSA) |
 | `src/concept_geometry/magnitude.py` | intensity within each held-out member; supervised and random-direction references; rater agreement; member-specific magnitude |

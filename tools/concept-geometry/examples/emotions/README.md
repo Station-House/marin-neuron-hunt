@@ -1,48 +1,26 @@
 # Worked example: the emotion family
 
-The three steps of the [tool README](../../README.md) on 13 emotions, with two reference graphs. About 10 minutes on a
-17 GB Apple-silicon Mac, most of it downloads. Run the commands from `tools/concept-geometry`.
+The three steps of the [tool README](../../README.md) on 13 emotions, with two reference graphs.
 
 The family: affection, amusement, anger, anxiety, awe, disgust, fear, gratitude, joy, pride, sadness, shame, surprise.
-The in-domain control: neutral comments.
+The in-domain control: neutral comments. The text: 5,218 Reddit comments from GoEmotions (Apache-2.0), labelled by
+human annotators. The source (`doc`) of a comment is its Reddit thread.
 
-## 1. Build `units.jsonl`
+## What is in this folder
 
-5,218 Reddit comments from GoEmotions (Apache-2.0), labelled by human annotators. The source (`doc`) of a comment is
-its Reddit thread.
+| File | What |
+|---|---|
+| `reference-run/report.md` | the finished report of one run (Qwen3.5-0.8B), including a table of every layer. **Read this first to see what the tool produces.** |
+| `reference-run/summary.json` | every number behind that report: per member, per layer, the map's similarity matrix |
+| `reference-run/manifest.json` | how the activations were recorded: model, number of texts, the data's hash, the exactness check |
+| `build_d2_goemotions.py` | builds `units.jsonl` and the R2 graph from GoEmotions |
+| `r1_warriner.json` | reference graph R1 |
+| `r2_cooccurrence.json` | reference graph R2 |
 
-```bash
-uv run --with huggingface_hub hf download google-research-datasets/go_emotions --repo-type dataset \
-    --revision add492243ff905527e67aeb8b80c082af02207c3 --local-dir runs/emotions/go_emotions
-uv run --with pyarrow python examples/emotions/build_d2_goemotions.py --src runs/emotions/go_emotions --out runs/emotions
-```
+The comments themselves and the recorded activations are not in git: the activations are 256 MB. Steps 1 and 2 below
+recreate both.
 
-This also writes the second reference graph, `runs/emotions/r2_cooccurrence.json`.
-
-## 2. Record activations
-
-```bash
-uv run python scripts/extract.py --model mlx-community/Qwen3.5-0.8B-MLX-bf16 --data runs/emotions/units.jsonl \
-    --out runs/emotions/extract --prefix bos --sink-check 200
-```
-
-In `runs/emotions/extract/manifest.json`, `n_units` should be 5218 and `data_sha256` should be
-`0df82e8d866b526b4533e87ea54a63353fc2180ce8be0893bc8fa889cb0f6b74`.
-
-## 3. Analyse
-
-The model has 24 layers, so the middle layer is 12.
-
-```bash
-uv run python scripts/analyze.py --run runs/emotions/extract --units runs/emotions/units.jsonl \
-    --background neutral --layer 12 \
-    --ref R1=examples/emotions/r1_warriner.json R2=runs/emotions/r2_cooccurrence.json \
-    --out runs/emotions/analysis
-```
-
-## What you should see
-
-`runs/emotions/analysis/report.md`:
+## The reference run
 
 | | layer 12 | layer 0 | bag-of-words |
 |---|---|---|---|
@@ -60,9 +38,46 @@ as well. The map is where the model adds most: it matches both reference graphs 
 
 There are no magnitude rows, because this dataset has no intensity ratings.
 
+## Run it yourself
+
+About 10 minutes on a 17 GB Apple-silicon Mac, most of it downloads. Run the commands from `tools/concept-geometry`.
+With the model below you should get the reference run's numbers exactly. With another model, the reference run is
+what to compare with.
+
+### 1. Build `units.jsonl`
+
+```bash
+uv run --with huggingface_hub hf download google-research-datasets/go_emotions --repo-type dataset \
+    --revision add492243ff905527e67aeb8b80c082af02207c3 --local-dir runs/emotions/go_emotions
+uv run --with pyarrow python examples/emotions/build_d2_goemotions.py --src runs/emotions/go_emotions --out runs/emotions
+```
+
+### 2. Record activations
+
+```bash
+uv run python scripts/extract.py --model mlx-community/Qwen3.5-0.8B-MLX-bf16 --data runs/emotions/units.jsonl \
+    --out runs/emotions/extract --prefix bos --sink-check 200
+```
+
+In `runs/emotions/extract/manifest.json`, `n_units` should be 5218 and `data_sha256` should be
+`0df82e8d866b526b4533e87ea54a63353fc2180ce8be0893bc8fa889cb0f6b74`, as in `reference-run/manifest.json`.
+
+### 3. Analyse
+
+The model has 24 layers, so the middle layer is 12. `--sweep` adds the table of every layer.
+
+```bash
+uv run python scripts/analyze.py --run runs/emotions/extract --units runs/emotions/units.jsonl \
+    --background neutral --layer 12 --sweep \
+    --ref R1=examples/emotions/r1_warriner.json R2=examples/emotions/r2_cooccurrence.json \
+    --out runs/emotions/analysis
+```
+
+Compare `runs/emotions/analysis/report.md` with `reference-run/report.md`.
+
 ## The reference graphs
 
 - **R1** (`r1_warriner.json`): how similar two emotions are in people's ratings of the emotion words for pleasantness
   and arousal (Warriner, Kuperman & Brysbaert, 2013). It covers 14 emotions; the 13 in this dataset are used.
-- **R2** (built in step 1): how often annotators gave two emotion labels to the same comment, counted on comments that
-  are not analysis units.
+- **R2** (`r2_cooccurrence.json`): how often annotators gave two emotion labels to the same comment, counted on
+  comments that are not analysis units. Step 1 rebuilds it.

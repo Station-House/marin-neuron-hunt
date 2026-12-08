@@ -110,7 +110,8 @@ Without `--extra mlx` you get the analysis only (numpy), which runs on any machi
 [examples/emotions](examples/emotions/) runs the three steps on 13 emotions from a public dataset, with two
 reference graphs, in about 10 minutes. It includes the finished report of a reference run
 ([reference-run/report.md](examples/emotions/reference-run/report.md)), so you can see what the tool produces before
-you run anything, and check your own run against it.
+you run anything, and check your own run against it. Its comments and recorded activations are in a public Hugging
+Face bucket, so you can also try the analysis step on any machine without a Mac or a model.
 
 ## What is here
 

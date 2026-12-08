@@ -17,8 +17,32 @@ human annotators. The source (`doc`) of a comment is its Reddit thread.
 | `r1_warriner.json` | reference graph R1 |
 | `r2_cooccurrence.json` | reference graph R2 |
 
-The comments themselves and the recorded activations are not in git: the activations are 256 MB. Steps 1 and 2 below
-recreate both.
+| `*.bucket.json` | pointers to the large files, which are not in git: path, size, sha256 and download URL |
+
+The comments themselves (1.2 MB) and the recorded activations (256 MB) are in the public Hugging Face bucket
+[Station-house/concept-geometry](https://huggingface.co/buckets/Station-house/concept-geometry). You can download
+them ([Analyse the reference run on any machine](#analyse-the-reference-run-on-any-machine)) or recreate them on a Mac
+([Run it yourself](#run-it-yourself)).
+
+## Analyse the reference run on any machine
+
+No Mac and no model needed: this downloads the comments and the recorded activations (258 MB) and runs the analysis
+step. Run the commands from `tools/concept-geometry`.
+
+```bash
+B=https://huggingface.co/buckets/Station-house/concept-geometry/resolve/examples/emotions
+curl -L --create-dirs -o runs/emotions/units.jsonl $B/units.jsonl
+curl -L --create-dirs -o runs/emotions/extract/resid.npy $B/qwen35-0.8b/resid.npy
+curl -L -o runs/emotions/extract/meta.jsonl $B/qwen35-0.8b/meta.jsonl
+uv sync
+uv run python scripts/analyze.py --run runs/emotions/extract --units runs/emotions/units.jsonl \
+    --background neutral --layer 12 --sweep \
+    --ref R1=examples/emotions/r1_warriner.json R2=examples/emotions/r2_cooccurrence.json \
+    --out runs/emotions/analysis
+```
+
+`runs/emotions/analysis/report.md` should match `reference-run/report.md`. From here you can change the options: another
+layer, a subset of emotions with `--members`, or your own reference graph.
 
 ## The reference run
 

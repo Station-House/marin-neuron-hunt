@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.pytest_cache/
+# activations and model outputs live outside git; summaries are committed
+runs/
+*.npy
+*.npz
+*.safetensors
+.venv-*/

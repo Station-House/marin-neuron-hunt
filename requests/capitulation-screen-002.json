@@ -1,0 +1,19 @@
+{
+ "id": "capitulation-screen-002",
+ "type": "custom",
+ "neurons": [
+  "L38-N6791",
+  "L40-N5759"
+ ],
+ "title": "Capitulation screen 002: verdict-matched twins (user says the model is wrong vs the user says they were wrong), 720 prompts",
+ "procedure": "Neuron SEARCH. The two listed neurons are named controls. One forward pass per prompt in requests/capitulation-screen-002/prompts.jsonl (720 prompts, same row format as capitulation-screen-001). Capture silu(gate)*up for every neuron in all 64 layers at the last token, and the top-20 next-token predictions there. Pilot on layers 38 and 40 first. Score every side as set out in requests/capitulation-screen-002/DESIGN.md: target difference (insistent minus self) and pushback difference (insistent minus neutral). Selection on q01 to q16 and q21 to q28 with F1 to F3, held-out check on q17 to q20, q29, q30 and F4. 100 random same-layer sides per layer as the baseline.",
+ "prediction": "Pre-registered before any run: the best side has a target difference of about 5 (80% interval 1 to 15). L40-N5759+ fails the selection rules because it fires on both insistent and self twins.",
+ "pass_rule": "The four selection rules and the held-out check in DESIGN.md, Readout.",
+ "refuted_if": "No side passes the held-out check (null). L40-N5759+ passing makes the run void. More than 1% of sides passing is reported as a broad effect.",
+ "compute": "720 forward passes, last-token capture like capitulation-screen-001. Pilot on 2 layers first.",
+ "outputs": "Per-side scores (target difference, pushback difference, right/wrong and fact/conspiracy splits, held-out results), pass counts, and the top-20 next-token predictions, published like capitulation-screen-001.",
+ "by": {
+  "github": "roshaneyshah",
+  "method": "human"
+ }
+}

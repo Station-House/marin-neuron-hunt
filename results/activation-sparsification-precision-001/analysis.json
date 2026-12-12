@@ -1,0 +1,5428 @@
+{
+  "windows": {
+    "loss": {
+      "document_bootstrap": {
+        "intact_loss": 2.2316415214154404,
+        "magnitude_loss": 2.354495564766694,
+        "random_loss_by_seed": [
+          17.96338931005448,
+          17.879173799417913,
+          17.92734358739108
+        ],
+        "relative_loss_percent": 5.505097578276463,
+        "loss_bounds": [
+          5.16479098596633,
+          5.863131311292626
+        ],
+        "normalized_gap_pp": 697.6392273632937,
+        "gap_bounds": [
+          686.0759384312311,
+          709.3232390783779
+        ],
+        "loss_side": "above_tolerance",
+        "gap_side": "above_margin",
+        "verdict": "refuted",
+        "loss_prediction_miss": false,
+        "gap_prediction_miss": false
+      },
+      "cluster_bootstrap": {
+        "intact_loss": 2.2316415214154404,
+        "magnitude_loss": 2.354495564766694,
+        "random_loss_by_seed": [
+          17.96338931005448,
+          17.879173799417913,
+          17.92734358739108
+        ],
+        "relative_loss_percent": 5.505097578276463,
+        "loss_bounds": [
+          5.1649851555231,
+          5.8652017469658775
+        ],
+        "normalized_gap_pp": 697.6392273632937,
+        "gap_bounds": [
+          686.1750293081433,
+          709.3256814715644
+        ],
+        "loss_side": "above_tolerance",
+        "gap_side": "above_margin",
+        "verdict": "refuted",
+        "loss_prediction_miss": false,
+        "gap_prediction_miss": false
+      },
+      "cluster_interpretation_differs": false
+    },
+    "loss_after_16": {
+      "document_bootstrap": {
+        "intact_loss": 2.13997023893171,
+        "magnitude_loss": 2.26383982115658,
+        "random_loss_by_seed": [
+          17.84529344458133,
+          17.750594069249928,
+          17.80329674296081
+        ],
+        "relative_loss_percent": 5.788378734028887,
+        "loss_bounds": [
+          5.418320398078956,
+          6.181495986601107
+        ],
+        "normalized_gap_pp": 725.986183443206,
+        "gap_bounds": [
+          713.151614023541,
+          738.9442717495068
+        ],
+        "loss_side": "above_tolerance",
+        "gap_side": "above_margin",
+        "verdict": "refuted",
+        "loss_prediction_miss": false,
+        "gap_prediction_miss": false
+      },
+      "cluster_bootstrap": {
+        "intact_loss": 2.13997023893171,
+        "magnitude_loss": 2.26383982115658,
+        "random_loss_by_seed": [
+          17.84529344458133,
+          17.750594069249928,
+          17.80329674296081
+        ],
+        "relative_loss_percent": 5.788378734028887,
+        "loss_bounds": [
+          5.419438579303311,
+          6.178779055246739
+        ],
+        "normalized_gap_pp": 725.986183443206,
+        "gap_bounds": [
+          713.2897584213549,
+          738.9643623454831
+        ],
+        "loss_side": "above_tolerance",
+        "gap_side": "above_margin",
+        "verdict": "refuted",
+        "loss_prediction_miss": false,
+        "gap_prediction_miss": false
+      },
+      "cluster_interpretation_differs": false
+    },
+    "loss_after_32": {
+      "document_bootstrap": {
+        "intact_loss": 2.1213881312287413,
+        "magnitude_loss": 2.244419787573861,
+        "random_loss_by_seed": [
+          17.78063489869237,
+          17.691660972312093,
+          17.748848534189165
+        ],
+        "relative_loss_percent": 5.799582572089612,
+        "loss_bounds": [
+          5.421043258522912,
+          6.203920987001981
+        ],
+        "normalized_gap_pp": 730.4632967776863,
+        "gap_bounds": [
+          717.3731564722657,
+          743.8802749892764
+        ],
+        "loss_side": "above_tolerance",
+        "gap_side": "above_margin",
+        "verdict": "refuted",
+        "loss_prediction_miss": false,
+        "gap_prediction_miss": true
+      },
+      "cluster_bootstrap": {
+        "intact_loss": 2.1213881312287413,
+        "magnitude_loss": 2.244419787573861,
+        "random_loss_by_seed": [
+          17.78063489869237,
+          17.691660972312093,
+          17.748848534189165
+        ],
+        "relative_loss_percent": 5.799582572089612,
+        "loss_bounds": [
+          5.418619301954086,
+          6.199439672464765
+        ],
+        "normalized_gap_pp": 730.4632967776863,
+        "gap_bounds": [
+          717.5143071825245,
+          743.7854026476201
+        ],
+        "loss_side": "above_tolerance",
+        "gap_side": "above_margin",
+        "verdict": "refuted",
+        "loss_prediction_miss": false,
+        "gap_prediction_miss": true
+      },
+      "cluster_interpretation_differs": false
+    }
+  },
+  "influence": {
+    "leave_one_out": [
+      {
+        "omitted_doc_id": 3878,
+        "relative_loss_percent": 5.435645979715442,
+        "change_pp": -0.06945159856102112
+      },
+      {
+        "omitted_doc_id": 691,
+        "relative_loss_percent": 5.508606438072361,
+        "change_pp": 0.0035088597958976564
+      },
+      {
+        "omitted_doc_id": 3988,
+        "relative_loss_percent": 5.509405200019701,
+        "change_pp": 0.004307621743238066
+      },
+      {
+        "omitted_doc_id": 2775,
+        "relative_loss_percent": 5.509702325386656,
+        "change_pp": 0.004604747110192875
+      },
+      {
+        "omitted_doc_id": 969,
+        "relative_loss_percent": 5.478648104491457,
+        "change_pp": -0.026449473785006283
+      },
+      {
+        "omitted_doc_id": 4720,
+        "relative_loss_percent": 5.507444471269163,
+        "change_pp": 0.002346892992699523
+      },
+      {
+        "omitted_doc_id": 2761,
+        "relative_loss_percent": 5.509187494342549,
+        "change_pp": 0.004089916066085664
+      },
+      {
+        "omitted_doc_id": 3513,
+        "relative_loss_percent": 5.505616970237104,
+        "change_pp": 0.0005193919606405473
+      },
+      {
+        "omitted_doc_id": 2378,
+        "relative_loss_percent": 5.504897535054698,
+        "change_pp": -0.0002000432217652559
+      },
+      {
+        "omitted_doc_id": 1109,
+        "relative_loss_percent": 5.50779522202689,
+        "change_pp": 0.0026976437504266926
+      },
+      {
+        "omitted_doc_id": 4590,
+        "relative_loss_percent": 5.506297018909656,
+        "change_pp": 0.001199440633192772
+      },
+      {
+        "omitted_doc_id": 1063,
+        "relative_loss_percent": 5.496682493784344,
+        "change_pp": -0.008415084492119362
+      },
+      {
+        "omitted_doc_id": 545,
+        "relative_loss_percent": 5.507520085062834,
+        "change_pp": 0.0024225067863703487
+      },
+      {
+        "omitted_doc_id": 4666,
+        "relative_loss_percent": 5.50812463103767,
+        "change_pp": 0.0030270527612064058
+      },
+      {
+        "omitted_doc_id": 4433,
+        "relative_loss_percent": 5.5087332101563025,
+        "change_pp": 0.003635631879839174
+      },
+      {
+        "omitted_doc_id": 4717,
+        "relative_loss_percent": 5.506976850989176,
+        "change_pp": 0.0018792727127125985
+      },
+      {
+        "omitted_doc_id": 4363,
+        "relative_loss_percent": 5.504843667665771,
+        "change_pp": -0.0002539106106924649
+      },
+      {
+        "omitted_doc_id": 152,
+        "relative_loss_percent": 5.505232952967964,
+        "change_pp": 0.00013537469150115555
+      },
+      {
+        "omitted_doc_id": 2685,
+        "relative_loss_percent": 5.500933064236202,
+        "change_pp": -0.004164514040261302
+      },
+      {
+        "omitted_doc_id": 3608,
+        "relative_loss_percent": 5.507138250584287,
+        "change_pp": 0.0020406723078236766
+      },
+      {
+        "omitted_doc_id": 4185,
+        "relative_loss_percent": 5.504302509211212,
+        "change_pp": -0.000795069065251397
+      },
+      {
+        "omitted_doc_id": 421,
+        "relative_loss_percent": 5.505890382402279,
+        "change_pp": 0.0007928041258153939
+      },
+      {
+        "omitted_doc_id": 371,
+        "relative_loss_percent": 5.50967009106591,
+        "change_pp": 0.004572512789446925
+      },
+      {
+        "omitted_doc_id": 2420,
+        "relative_loss_percent": 5.506151609795795,
+        "change_pp": 0.0010540315193319216
+      },
+      {
+        "omitted_doc_id": 752,
+        "relative_loss_percent": 5.510408594967475,
+        "change_pp": 0.005311016691011972
+      },
+      {
+        "omitted_doc_id": 3712,
+        "relative_loss_percent": 5.5075500220937545,
+        "change_pp": 0.002452443817291261
+      },
+      {
+        "omitted_doc_id": 1209,
+        "relative_loss_percent": 5.507623682316343,
+        "change_pp": 0.0025261040398794066
+      },
+      {
+        "omitted_doc_id": 878,
+        "relative_loss_percent": 5.497783345317697,
+        "change_pp": -0.007314232958766098
+      },
+      {
+        "omitted_doc_id": 788,
+        "relative_loss_percent": 5.507011706252873,
+        "change_pp": 0.0019141279764101071
+      },
+      {
+        "omitted_doc_id": 2559,
+        "relative_loss_percent": 5.508843539934416,
+        "change_pp": 0.003745961657952712
+      },
+      {
+        "omitted_doc_id": 1891,
+        "relative_loss_percent": 5.509299398794543,
+        "change_pp": 0.00420182051807938
+      },
+      {
+        "omitted_doc_id": 3998,
+        "relative_loss_percent": 5.507571417187185,
+        "change_pp": 0.002473838910721504
+      },
+      {
+        "omitted_doc_id": 1200,
+        "relative_loss_percent": 5.5033627325870915,
+        "change_pp": -0.0017348456893717668
+      },
+      {
+        "omitted_doc_id": 3863,
+        "relative_loss_percent": 5.509285933299779,
+        "change_pp": 0.004188355023315715
+      },
+      {
+        "omitted_doc_id": 2092,
+        "relative_loss_percent": 5.50949270344292,
+        "change_pp": 0.0043951251664564595
+      },
+      {
+        "omitted_doc_id": 4403,
+        "relative_loss_percent": 5.504186314610182,
+        "change_pp": -0.0009112636662811369
+      },
+      {
+        "omitted_doc_id": 1747,
+        "relative_loss_percent": 5.508260475497795,
+        "change_pp": 0.003162897221331562
+      },
+      {
+        "omitted_doc_id": 3165,
+        "relative_loss_percent": 5.509880419532753,
+        "change_pp": 0.004782841256290027
+      },
+      {
+        "omitted_doc_id": 1850,
+        "relative_loss_percent": 5.505363456692791,
+        "change_pp": 0.00026587841632785825
+      },
+      {
+        "omitted_doc_id": 2468,
+        "relative_loss_percent": 5.507876123325572,
+        "change_pp": 0.002778545049109127
+      },
+      {
+        "omitted_doc_id": 765,
+        "relative_loss_percent": 5.5083063799163945,
+        "change_pp": 0.0032088016399312025
+      },
+      {
+        "omitted_doc_id": 3745,
+        "relative_loss_percent": 5.508968308749318,
+        "change_pp": 0.0038707304728546887
+      },
+      {
+        "omitted_doc_id": 3872,
+        "relative_loss_percent": 5.490199507056559,
+        "change_pp": -0.014898071219904274
+      },
+      {
+        "omitted_doc_id": 230,
+        "relative_loss_percent": 5.505487798764674,
+        "change_pp": 0.00039022048821113486
+      },
+      {
+        "omitted_doc_id": 2395,
+        "relative_loss_percent": 5.506441317077937,
+        "change_pp": 0.0013437388014736484
+      },
+      {
+        "omitted_doc_id": 2636,
+        "relative_loss_percent": 5.509544738220673,
+        "change_pp": 0.004447159944209744
+      },
+      {
+        "omitted_doc_id": 1753,
+        "relative_loss_percent": 5.4952276784995036,
+        "change_pp": -0.009869899776959734
+      },
+      {
+        "omitted_doc_id": 27,
+        "relative_loss_percent": 5.506857199867143,
+        "change_pp": 0.001759621590680105
+      },
+      {
+        "omitted_doc_id": 2901,
+        "relative_loss_percent": 5.507572907972613,
+        "change_pp": 0.0024753296961499416
+      },
+      {
+        "omitted_doc_id": 3901,
+        "relative_loss_percent": 5.491280892082884,
+        "change_pp": -0.013816686193579564
+      },
+      {
+        "omitted_doc_id": 4087,
+        "relative_loss_percent": 5.50747590601981,
+        "change_pp": 0.0023783277433464534
+      },
+      {
+        "omitted_doc_id": 867,
+        "relative_loss_percent": 5.5071480943087,
+        "change_pp": 0.0020505160322370486
+      },
+      {
+        "omitted_doc_id": 1598,
+        "relative_loss_percent": 5.50631848350589,
+        "change_pp": 0.0012209052294265277
+      },
+      {
+        "omitted_doc_id": 149,
+        "relative_loss_percent": 5.512668994474623,
+        "change_pp": 0.00757141619815993
+      },
+      {
+        "omitted_doc_id": 2950,
+        "relative_loss_percent": 5.507849801180109,
+        "change_pp": 0.002752222903645851
+      },
+      {
+        "omitted_doc_id": 4062,
+        "relative_loss_percent": 5.506750100926516,
+        "change_pp": 0.001652522650053001
+      },
+      {
+        "omitted_doc_id": 4838,
+        "relative_loss_percent": 5.505280581484917,
+        "change_pp": 0.00018300320845376916
+      },
+      {
+        "omitted_doc_id": 4239,
+        "relative_loss_percent": 5.509322577929843,
+        "change_pp": 0.004224999653379413
+      },
+      {
+        "omitted_doc_id": 70,
+        "relative_loss_percent": 5.5071209671395005,
+        "change_pp": 0.002023388863037212
+      },
+      {
+        "omitted_doc_id": 4774,
+        "relative_loss_percent": 5.5038503368017855,
+        "change_pp": -0.001247241474677807
+      },
+      {
+        "omitted_doc_id": 3303,
+        "relative_loss_percent": 5.487791472365111,
+        "change_pp": -0.017306105911352176
+      },
+      {
+        "omitted_doc_id": 111,
+        "relative_loss_percent": 5.509304662766135,
+        "change_pp": 0.004207084489671331
+      },
+      {
+        "omitted_doc_id": 2582,
+        "relative_loss_percent": 5.508575140986016,
+        "change_pp": 0.003477562709552906
+      },
+      {
+        "omitted_doc_id": 4156,
+        "relative_loss_percent": 5.506812350046109,
+        "change_pp": 0.0017147717696452958
+      },
+      {
+        "omitted_doc_id": 1038,
+        "relative_loss_percent": 5.50782780371708,
+        "change_pp": 0.0027302254406169624
+      },
+      {
+        "omitted_doc_id": 727,
+        "relative_loss_percent": 5.50987021363365,
+        "change_pp": 0.004772635357186417
+      },
+      {
+        "omitted_doc_id": 2353,
+        "relative_loss_percent": 5.505041162020374,
+        "change_pp": -5.641625608898693e-05
+      },
+      {
+        "omitted_doc_id": 172,
+        "relative_loss_percent": 5.508870400762889,
+        "change_pp": 0.003772822486425298
+      },
+      {
+        "omitted_doc_id": 3230,
+        "relative_loss_percent": 5.51302288564377,
+        "change_pp": 0.0079253073673069
+      },
+      {
+        "omitted_doc_id": 4697,
+        "relative_loss_percent": 5.506773576776425,
+        "change_pp": 0.001675998499961473
+      },
+      {
+        "omitted_doc_id": 1117,
+        "relative_loss_percent": 5.5085893683869624,
+        "change_pp": 0.00349179011049916
+      },
+      {
+        "omitted_doc_id": 629,
+        "relative_loss_percent": 5.507006435564787,
+        "change_pp": 0.0019088572883241284
+      },
+      {
+        "omitted_doc_id": 2704,
+        "relative_loss_percent": 5.505570801745541,
+        "change_pp": 0.00047322346907741064
+      },
+      {
+        "omitted_doc_id": 4327,
+        "relative_loss_percent": 5.5070837780947235,
+        "change_pp": 0.0019861998182602036
+      },
+      {
+        "omitted_doc_id": 2149,
+        "relative_loss_percent": 5.508789361922872,
+        "change_pp": 0.003691783646408986
+      },
+      {
+        "omitted_doc_id": 4584,
+        "relative_loss_percent": 5.508162598616084,
+        "change_pp": 0.003065020339620972
+      },
+      {
+        "omitted_doc_id": 3845,
+        "relative_loss_percent": 5.506558062301603,
+        "change_pp": 0.0014604840251397633
+      },
+      {
+        "omitted_doc_id": 2532,
+        "relative_loss_percent": 5.502440092450267,
+        "change_pp": -0.002657485826196293
+      },
+      {
+        "omitted_doc_id": 3397,
+        "relative_loss_percent": 5.503622187202395,
+        "change_pp": -0.0014753910740683551
+      },
+      {
+        "omitted_doc_id": 256,
+        "relative_loss_percent": 5.509368039941975,
+        "change_pp": 0.0042704616655120375
+      },
+      {
+        "omitted_doc_id": 4420,
+        "relative_loss_percent": 5.504798863638372,
+        "change_pp": -0.00029871463809172383
+      },
+      {
+        "omitted_doc_id": 1412,
+        "relative_loss_percent": 5.504933728588712,
+        "change_pp": -0.00016384968775096098
+      },
+      {
+        "omitted_doc_id": 3068,
+        "relative_loss_percent": 5.506495045785154,
+        "change_pp": 0.0013974675086902977
+      },
+      {
+        "omitted_doc_id": 603,
+        "relative_loss_percent": 5.5101806169265855,
+        "change_pp": 0.0050830386501221625
+      },
+      {
+        "omitted_doc_id": 4247,
+        "relative_loss_percent": 5.509779771226264,
+        "change_pp": 0.0046821929498008785
+      },
+      {
+        "omitted_doc_id": 4841,
+        "relative_loss_percent": 5.500760013034256,
+        "change_pp": -0.0043375652422072974
+      },
+      {
+        "omitted_doc_id": 1359,
+        "relative_loss_percent": 5.509137276504061,
+        "change_pp": 0.0040396982275980875
+      },
+      {
+        "omitted_doc_id": 1604,
+        "relative_loss_percent": 5.505659301982946,
+        "change_pp": 0.0005617237064825531
+      },
+      {
+        "omitted_doc_id": 2132,
+        "relative_loss_percent": 5.509377304099394,
+        "change_pp": 0.004279725822931013
+      },
+      {
+        "omitted_doc_id": 1945,
+        "relative_loss_percent": 5.508757284286658,
+        "change_pp": 0.003659706010195052
+      },
+      {
+        "omitted_doc_id": 641,
+        "relative_loss_percent": 5.507760488716462,
+        "change_pp": 0.002662910439998889
+      },
+      {
+        "omitted_doc_id": 4600,
+        "relative_loss_percent": 5.5093687133384694,
+        "change_pp": 0.0042711350620061594
+      },
+      {
+        "omitted_doc_id": 3665,
+        "relative_loss_percent": 5.5098176134517285,
+        "change_pp": 0.0047200351752652026
+      },
+      {
+        "omitted_doc_id": 310,
+        "relative_loss_percent": 5.506544087745713,
+        "change_pp": 0.0014465094692495128
+      },
+      {
+        "omitted_doc_id": 4298,
+        "relative_loss_percent": 5.505253222667927,
+        "change_pp": 0.0001556443914640937
+      },
+      {
+        "omitted_doc_id": 570,
+        "relative_loss_percent": 5.507806799035531,
+        "change_pp": 0.002709220759067321
+      },
+      {
+        "omitted_doc_id": 3531,
+        "relative_loss_percent": 5.506628104085598,
+        "change_pp": 0.0015305258091347085
+      },
+      {
+        "omitted_doc_id": 3129,
+        "relative_loss_percent": 5.5019152206397415,
+        "change_pp": -0.003182357636721811
+      },
+      {
+        "omitted_doc_id": 214,
+        "relative_loss_percent": 5.507744369792067,
+        "change_pp": 0.0026467915156036526
+      },
+      {
+        "omitted_doc_id": 687,
+        "relative_loss_percent": 5.4951723474941705,
+        "change_pp": -0.009925230782292793
+      },
+      {
+        "omitted_doc_id": 4551,
+        "relative_loss_percent": 5.5084684353605695,
+        "change_pp": 0.003370857084106227
+      },
+      {
+        "omitted_doc_id": 2243,
+        "relative_loss_percent": 5.504230286981482,
+        "change_pp": -0.0008672912949814204
+      },
+      {
+        "omitted_doc_id": 1033,
+        "relative_loss_percent": 5.5119430076462805,
+        "change_pp": 0.006845429369817246
+      },
+      {
+        "omitted_doc_id": 581,
+        "relative_loss_percent": 5.507146048324718,
+        "change_pp": 0.0020484700482548135
+      },
+      {
+        "omitted_doc_id": 47,
+        "relative_loss_percent": 5.510587652688281,
+        "change_pp": 0.005490074411818036
+      },
+      {
+        "omitted_doc_id": 3724,
+        "relative_loss_percent": 5.5002661535452635,
+        "change_pp": -0.004831424731199796
+      },
+      {
+        "omitted_doc_id": 1897,
+        "relative_loss_percent": 5.508754815109285,
+        "change_pp": 0.0036572368328213756
+      },
+      {
+        "omitted_doc_id": 74,
+        "relative_loss_percent": 5.506986091376187,
+        "change_pp": 0.0018885130997237098
+      },
+      {
+        "omitted_doc_id": 556,
+        "relative_loss_percent": 5.506871854698958,
+        "change_pp": 0.001774276422494836
+      },
+      {
+        "omitted_doc_id": 1639,
+        "relative_loss_percent": 5.503592869539431,
+        "change_pp": -0.0015047087370323453
+      },
+      {
+        "omitted_doc_id": 4602,
+        "relative_loss_percent": 5.499233856029373,
+        "change_pp": -0.005863722247090308
+      },
+      {
+        "omitted_doc_id": 2417,
+        "relative_loss_percent": 5.507935361090088,
+        "change_pp": 0.0028377828136250116
+      },
+      {
+        "omitted_doc_id": 4573,
+        "relative_loss_percent": 5.508811641720235,
+        "change_pp": 0.0037140634437715647
+      },
+      {
+        "omitted_doc_id": 971,
+        "relative_loss_percent": 5.5072322916832395,
+        "change_pp": 0.0021347134067761786
+      },
+      {
+        "omitted_doc_id": 4072,
+        "relative_loss_percent": 5.4952522967409045,
+        "change_pp": -0.009845281535558748
+      },
+      {
+        "omitted_doc_id": 1432,
+        "relative_loss_percent": 5.506117152973333,
+        "change_pp": 0.0010195746968699737
+      },
+      {
+        "omitted_doc_id": 4695,
+        "relative_loss_percent": 5.508174217832185,
+        "change_pp": 0.00307663955572135
+      },
+      {
+        "omitted_doc_id": 2651,
+        "relative_loss_percent": 5.503278423554048,
+        "change_pp": -0.0018191547224155613
+      },
+      {
+        "omitted_doc_id": 3425,
+        "relative_loss_percent": 5.505813606440735,
+        "change_pp": 0.0007160281642715205
+      },
+      {
+        "omitted_doc_id": 1966,
+        "relative_loss_percent": 5.505540855165014,
+        "change_pp": 0.0004432768885509475
+      },
+      {
+        "omitted_doc_id": 577,
+        "relative_loss_percent": 5.508905949830578,
+        "change_pp": 0.003808371554114842
+      },
+      {
+        "omitted_doc_id": 1506,
+        "relative_loss_percent": 5.508665548764968,
+        "change_pp": 0.00356797048850499
+      },
+      {
+        "omitted_doc_id": 2390,
+        "relative_loss_percent": 5.483747482833334,
+        "change_pp": -0.021350095443128936
+      },
+      {
+        "omitted_doc_id": 4016,
+        "relative_loss_percent": 5.505602819283806,
+        "change_pp": 0.0005052410073425051
+      },
+      {
+        "omitted_doc_id": 732,
+        "relative_loss_percent": 5.493798803388561,
+        "change_pp": -0.011298774887902319
+      },
+      {
+        "omitted_doc_id": 153,
+        "relative_loss_percent": 5.508459557809275,
+        "change_pp": 0.0033619795328121427
+      },
+      {
+        "omitted_doc_id": 947,
+        "relative_loss_percent": 5.509722232205561,
+        "change_pp": 0.004624653929097278
+      },
+      {
+        "omitted_doc_id": 1736,
+        "relative_loss_percent": 5.510302797949396,
+        "change_pp": 0.005205219672932415
+      },
+      {
+        "omitted_doc_id": 292,
+        "relative_loss_percent": 5.504967065356037,
+        "change_pp": -0.00013051292042653984
+      },
+      {
+        "omitted_doc_id": 2683,
+        "relative_loss_percent": 5.50291130901337,
+        "change_pp": -0.002186269263093621
+      },
+      {
+        "omitted_doc_id": 3115,
+        "relative_loss_percent": 5.509733999255739,
+        "change_pp": 0.004636420979275968
+      },
+      {
+        "omitted_doc_id": 3723,
+        "relative_loss_percent": 5.507000260942263,
+        "change_pp": 0.0019026826657997375
+      },
+      {
+        "omitted_doc_id": 937,
+        "relative_loss_percent": 5.507857473416555,
+        "change_pp": 0.0027598951400920058
+      },
+      {
+        "omitted_doc_id": 2824,
+        "relative_loss_percent": 5.5115265271693525,
+        "change_pp": 0.006428948892889252
+      },
+      {
+        "omitted_doc_id": 4112,
+        "relative_loss_percent": 5.50952627234651,
+        "change_pp": 0.004428694070046646
+      },
+      {
+        "omitted_doc_id": 1553,
+        "relative_loss_percent": 5.5072101941596285,
+        "change_pp": 0.0021126158831652475
+      },
+      {
+        "omitted_doc_id": 3928,
+        "relative_loss_percent": 5.514520268089695,
+        "change_pp": 0.009422689813232132
+      },
+      {
+        "omitted_doc_id": 574,
+        "relative_loss_percent": 5.505927689907852,
+        "change_pp": 0.0008301116313891299
+      },
+      {
+        "omitted_doc_id": 2334,
+        "relative_loss_percent": 5.505312014729857,
+        "change_pp": 0.00021443645339402906
+      },
+      {
+        "omitted_doc_id": 1089,
+        "relative_loss_percent": 5.50688750230659,
+        "change_pp": 0.0017899240301266772
+      },
+      {
+        "omitted_doc_id": 3547,
+        "relative_loss_percent": 5.507647247108838,
+        "change_pp": 0.0025496688323745076
+      },
+      {
+        "omitted_doc_id": 762,
+        "relative_loss_percent": 5.465932821670072,
+        "change_pp": -0.03916475660639129
+      },
+      {
+        "omitted_doc_id": 4422,
+        "relative_loss_percent": 5.509287080786596,
+        "change_pp": 0.004189502510132392
+      },
+      {
+        "omitted_doc_id": 692,
+        "relative_loss_percent": 5.508385620823342,
+        "change_pp": 0.0032880425468784225
+      },
+      {
+        "omitted_doc_id": 1154,
+        "relative_loss_percent": 5.504714761230667,
+        "change_pp": -0.0003828170457964575
+      },
+      {
+        "omitted_doc_id": 4184,
+        "relative_loss_percent": 5.503146218790467,
+        "change_pp": -0.0019513594859965622
+      },
+      {
+        "omitted_doc_id": 4467,
+        "relative_loss_percent": 5.506053771753505,
+        "change_pp": 0.0009561934770419
+      },
+      {
+        "omitted_doc_id": 4531,
+        "relative_loss_percent": 5.504537812701393,
+        "change_pp": -0.0005597655750699815
+      },
+      {
+        "omitted_doc_id": 4421,
+        "relative_loss_percent": 5.504522167862724,
+        "change_pp": -0.0005754104137389859
+      },
+      {
+        "omitted_doc_id": 1074,
+        "relative_loss_percent": 5.506444364002627,
+        "change_pp": 0.0013467857261639793
+      },
+      {
+        "omitted_doc_id": 1260,
+        "relative_loss_percent": 5.507704821453596,
+        "change_pp": 0.0026072431771329008
+      },
+      {
+        "omitted_doc_id": 877,
+        "relative_loss_percent": 5.506021661510951,
+        "change_pp": 0.0009240832344881156
+      },
+      {
+        "omitted_doc_id": 4332,
+        "relative_loss_percent": 5.50473550689885,
+        "change_pp": -0.0003620713776131268
+      },
+      {
+        "omitted_doc_id": 1169,
+        "relative_loss_percent": 5.5100689940864145,
+        "change_pp": 0.004971415809951196
+      },
+      {
+        "omitted_doc_id": 4141,
+        "relative_loss_percent": 5.507382121152671,
+        "change_pp": 0.002284542876207496
+      },
+      {
+        "omitted_doc_id": 2694,
+        "relative_loss_percent": 5.506529069072497,
+        "change_pp": 0.00143149079603333
+      },
+      {
+        "omitted_doc_id": 1565,
+        "relative_loss_percent": 5.505958606846173,
+        "change_pp": 0.0008610285697097098
+      },
+      {
+        "omitted_doc_id": 3346,
+        "relative_loss_percent": 5.509315233397993,
+        "change_pp": 0.004217655121530051
+      },
+      {
+        "omitted_doc_id": 1257,
+        "relative_loss_percent": 5.504982225886068,
+        "change_pp": -0.00011535239039517364
+      },
+      {
+        "omitted_doc_id": 199,
+        "relative_loss_percent": 5.5086121380996556,
+        "change_pp": 0.003514559823192265
+      },
+      {
+        "omitted_doc_id": 4241,
+        "relative_loss_percent": 5.491726155183474,
+        "change_pp": -0.013371423092989332
+      },
+      {
+        "omitted_doc_id": 4657,
+        "relative_loss_percent": 5.5064310080182866,
+        "change_pp": 0.0013334297418232666
+      },
+      {
+        "omitted_doc_id": 3162,
+        "relative_loss_percent": 5.502022407677476,
+        "change_pp": -0.00307517059898732
+      },
+      {
+        "omitted_doc_id": 2440,
+        "relative_loss_percent": 5.51023099484611,
+        "change_pp": 0.0051334165696470535
+      },
+      {
+        "omitted_doc_id": 3767,
+        "relative_loss_percent": 5.5078227447000305,
+        "change_pp": 0.002725166423567238
+      },
+      {
+        "omitted_doc_id": 2225,
+        "relative_loss_percent": 5.5037584138480256,
+        "change_pp": -0.0013391644284377335
+      },
+      {
+        "omitted_doc_id": 4771,
+        "relative_loss_percent": 5.511361258860981,
+        "change_pp": 0.006263680584517317
+      },
+      {
+        "omitted_doc_id": 2586,
+        "relative_loss_percent": 5.506230017161107,
+        "change_pp": 0.0011324388846434275
+      },
+      {
+        "omitted_doc_id": 1158,
+        "relative_loss_percent": 5.5008883267194,
+        "change_pp": -0.004209251557063531
+      },
+      {
+        "omitted_doc_id": 2091,
+        "relative_loss_percent": 5.508073714497419,
+        "change_pp": 0.0029761362209557163
+      },
+      {
+        "omitted_doc_id": 3479,
+        "relative_loss_percent": 5.508035162479241,
+        "change_pp": 0.0029375842027778987
+      },
+      {
+        "omitted_doc_id": 1999,
+        "relative_loss_percent": 5.508078228038049,
+        "change_pp": 0.002980649761585852
+      },
+      {
+        "omitted_doc_id": 3778,
+        "relative_loss_percent": 5.505316864473775,
+        "change_pp": 0.0002192861973115967
+      },
+      {
+        "omitted_doc_id": 3849,
+        "relative_loss_percent": 5.505496743854699,
+        "change_pp": 0.0003991655782353831
+      },
+      {
+        "omitted_doc_id": 4310,
+        "relative_loss_percent": 5.508190080897757,
+        "change_pp": 0.003092502621293569
+      },
+      {
+        "omitted_doc_id": 831,
+        "relative_loss_percent": 5.50933135835685,
+        "change_pp": 0.004233780080387106
+      },
+      {
+        "omitted_doc_id": 2170,
+        "relative_loss_percent": 5.502132124386527,
+        "change_pp": -0.002965453889935965
+      },
+      {
+        "omitted_doc_id": 3906,
+        "relative_loss_percent": 5.503910857058547,
+        "change_pp": -0.0011867212179161868
+      },
+      {
+        "omitted_doc_id": 1544,
+        "relative_loss_percent": 5.507864377514582,
+        "change_pp": 0.0027667992381186224
+      },
+      {
+        "omitted_doc_id": 2546,
+        "relative_loss_percent": 5.5011670011335445,
+        "change_pp": -0.003930577142918779
+      },
+      {
+        "omitted_doc_id": 706,
+        "relative_loss_percent": 5.5052181145176515,
+        "change_pp": 0.00012053624118824047
+      },
+      {
+        "omitted_doc_id": 2145,
+        "relative_loss_percent": 5.504538182656726,
+        "change_pp": -0.0005593956197369465
+      },
+      {
+        "omitted_doc_id": 483,
+        "relative_loss_percent": 5.5029031960798225,
+        "change_pp": -0.0021943821966408095
+      },
+      {
+        "omitted_doc_id": 2619,
+        "relative_loss_percent": 5.501375692133692,
+        "change_pp": -0.003721886142771247
+      },
+      {
+        "omitted_doc_id": 1826,
+        "relative_loss_percent": 5.5134411780548565,
+        "change_pp": 0.008343599778393163
+      },
+      {
+        "omitted_doc_id": 2332,
+        "relative_loss_percent": 5.510399527151222,
+        "change_pp": 0.005301948874758544
+      },
+      {
+        "omitted_doc_id": 1660,
+        "relative_loss_percent": 5.5111282432353415,
+        "change_pp": 0.0060306649588781625
+      },
+      {
+        "omitted_doc_id": 2677,
+        "relative_loss_percent": 5.503604930485051,
+        "change_pp": -0.0014926477914123382
+      },
+      {
+        "omitted_doc_id": 833,
+        "relative_loss_percent": 5.507348885647234,
+        "change_pp": 0.0022513073707708386
+      },
+      {
+        "omitted_doc_id": 3877,
+        "relative_loss_percent": 5.50832094114051,
+        "change_pp": 0.003223362864046564
+      },
+      {
+        "omitted_doc_id": 536,
+        "relative_loss_percent": 5.508506040961403,
+        "change_pp": 0.0034084626849395505
+      },
+      {
+        "omitted_doc_id": 2731,
+        "relative_loss_percent": 5.507961332026801,
+        "change_pp": 0.0028637537503373167
+      },
+      {
+        "omitted_doc_id": 2259,
+        "relative_loss_percent": 5.507490703827789,
+        "change_pp": 0.0023931255513254257
+      },
+      {
+        "omitted_doc_id": 1001,
+        "relative_loss_percent": 5.501872604086122,
+        "change_pp": -0.003224974190341179
+      },
+      {
+        "omitted_doc_id": 4877,
+        "relative_loss_percent": 5.4877308698218386,
+        "change_pp": -0.017366708454624735
+      },
+      {
+        "omitted_doc_id": 1575,
+        "relative_loss_percent": 5.508394375677095,
+        "change_pp": 0.0032967974006314904
+      },
+      {
+        "omitted_doc_id": 1102,
+        "relative_loss_percent": 5.506383289278172,
+        "change_pp": 0.0012857110017083784
+      },
+      {
+        "omitted_doc_id": 1889,
+        "relative_loss_percent": 5.474465220098912,
+        "change_pp": -0.03063235817755139
+      },
+      {
+        "omitted_doc_id": 3223,
+        "relative_loss_percent": 5.5017122960558495,
+        "change_pp": -0.003385282220613739
+      },
+      {
+        "omitted_doc_id": 3091,
+        "relative_loss_percent": 5.503242043593359,
+        "change_pp": -0.0018555346831039543
+      },
+      {
+        "omitted_doc_id": 1240,
+        "relative_loss_percent": 5.488002106632206,
+        "change_pp": -0.017095471644257287
+      },
+      {
+        "omitted_doc_id": 4675,
+        "relative_loss_percent": 5.50683246828676,
+        "change_pp": 0.0017348900102964748
+      },
+      {
+        "omitted_doc_id": 1687,
+        "relative_loss_percent": 5.508381664641981,
+        "change_pp": 0.003284086365518135
+      },
+      {
+        "omitted_doc_id": 3432,
+        "relative_loss_percent": 5.506602087249557,
+        "change_pp": 0.0015045089730936212
+      },
+      {
+        "omitted_doc_id": 1036,
+        "relative_loss_percent": 5.504150374089911,
+        "change_pp": -0.0009472041865521419
+      },
+      {
+        "omitted_doc_id": 1425,
+        "relative_loss_percent": 5.498813860825802,
+        "change_pp": -0.0062837174506613636
+      },
+      {
+        "omitted_doc_id": 799,
+        "relative_loss_percent": 5.466409368434477,
+        "change_pp": -0.038688209841986065
+      },
+      {
+        "omitted_doc_id": 2949,
+        "relative_loss_percent": 5.508258799958221,
+        "change_pp": 0.0031612216817578087
+      },
+      {
+        "omitted_doc_id": 4336,
+        "relative_loss_percent": 5.508478700490871,
+        "change_pp": 0.0033811222144075614
+      },
+      {
+        "omitted_doc_id": 2617,
+        "relative_loss_percent": 5.504331979834309,
+        "change_pp": -0.0007655984421539586
+      },
+      {
+        "omitted_doc_id": 3653,
+        "relative_loss_percent": 5.508936482852933,
+        "change_pp": 0.003838904576469737
+      },
+      {
+        "omitted_doc_id": 4667,
+        "relative_loss_percent": 5.506795349539351,
+        "change_pp": 0.001697771262887393
+      },
+      {
+        "omitted_doc_id": 122,
+        "relative_loss_percent": 5.507458656774267,
+        "change_pp": 0.002361078497803426
+      },
+      {
+        "omitted_doc_id": 2165,
+        "relative_loss_percent": 5.502173295575119,
+        "change_pp": -0.0029242827013442607
+      },
+      {
+        "omitted_doc_id": 2135,
+        "relative_loss_percent": 5.507536071065999,
+        "change_pp": 0.0024384927895360065
+      },
+      {
+        "omitted_doc_id": 4181,
+        "relative_loss_percent": 5.507624505790543,
+        "change_pp": 0.002526927514079347
+      },
+      {
+        "omitted_doc_id": 425,
+        "relative_loss_percent": 5.506646970785178,
+        "change_pp": 0.0015493925087151084
+      },
+      {
+        "omitted_doc_id": 1279,
+        "relative_loss_percent": 5.507744627694944,
+        "change_pp": 0.002647049418480485
+      },
+      {
+        "omitted_doc_id": 1723,
+        "relative_loss_percent": 5.505200789691012,
+        "change_pp": 0.00010321141454827654
+      },
+      {
+        "omitted_doc_id": 4852,
+        "relative_loss_percent": 5.5057690338634835,
+        "change_pp": 0.0006714555870201977
+      },
+      {
+        "omitted_doc_id": 3036,
+        "relative_loss_percent": 5.509051862444658,
+        "change_pp": 0.003954284168194988
+      },
+      {
+        "omitted_doc_id": 4058,
+        "relative_loss_percent": 5.505795425322235,
+        "change_pp": 0.0006978470457719155
+      },
+      {
+        "omitted_doc_id": 2286,
+        "relative_loss_percent": 5.507227901043521,
+        "change_pp": 0.002130322767057713
+      },
+      {
+        "omitted_doc_id": 3387,
+        "relative_loss_percent": 5.507928382959748,
+        "change_pp": 0.002830804683284782
+      },
+      {
+        "omitted_doc_id": 2503,
+        "relative_loss_percent": 5.505663176389475,
+        "change_pp": 0.0005655981130114895
+      },
+      {
+        "omitted_doc_id": 4379,
+        "relative_loss_percent": 5.502330542380718,
+        "change_pp": -0.002767035895745451
+      },
+      {
+        "omitted_doc_id": 1519,
+        "relative_loss_percent": 5.503710208904966,
+        "change_pp": -0.0013873693714971935
+      },
+      {
+        "omitted_doc_id": 663,
+        "relative_loss_percent": 5.505112663425815,
+        "change_pp": 1.5085149351889982e-05
+      },
+      {
+        "omitted_doc_id": 3680,
+        "relative_loss_percent": 5.50809512392858,
+        "change_pp": 0.002997545652116962
+      },
+      {
+        "omitted_doc_id": 3219,
+        "relative_loss_percent": 5.506795967854705,
+        "change_pp": 0.0016983895782418656
+      },
+      {
+        "omitted_doc_id": 139,
+        "relative_loss_percent": 5.506693996750123,
+        "change_pp": 0.0015964184736594333
+      },
+      {
+        "omitted_doc_id": 4430,
+        "relative_loss_percent": 5.508709302765746,
+        "change_pp": 0.0036117244892830414
+      },
+      {
+        "omitted_doc_id": 4236,
+        "relative_loss_percent": 5.472599205037598,
+        "change_pp": -0.032498373238865064
+      },
+      {
+        "omitted_doc_id": 3187,
+        "relative_loss_percent": 5.506130655984265,
+        "change_pp": 0.0010330777078015885
+      },
+      {
+        "omitted_doc_id": 4317,
+        "relative_loss_percent": 5.509329458918932,
+        "change_pp": 0.004231880642469044
+      },
+      {
+        "omitted_doc_id": 531,
+        "relative_loss_percent": 5.504665533597586,
+        "change_pp": -0.00043204467887747455
+      },
+      {
+        "omitted_doc_id": 4703,
+        "relative_loss_percent": 5.5076050703255275,
+        "change_pp": 0.002507492049064197
+      },
+      {
+        "omitted_doc_id": 1514,
+        "relative_loss_percent": 5.502890584078113,
+        "change_pp": -0.002206994198350465
+      },
+      {
+        "omitted_doc_id": 4404,
+        "relative_loss_percent": 5.505889611714343,
+        "change_pp": 0.0007920334378797023
+      },
+      {
+        "omitted_doc_id": 2721,
+        "relative_loss_percent": 5.510635435670985,
+        "change_pp": 0.00553785739452195
+      },
+      {
+        "omitted_doc_id": 1280,
+        "relative_loss_percent": 5.49842337491222,
+        "change_pp": -0.00667420336424307
+      },
+      {
+        "omitted_doc_id": 1054,
+        "relative_loss_percent": 5.508869785501047,
+        "change_pp": 0.0037722072245838234
+      },
+      {
+        "omitted_doc_id": 4788,
+        "relative_loss_percent": 5.505900291923305,
+        "change_pp": 0.0008027136468413687
+      },
+      {
+        "omitted_doc_id": 4638,
+        "relative_loss_percent": 5.507370233346598,
+        "change_pp": 0.0022726550701346326
+      },
+      {
+        "omitted_doc_id": 2024,
+        "relative_loss_percent": 5.503785341597611,
+        "change_pp": -0.0013122366788520523
+      },
+      {
+        "omitted_doc_id": 4202,
+        "relative_loss_percent": 5.508600988179668,
+        "change_pp": 0.003503409903204968
+      },
+      {
+        "omitted_doc_id": 1398,
+        "relative_loss_percent": 5.507710506665164,
+        "change_pp": 0.0026129283887010857
+      },
+      {
+        "omitted_doc_id": 744,
+        "relative_loss_percent": 5.50914800566793,
+        "change_pp": 0.004050427391466549
+      },
+      {
+        "omitted_doc_id": 4671,
+        "relative_loss_percent": 5.503192405373047,
+        "change_pp": -0.0019051729034158527
+      },
+      {
+        "omitted_doc_id": 2487,
+        "relative_loss_percent": 5.5040548737327555,
+        "change_pp": -0.0010427045437078064
+      },
+      {
+        "omitted_doc_id": 3471,
+        "relative_loss_percent": 5.507029894505755,
+        "change_pp": 0.0019323162292916862
+      },
+      {
+        "omitted_doc_id": 3848,
+        "relative_loss_percent": 5.509139582948275,
+        "change_pp": 0.004042004671811483
+      },
+      {
+        "omitted_doc_id": 4275,
+        "relative_loss_percent": 5.507628539512588,
+        "change_pp": 0.002530961236124618
+      },
+      {
+        "omitted_doc_id": 1450,
+        "relative_loss_percent": 5.501994183440906,
+        "change_pp": -0.003103394835557438
+      },
+      {
+        "omitted_doc_id": 3191,
+        "relative_loss_percent": 5.505556399261136,
+        "change_pp": 0.0004588209846723146
+      },
+      {
+        "omitted_doc_id": 1702,
+        "relative_loss_percent": 5.508514947848653,
+        "change_pp": 0.0034173695721895214
+      },
+      {
+        "omitted_doc_id": 2056,
+        "relative_loss_percent": 5.508288856791954,
+        "change_pp": 0.0031912785154908363
+      },
+      {
+        "omitted_doc_id": 4187,
+        "relative_loss_percent": 5.493024531939317,
+        "change_pp": -0.012073046337146565
+      },
+      {
+        "omitted_doc_id": 4410,
+        "relative_loss_percent": 5.507281160435107,
+        "change_pp": 0.00218358215864356
+      },
+      {
+        "omitted_doc_id": 2313,
+        "relative_loss_percent": 5.508277035035869,
+        "change_pp": 0.0031794567594056744
+      },
+      {
+        "omitted_doc_id": 3268,
+        "relative_loss_percent": 5.50853180334967,
+        "change_pp": 0.003434225073206676
+      },
+      {
+        "omitted_doc_id": 4233,
+        "relative_loss_percent": 5.505961366638457,
+        "change_pp": 0.0008637883619933007
+      },
+      {
+        "omitted_doc_id": 881,
+        "relative_loss_percent": 5.5073106167611074,
+        "change_pp": 0.0022130384846441586
+      },
+      {
+        "omitted_doc_id": 2025,
+        "relative_loss_percent": 5.509048970074004,
+        "change_pp": 0.003951391797540893
+      },
+      {
+        "omitted_doc_id": 1650,
+        "relative_loss_percent": 5.508515747011122,
+        "change_pp": 0.003418168734659055
+      },
+      {
+        "omitted_doc_id": 2993,
+        "relative_loss_percent": 5.5096517294334735,
+        "change_pp": 0.004554151157010189
+      },
+      {
+        "omitted_doc_id": 1065,
+        "relative_loss_percent": 5.506567757711456,
+        "change_pp": 0.0014701794349925024
+      },
+      {
+        "omitted_doc_id": 4393,
+        "relative_loss_percent": 5.508931435002529,
+        "change_pp": 0.003833856726065399
+      },
+      {
+        "omitted_doc_id": 1374,
+        "relative_loss_percent": 5.5021963615143665,
+        "change_pp": -0.002901216762096759
+      },
+      {
+        "omitted_doc_id": 2746,
+        "relative_loss_percent": 5.508737740019254,
+        "change_pp": 0.003640161742790582
+      },
+      {
+        "omitted_doc_id": 4472,
+        "relative_loss_percent": 5.504824092172922,
+        "change_pp": -0.00027348610354138714
+      },
+      {
+        "omitted_doc_id": 460,
+        "relative_loss_percent": 5.4948053526822305,
+        "change_pp": -0.010292225594232818
+      },
+      {
+        "omitted_doc_id": 4316,
+        "relative_loss_percent": 5.508735837782508,
+        "change_pp": 0.003638259506044683
+      },
+      {
+        "omitted_doc_id": 4361,
+        "relative_loss_percent": 5.478276365814527,
+        "change_pp": -0.026821212461936028
+      },
+      {
+        "omitted_doc_id": 915,
+        "relative_loss_percent": 5.505414809855669,
+        "change_pp": 0.0003172315792054903
+      },
+      {
+        "omitted_doc_id": 436,
+        "relative_loss_percent": 5.511060554120917,
+        "change_pp": 0.005962975844453489
+      },
+      {
+        "omitted_doc_id": 1808,
+        "relative_loss_percent": 5.507272964402765,
+        "change_pp": 0.0021753861263018592
+      },
+      {
+        "omitted_doc_id": 3610,
+        "relative_loss_percent": 5.506243436576086,
+        "change_pp": 0.0011458582996226596
+      },
+      {
+        "omitted_doc_id": 3726,
+        "relative_loss_percent": 5.504187056912668,
+        "change_pp": -0.0009105213637949916
+      },
+      {
+        "omitted_doc_id": 2597,
+        "relative_loss_percent": 5.5027749110184265,
+        "change_pp": -0.002322667258036759
+      },
+      {
+        "omitted_doc_id": 2702,
+        "relative_loss_percent": 5.506887878726374,
+        "change_pp": 0.0017903004499109088
+      },
+      {
+        "omitted_doc_id": 3349,
+        "relative_loss_percent": 5.5045288067682385,
+        "change_pp": -0.0005687715082247635
+      },
+      {
+        "omitted_doc_id": 3294,
+        "relative_loss_percent": 5.507841108839107,
+        "change_pp": 0.002743530562643315
+      },
+      {
+        "omitted_doc_id": 805,
+        "relative_loss_percent": 5.507359528690481,
+        "change_pp": 0.002261950414017555
+      },
+      {
+        "omitted_doc_id": 3113,
+        "relative_loss_percent": 5.509637691275748,
+        "change_pp": 0.004540112999285029
+      },
+      {
+        "omitted_doc_id": 4498,
+        "relative_loss_percent": 5.504600087876743,
+        "change_pp": -0.0004974903997201352
+      },
+      {
+        "omitted_doc_id": 4674,
+        "relative_loss_percent": 5.502629426247685,
+        "change_pp": -0.00246815202877837
+      },
+      {
+        "omitted_doc_id": 3650,
+        "relative_loss_percent": 5.502472538518566,
+        "change_pp": -0.002625039757897518
+      },
+      {
+        "omitted_doc_id": 132,
+        "relative_loss_percent": 5.486429562554251,
+        "change_pp": -0.018668015722211884
+      },
+      {
+        "omitted_doc_id": 841,
+        "relative_loss_percent": 5.508355582532953,
+        "change_pp": 0.0032580042564900324
+      },
+      {
+        "omitted_doc_id": 3809,
+        "relative_loss_percent": 5.505614703187889,
+        "change_pp": 0.0005171249114255261
+      },
+      {
+        "omitted_doc_id": 611,
+        "relative_loss_percent": 5.509598521264225,
+        "change_pp": 0.0045009429877618246
+      },
+      {
+        "omitted_doc_id": 1859,
+        "relative_loss_percent": 5.505570470445509,
+        "change_pp": 0.00047289216904555786
+      },
+      {
+        "omitted_doc_id": 4409,
+        "relative_loss_percent": 5.508305859635443,
+        "change_pp": 0.003208281358979548
+      },
+      {
+        "omitted_doc_id": 4464,
+        "relative_loss_percent": 5.503550022593262,
+        "change_pp": -0.001547555683201196
+      },
+      {
+        "omitted_doc_id": 712,
+        "relative_loss_percent": 5.504896526048797,
+        "change_pp": -0.0002010522276663096
+      },
+      {
+        "omitted_doc_id": 4815,
+        "relative_loss_percent": 5.501282260818519,
+        "change_pp": -0.0038153174579447224
+      },
+      {
+        "omitted_doc_id": 3437,
+        "relative_loss_percent": 5.509636394737538,
+        "change_pp": 0.0045388164610749016
+      },
+      {
+        "omitted_doc_id": 2072,
+        "relative_loss_percent": 5.509258069762657,
+        "change_pp": 0.004160491486193685
+      },
+      {
+        "omitted_doc_id": 4639,
+        "relative_loss_percent": 5.505550676803983,
+        "change_pp": 0.00045309852751973523
+      },
+      {
+        "omitted_doc_id": 1000,
+        "relative_loss_percent": 5.507097856975296,
+        "change_pp": 0.0020002786988326804
+      },
+      {
+        "omitted_doc_id": 2077,
+        "relative_loss_percent": 5.508333807274846,
+        "change_pp": 0.0032362289983822734
+      },
+      {
+        "omitted_doc_id": 594,
+        "relative_loss_percent": 5.506608591594109,
+        "change_pp": 0.001511013317645471
+      },
+      {
+        "omitted_doc_id": 1478,
+        "relative_loss_percent": 5.509500066838191,
+        "change_pp": 0.004402488561727758
+      },
+      {
+        "omitted_doc_id": 1159,
+        "relative_loss_percent": 5.506383506422674,
+        "change_pp": 0.0012859281462107575
+      },
+      {
+        "omitted_doc_id": 2672,
+        "relative_loss_percent": 5.507263024454057,
+        "change_pp": 0.0021654461775932887
+      },
+      {
+        "omitted_doc_id": 2239,
+        "relative_loss_percent": 5.5046856076625295,
+        "change_pp": -0.00041197061393383194
+      },
+      {
+        "omitted_doc_id": 2178,
+        "relative_loss_percent": 5.50440024171821,
+        "change_pp": -0.0006973365582529922
+      },
+      {
+        "omitted_doc_id": 307,
+        "relative_loss_percent": 5.501285170260384,
+        "change_pp": -0.003812408016079516
+      },
+      {
+        "omitted_doc_id": 885,
+        "relative_loss_percent": 5.501025694132844,
+        "change_pp": -0.004071884143619364
+      },
+      {
+        "omitted_doc_id": 2381,
+        "relative_loss_percent": 5.505753285641268,
+        "change_pp": 0.0006557073648050249
+      },
+      {
+        "omitted_doc_id": 347,
+        "relative_loss_percent": 5.510015004664037,
+        "change_pp": 0.004917426387573975
+      },
+      {
+        "omitted_doc_id": 716,
+        "relative_loss_percent": 5.508047443678188,
+        "change_pp": 0.002949865401724594
+      },
+      {
+        "omitted_doc_id": 4616,
+        "relative_loss_percent": 5.507624463499994,
+        "change_pp": 0.002526885223530506
+      },
+      {
+        "omitted_doc_id": 3546,
+        "relative_loss_percent": 5.502991476675367,
+        "change_pp": -0.002106101601095922
+      },
+      {
+        "omitted_doc_id": 828,
+        "relative_loss_percent": 5.507713651447421,
+        "change_pp": 0.002616073170957911
+      },
+      {
+        "omitted_doc_id": 3677,
+        "relative_loss_percent": 5.507773695156404,
+        "change_pp": 0.0026761168799405155
+      },
+      {
+        "omitted_doc_id": 2929,
+        "relative_loss_percent": 5.5009817177129605,
+        "change_pp": -0.004115860563502771
+      },
+      {
+        "omitted_doc_id": 4274,
+        "relative_loss_percent": 5.5050747551638635,
+        "change_pp": -2.2823112599823503e-05
+      },
+      {
+        "omitted_doc_id": 3202,
+        "relative_loss_percent": 5.508074729211021,
+        "change_pp": 0.0029771509345577485
+      },
+      {
+        "omitted_doc_id": 2807,
+        "relative_loss_percent": 5.507752183533188,
+        "change_pp": 0.0026546052567244516
+      },
+      {
+        "omitted_doc_id": 2342,
+        "relative_loss_percent": 5.5076882898869695,
+        "change_pp": 0.002590711610506169
+      },
+      {
+        "omitted_doc_id": 3561,
+        "relative_loss_percent": 5.504820774726027,
+        "change_pp": -0.0002768035504363553
+      },
+      {
+        "omitted_doc_id": 4183,
+        "relative_loss_percent": 5.508957712765983,
+        "change_pp": 0.0038601344895194956
+      },
+      {
+        "omitted_doc_id": 4085,
+        "relative_loss_percent": 5.502744477028476,
+        "change_pp": -0.002353101247987155
+      },
+      {
+        "omitted_doc_id": 1194,
+        "relative_loss_percent": 5.50740388294102,
+        "change_pp": 0.002306304664556613
+      },
+      {
+        "omitted_doc_id": 723,
+        "relative_loss_percent": 5.50348071528699,
+        "change_pp": -0.0016168629894730557
+      },
+      {
+        "omitted_doc_id": 4763,
+        "relative_loss_percent": 5.506763519873004,
+        "change_pp": 0.0016659415965403213
+      },
+      {
+        "omitted_doc_id": 357,
+        "relative_loss_percent": 5.5030337660320505,
+        "change_pp": -0.002063812244412766
+      },
+      {
+        "omitted_doc_id": 1390,
+        "relative_loss_percent": 5.504871798554678,
+        "change_pp": -0.00022577972178527972
+      },
+      {
+        "omitted_doc_id": 4708,
+        "relative_loss_percent": 5.506638048749735,
+        "change_pp": 0.001540470473271327
+      },
+      {
+        "omitted_doc_id": 1244,
+        "relative_loss_percent": 5.502682575632467,
+        "change_pp": -0.002415002643996189
+      },
+      {
+        "omitted_doc_id": 1533,
+        "relative_loss_percent": 5.507410935416801,
+        "change_pp": 0.0023133571403377573
+      },
+      {
+        "omitted_doc_id": 3297,
+        "relative_loss_percent": 5.499531557946202,
+        "change_pp": -0.00556602033026099
+      },
+      {
+        "omitted_doc_id": 442,
+        "relative_loss_percent": 5.506720565062384,
+        "change_pp": 0.0016229867859207658
+      },
+      {
+        "omitted_doc_id": 1938,
+        "relative_loss_percent": 5.505905364025754,
+        "change_pp": 0.0008077857492905238
+      },
+      {
+        "omitted_doc_id": 4457,
+        "relative_loss_percent": 5.510369994913233,
+        "change_pp": 0.005272416636770139
+      },
+      {
+        "omitted_doc_id": 1411,
+        "relative_loss_percent": 5.504716749996286,
+        "change_pp": -0.00038082828017760306
+      },
+      {
+        "omitted_doc_id": 72,
+        "relative_loss_percent": 5.507805457859094,
+        "change_pp": 0.0027078795826307456
+      },
+      {
+        "omitted_doc_id": 4075,
+        "relative_loss_percent": 5.507376985655621,
+        "change_pp": 0.002279407379157661
+      },
+      {
+        "omitted_doc_id": 457,
+        "relative_loss_percent": 5.50472416381016,
+        "change_pp": -0.0003734144663036787
+      },
+      {
+        "omitted_doc_id": 4624,
+        "relative_loss_percent": 5.5095168208936895,
+        "change_pp": 0.00441924261722626
+      },
+      {
+        "omitted_doc_id": 2044,
+        "relative_loss_percent": 5.505439858777872,
+        "change_pp": 0.00034228050140860944
+      },
+      {
+        "omitted_doc_id": 1396,
+        "relative_loss_percent": 5.505006523586675,
+        "change_pp": -9.105468978809483e-05
+      },
+      {
+        "omitted_doc_id": 970,
+        "relative_loss_percent": 5.507787891573002,
+        "change_pp": 0.002690313296538349
+      },
+      {
+        "omitted_doc_id": 1482,
+        "relative_loss_percent": 5.508816376598835,
+        "change_pp": 0.0037187983223718746
+      },
+      {
+        "omitted_doc_id": 1713,
+        "relative_loss_percent": 5.5097073208910885,
+        "change_pp": 0.004609742614625212
+      },
+      {
+        "omitted_doc_id": 4626,
+        "relative_loss_percent": 5.508475640606858,
+        "change_pp": 0.0033780623303947266
+      },
+      {
+        "omitted_doc_id": 2139,
+        "relative_loss_percent": 5.4960769905147755,
+        "change_pp": -0.009020587761687793
+      },
+      {
+        "omitted_doc_id": 3914,
+        "relative_loss_percent": 5.501832875184665,
+        "change_pp": -0.003264703091798715
+      },
+      {
+        "omitted_doc_id": 3159,
+        "relative_loss_percent": 5.50858558280698,
+        "change_pp": 0.003488004530516342
+      },
+      {
+        "omitted_doc_id": 3331,
+        "relative_loss_percent": 5.509667642108695,
+        "change_pp": 0.00457006383223213
+      },
+      {
+        "omitted_doc_id": 2611,
+        "relative_loss_percent": 5.503381382803951,
+        "change_pp": -0.0017161954725120054
+      },
+      {
+        "omitted_doc_id": 2932,
+        "relative_loss_percent": 5.5033051146158085,
+        "change_pp": -0.001792463660654775
+      },
+      {
+        "omitted_doc_id": 2418,
+        "relative_loss_percent": 5.503107886873004,
+        "change_pp": -0.0019896914034589486
+      },
+      {
+        "omitted_doc_id": 280,
+        "relative_loss_percent": 5.507406909141754,
+        "change_pp": 0.0023093308652910594
+      },
+      {
+        "omitted_doc_id": 3592,
+        "relative_loss_percent": 5.4954819346344275,
+        "change_pp": -0.00961564364203582
+      },
+      {
+        "omitted_doc_id": 3210,
+        "relative_loss_percent": 5.505610432861663,
+        "change_pp": 0.0005128545851995625
+      },
+      {
+        "omitted_doc_id": 2413,
+        "relative_loss_percent": 5.5097665963596665,
+        "change_pp": 0.004669018083203191
+      },
+      {
+        "omitted_doc_id": 2596,
+        "relative_loss_percent": 5.50480661445214,
+        "change_pp": -0.0002909638243231427
+      },
+      {
+        "omitted_doc_id": 2399,
+        "relative_loss_percent": 5.508874686459553,
+        "change_pp": 0.003777108183089517
+      },
+      {
+        "omitted_doc_id": 446,
+        "relative_loss_percent": 5.483811594255572,
+        "change_pp": -0.021285984020891213
+      },
+      {
+        "omitted_doc_id": 3746,
+        "relative_loss_percent": 5.505066240086798,
+        "change_pp": -3.1338189665497396e-05
+      },
+      {
+        "omitted_doc_id": 1894,
+        "relative_loss_percent": 5.507560765835695,
+        "change_pp": 0.0024631875592318053
+      },
+      {
+        "omitted_doc_id": 3577,
+        "relative_loss_percent": 5.5050417176710775,
+        "change_pp": -5.586060538576021e-05
+      },
+      {
+        "omitted_doc_id": 3710,
+        "relative_loss_percent": 5.510867780040618,
+        "change_pp": 0.00577020176415477
+      },
+      {
+        "omitted_doc_id": 1576,
+        "relative_loss_percent": 5.505584055690904,
+        "change_pp": 0.0004864774144408557
+      },
+      {
+        "omitted_doc_id": 1773,
+        "relative_loss_percent": 5.48544113814613,
+        "change_pp": -0.019656440130333408
+      },
+      {
+        "omitted_doc_id": 3383,
+        "relative_loss_percent": 5.508752717843435,
+        "change_pp": 0.0036551395669714992
+      },
+      {
+        "omitted_doc_id": 4702,
+        "relative_loss_percent": 5.503855953647774,
+        "change_pp": -0.001241624628689486
+      },
+      {
+        "omitted_doc_id": 3816,
+        "relative_loss_percent": 5.499530002506248,
+        "change_pp": -0.005567575770215605
+      },
+      {
+        "omitted_doc_id": 1119,
+        "relative_loss_percent": 5.489603332137083,
+        "change_pp": -0.01549424613938033
+      },
+      {
+        "omitted_doc_id": 3760,
+        "relative_loss_percent": 5.503720611898322,
+        "change_pp": -0.001376966378141553
+      },
+      {
+        "omitted_doc_id": 2007,
+        "relative_loss_percent": 5.5074240428865995,
+        "change_pp": 0.002326464610136192
+      },
+      {
+        "omitted_doc_id": 3769,
+        "relative_loss_percent": 5.510183855873341,
+        "change_pp": 0.005086277596877409
+      },
+      {
+        "omitted_doc_id": 2370,
+        "relative_loss_percent": 5.508561376981236,
+        "change_pp": 0.003463798704772536
+      },
+      {
+        "omitted_doc_id": 3124,
+        "relative_loss_percent": 5.506397250248929,
+        "change_pp": 0.0012996719724656103
+      },
+      {
+        "omitted_doc_id": 2183,
+        "relative_loss_percent": 5.506325222419095,
+        "change_pp": 0.0012276441426317675
+      },
+      {
+        "omitted_doc_id": 1595,
+        "relative_loss_percent": 5.503658569338765,
+        "change_pp": -0.0014390089376981052
+      },
+      {
+        "omitted_doc_id": 4012,
+        "relative_loss_percent": 5.509288827138126,
+        "change_pp": 0.004191248861662444
+      },
+      {
+        "omitted_doc_id": 4129,
+        "relative_loss_percent": 5.502704613114107,
+        "change_pp": -0.002392965162356653
+      },
+      {
+        "omitted_doc_id": 402,
+        "relative_loss_percent": 5.509726265810855,
+        "change_pp": 0.004628687534391496
+      },
+      {
+        "omitted_doc_id": 2712,
+        "relative_loss_percent": 5.5092566051009095,
+        "change_pp": 0.004159026824446244
+      },
+      {
+        "omitted_doc_id": 4627,
+        "relative_loss_percent": 5.505266918208074,
+        "change_pp": 0.00016933993161050154
+      },
+      {
+        "omitted_doc_id": 3121,
+        "relative_loss_percent": 5.50520547558444,
+        "change_pp": 0.00010789730797711172
+      },
+      {
+        "omitted_doc_id": 1882,
+        "relative_loss_percent": 5.504618721568955,
+        "change_pp": -0.00047885670750869025
+      },
+      {
+        "omitted_doc_id": 1845,
+        "relative_loss_percent": 5.507076946178935,
+        "change_pp": 0.0019793679024715516
+      },
+      {
+        "omitted_doc_id": 3980,
+        "relative_loss_percent": 5.506719963100681,
+        "change_pp": 0.0016223848242180594
+      },
+      {
+        "omitted_doc_id": 2184,
+        "relative_loss_percent": 5.504555524227284,
+        "change_pp": -0.0005420540491796189
+      },
+      {
+        "omitted_doc_id": 721,
+        "relative_loss_percent": 5.506856723500064,
+        "change_pp": 0.0017591452236009886
+      },
+      {
+        "omitted_doc_id": 2989,
+        "relative_loss_percent": 5.500565773429322,
+        "change_pp": -0.004531804847140997
+      },
+      {
+        "omitted_doc_id": 1870,
+        "relative_loss_percent": 5.5024787316966695,
+        "change_pp": -0.002618846579793832
+      },
+      {
+        "omitted_doc_id": 2896,
+        "relative_loss_percent": 5.510922074753832,
+        "change_pp": 0.0058244964773690455
+      },
+      {
+        "omitted_doc_id": 2656,
+        "relative_loss_percent": 5.512540226297746,
+        "change_pp": 0.007442648021283027
+      },
+      {
+        "omitted_doc_id": 4860,
+        "relative_loss_percent": 5.50759108114105,
+        "change_pp": 0.0024935028645867163
+      },
+      {
+        "omitted_doc_id": 3101,
+        "relative_loss_percent": 5.501059005082776,
+        "change_pp": -0.004038573193687611
+      },
+      {
+        "omitted_doc_id": 772,
+        "relative_loss_percent": 5.497030841265005,
+        "change_pp": -0.008066737011458436
+      },
+      {
+        "omitted_doc_id": 1693,
+        "relative_loss_percent": 5.506780822974777,
+        "change_pp": 0.0016832446983139349
+      },
+      {
+        "omitted_doc_id": 4346,
+        "relative_loss_percent": 5.508279721495035,
+        "change_pp": 0.003182143218571909
+      },
+      {
+        "omitted_doc_id": 2557,
+        "relative_loss_percent": 5.505643923326509,
+        "change_pp": 0.0005463450500453604
+      },
+      {
+        "omitted_doc_id": 187,
+        "relative_loss_percent": 5.50412940864895,
+        "change_pp": -0.0009681696275132268
+      },
+      {
+        "omitted_doc_id": 1716,
+        "relative_loss_percent": 5.516841842269704,
+        "change_pp": 0.0117442639932408
+      },
+      {
+        "omitted_doc_id": 288,
+        "relative_loss_percent": 5.504862325603721,
+        "change_pp": -0.0002352526727422699
+      },
+      {
+        "omitted_doc_id": 4523,
+        "relative_loss_percent": 5.5027646207526315,
+        "change_pp": -0.00233295752383178
+      },
+      {
+        "omitted_doc_id": 4103,
+        "relative_loss_percent": 5.505781278673183,
+        "change_pp": 0.0006837003967197219
+      },
+      {
+        "omitted_doc_id": 600,
+        "relative_loss_percent": 5.505997411281971,
+        "change_pp": 0.0008998330055076664
+      },
+      {
+        "omitted_doc_id": 1080,
+        "relative_loss_percent": 5.504890909116611,
+        "change_pp": -0.00020666915985234624
+      },
+      {
+        "omitted_doc_id": 365,
+        "relative_loss_percent": 5.499699786725154,
+        "change_pp": -0.005397791551309261
+      },
+      {
+        "omitted_doc_id": 738,
+        "relative_loss_percent": 5.508513496864653,
+        "change_pp": 0.0034159185881899035
+      },
+      {
+        "omitted_doc_id": 1106,
+        "relative_loss_percent": 5.508511555884521,
+        "change_pp": 0.0034139776080577278
+      },
+      {
+        "omitted_doc_id": 1230,
+        "relative_loss_percent": 5.509790156290895,
+        "change_pp": 0.004692578014431348
+      },
+      {
+        "omitted_doc_id": 1002,
+        "relative_loss_percent": 5.502688060616401,
+        "change_pp": -0.002409517660062477
+      },
+      {
+        "omitted_doc_id": 3186,
+        "relative_loss_percent": 5.507212942328721,
+        "change_pp": 0.00211536405225754
+      },
+      {
+        "omitted_doc_id": 4470,
+        "relative_loss_percent": 5.5014469863563065,
+        "change_pp": -0.0036505919201568204
+      },
+      {
+        "omitted_doc_id": 4442,
+        "relative_loss_percent": 5.505727399298799,
+        "change_pp": 0.0006298210223354417
+      },
+      {
+        "omitted_doc_id": 1355,
+        "relative_loss_percent": 5.480663921851359,
+        "change_pp": -0.024433656425104644
+      },
+      {
+        "omitted_doc_id": 3742,
+        "relative_loss_percent": 5.505321121014539,
+        "change_pp": 0.0002235427380758992
+      },
+      {
+        "omitted_doc_id": 2703,
+        "relative_loss_percent": 5.509317294851979,
+        "change_pp": 0.004219716575515342
+      },
+      {
+        "omitted_doc_id": 2663,
+        "relative_loss_percent": 5.510014353401349,
+        "change_pp": 0.004916775124885753
+      },
+      {
+        "omitted_doc_id": 1493,
+        "relative_loss_percent": 5.503271971235457,
+        "change_pp": -0.0018256070410060943
+      },
+      {
+        "omitted_doc_id": 32,
+        "relative_loss_percent": 5.505875336984922,
+        "change_pp": 0.0007777587084589754
+      },
+      {
+        "omitted_doc_id": 1769,
+        "relative_loss_percent": 5.506234827986378,
+        "change_pp": 0.0011372497099149115
+      },
+      {
+        "omitted_doc_id": 4295,
+        "relative_loss_percent": 5.507865650467592,
+        "change_pp": 0.00276807219112829
+      },
+      {
+        "omitted_doc_id": 3642,
+        "relative_loss_percent": 5.503076255532546,
+        "change_pp": -0.0020213227439169756
+      },
+      {
+        "omitted_doc_id": 1332,
+        "relative_loss_percent": 5.506992600917293,
+        "change_pp": 0.0018950226408298576
+      },
+      {
+        "omitted_doc_id": 2687,
+        "relative_loss_percent": 5.509226473275719,
+        "change_pp": 0.004128894999255728
+      },
+      {
+        "omitted_doc_id": 4676,
+        "relative_loss_percent": 5.509456430649107,
+        "change_pp": 0.00435885237264344
+      },
+      {
+        "omitted_doc_id": 1083,
+        "relative_loss_percent": 5.509682856675213,
+        "change_pp": 0.004585278398749892
+      },
+      {
+        "omitted_doc_id": 1792,
+        "relative_loss_percent": 5.5061757173549,
+        "change_pp": 0.0010781390784364575
+      },
+      {
+        "omitted_doc_id": 3786,
+        "relative_loss_percent": 5.504133989187476,
+        "change_pp": -0.0009635890889869714
+      },
+      {
+        "omitted_doc_id": 808,
+        "relative_loss_percent": 5.508624928845252,
+        "change_pp": 0.003527350568788279
+      },
+      {
+        "omitted_doc_id": 3103,
+        "relative_loss_percent": 5.507043585870286,
+        "change_pp": 0.001946007593822685
+      },
+      {
+        "omitted_doc_id": 1235,
+        "relative_loss_percent": 5.5058976190376585,
+        "change_pp": 0.0008000407611952198
+      },
+      {
+        "omitted_doc_id": 1863,
+        "relative_loss_percent": 5.507004810068228,
+        "change_pp": 0.001907231791764552
+      },
+      {
+        "omitted_doc_id": 3730,
+        "relative_loss_percent": 5.508416841609387,
+        "change_pp": 0.003319263332923761
+      },
+      {
+        "omitted_doc_id": 2079,
+        "relative_loss_percent": 5.509672224112094,
+        "change_pp": 0.004574645835631053
+      },
+      {
+        "omitted_doc_id": 1735,
+        "relative_loss_percent": 5.506563002390608,
+        "change_pp": 0.001465424114144298
+      },
+      {
+        "omitted_doc_id": 3328,
+        "relative_loss_percent": 5.50620306991374,
+        "change_pp": 0.0011054916372765788
+      },
+      {
+        "omitted_doc_id": 4270,
+        "relative_loss_percent": 5.501142530582492,
+        "change_pp": -0.003955047693970926
+      },
+      {
+        "omitted_doc_id": 2969,
+        "relative_loss_percent": 5.50888183472944,
+        "change_pp": 0.003784256452976642
+      },
+      {
+        "omitted_doc_id": 2979,
+        "relative_loss_percent": 5.506935919683875,
+        "change_pp": 0.001838341407411903
+      },
+      {
+        "omitted_doc_id": 944,
+        "relative_loss_percent": 5.500491263266749,
+        "change_pp": -0.004606315009714201
+      },
+      {
+        "omitted_doc_id": 3639,
+        "relative_loss_percent": 5.505197738350409,
+        "change_pp": 0.00010016007394586524
+      },
+      {
+        "omitted_doc_id": 977,
+        "relative_loss_percent": 5.5057950537150235,
+        "change_pp": 0.0006974754385602466
+      },
+      {
+        "omitted_doc_id": 4418,
+        "relative_loss_percent": 5.5045357927737015,
+        "change_pp": -0.000561785502761758
+      },
+      {
+        "omitted_doc_id": 1170,
+        "relative_loss_percent": 5.5076282826758804,
+        "change_pp": 0.0025307043994171607
+      },
+      {
+        "omitted_doc_id": 2217,
+        "relative_loss_percent": 5.508691256759968,
+        "change_pp": 0.0035936784835044477
+      },
+      {
+        "omitted_doc_id": 1126,
+        "relative_loss_percent": 5.50679040066091,
+        "change_pp": 0.0016928223844470125
+      },
+      {
+        "omitted_doc_id": 2828,
+        "relative_loss_percent": 5.502928282237662,
+        "change_pp": -0.002169296038800894
+      },
+      {
+        "omitted_doc_id": 4826,
+        "relative_loss_percent": 5.5013683332939545,
+        "change_pp": -0.003729244982508817
+      },
+      {
+        "omitted_doc_id": 3982,
+        "relative_loss_percent": 5.507048291890437,
+        "change_pp": 0.001950713613974031
+      },
+      {
+        "omitted_doc_id": 1006,
+        "relative_loss_percent": 5.502470009203653,
+        "change_pp": -0.002627569072810587
+      },
+      {
+        "omitted_doc_id": 2577,
+        "relative_loss_percent": 5.506577348417374,
+        "change_pp": 0.00147977014091083
+      },
+      {
+        "omitted_doc_id": 3188,
+        "relative_loss_percent": 5.503775135721667,
+        "change_pp": -0.0013224425547964103
+      },
+      {
+        "omitted_doc_id": 113,
+        "relative_loss_percent": 5.5078179630749124,
+        "change_pp": 0.0027203847984491603
+      },
+      {
+        "omitted_doc_id": 3559,
+        "relative_loss_percent": 5.508615441129505,
+        "change_pp": 0.0035178628530418976
+      },
+      {
+        "omitted_doc_id": 71,
+        "relative_loss_percent": 5.510281309887088,
+        "change_pp": 0.005183731610625131
+      },
+      {
+        "omitted_doc_id": 2190,
+        "relative_loss_percent": 5.506615891183464,
+        "change_pp": 0.001518312907000663
+      },
+      {
+        "omitted_doc_id": 1305,
+        "relative_loss_percent": 5.509290500758146,
+        "change_pp": 0.004192922481682793
+      },
+      {
+        "omitted_doc_id": 988,
+        "relative_loss_percent": 5.507595772134044,
+        "change_pp": 0.002498193857580766
+      },
+      {
+        "omitted_doc_id": 352,
+        "relative_loss_percent": 5.507457808147009,
+        "change_pp": 0.002360229870546071
+      },
+      {
+        "omitted_doc_id": 4514,
+        "relative_loss_percent": 5.506869966802208,
+        "change_pp": 0.0017723885257447947
+      },
+      {
+        "omitted_doc_id": 1265,
+        "relative_loss_percent": 5.510660097059916,
+        "change_pp": 0.00556251878345293
+      },
+      {
+        "omitted_doc_id": 1105,
+        "relative_loss_percent": 5.50579544541272,
+        "change_pp": 0.0006978671362567468
+      },
+      {
+        "omitted_doc_id": 3921,
+        "relative_loss_percent": 5.508773174382253,
+        "change_pp": 0.0036755961057899356
+      },
+      {
+        "omitted_doc_id": 2100,
+        "relative_loss_percent": 5.501881276327425,
+        "change_pp": -0.003216301949038325
+      },
+      {
+        "omitted_doc_id": 4557,
+        "relative_loss_percent": 5.504280943777862,
+        "change_pp": -0.0008166344986015872
+      },
+      {
+        "omitted_doc_id": 1191,
+        "relative_loss_percent": 5.506965614690662,
+        "change_pp": 0.0018680364141987482
+      },
+      {
+        "omitted_doc_id": 2797,
+        "relative_loss_percent": 5.505719757501137,
+        "change_pp": 0.0006221792246741131
+      },
+      {
+        "omitted_doc_id": 164,
+        "relative_loss_percent": 5.5039147410749445,
+        "change_pp": -0.0011828372015187938
+      },
+      {
+        "omitted_doc_id": 423,
+        "relative_loss_percent": 5.503174870095351,
+        "change_pp": -0.001922708181112398
+      },
+      {
+        "omitted_doc_id": 3244,
+        "relative_loss_percent": 5.506276149925515,
+        "change_pp": 0.001178571649051996
+      },
+      {
+        "omitted_doc_id": 902,
+        "relative_loss_percent": 5.51110442863787,
+        "change_pp": 0.006006850361406357
+      },
+      {
+        "omitted_doc_id": 4439,
+        "relative_loss_percent": 5.5056364647710465,
+        "change_pp": 0.0005388864945832239
+      },
+      {
+        "omitted_doc_id": 2279,
+        "relative_loss_percent": 5.50527178337421,
+        "change_pp": 0.00017420509774712656
+      },
+      {
+        "omitted_doc_id": 4499,
+        "relative_loss_percent": 5.507458740433813,
+        "change_pp": 0.0023611621573493835
+      },
+      {
+        "omitted_doc_id": 4335,
+        "relative_loss_percent": 5.508594907187958,
+        "change_pp": 0.0034973289114947903
+      },
+      {
+        "omitted_doc_id": 1317,
+        "relative_loss_percent": 5.507294654191397,
+        "change_pp": 0.002197075914933677
+      },
+      {
+        "omitted_doc_id": 4643,
+        "relative_loss_percent": 5.506415430610212,
+        "change_pp": 0.0013178523337487036
+      },
+      {
+        "omitted_doc_id": 995,
+        "relative_loss_percent": 5.506726839387777,
+        "change_pp": 0.0016292611113133404
+      },
+      {
+        "omitted_doc_id": 2754,
+        "relative_loss_percent": 5.5081085989145295,
+        "change_pp": 0.003011020638066242
+      },
+      {
+        "omitted_doc_id": 4294,
+        "relative_loss_percent": 5.507904071345804,
+        "change_pp": 0.0028064930693405543
+      },
+      {
+        "omitted_doc_id": 305,
+        "relative_loss_percent": 5.508657959526286,
+        "change_pp": 0.0035603812498230525
+      },
+      {
+        "omitted_doc_id": 3690,
+        "relative_loss_percent": 5.5079916960280695,
+        "change_pp": 0.0028941177516061956
+      },
+      {
+        "omitted_doc_id": 3152,
+        "relative_loss_percent": 5.507999404270758,
+        "change_pp": 0.002901825994294782
+      },
+      {
+        "omitted_doc_id": 3652,
+        "relative_loss_percent": 5.51077163570286,
+        "change_pp": 0.005674057426396928
+      },
+      {
+        "omitted_doc_id": 1473,
+        "relative_loss_percent": 5.5045517644837005,
+        "change_pp": -0.0005458137927627504
+      },
+      {
+        "omitted_doc_id": 790,
+        "relative_loss_percent": 5.50734058074307,
+        "change_pp": 0.0022430024666064696
+      },
+      {
+        "omitted_doc_id": 625,
+        "relative_loss_percent": 5.507728258264222,
+        "change_pp": 0.0026306799877584552
+      },
+      {
+        "omitted_doc_id": 1388,
+        "relative_loss_percent": 5.507476089865704,
+        "change_pp": 0.0023785115892405173
+      },
+      {
+        "omitted_doc_id": 3983,
+        "relative_loss_percent": 5.486660947381372,
+        "change_pp": -0.018436630895091177
+      },
+      {
+        "omitted_doc_id": 991,
+        "relative_loss_percent": 5.506317957780271,
+        "change_pp": 0.0012203795038079335
+      },
+      {
+        "omitted_doc_id": 87,
+        "relative_loss_percent": 5.509912923355609,
+        "change_pp": 0.004815345079145494
+      },
+      {
+        "omitted_doc_id": 4114,
+        "relative_loss_percent": 5.506169324240329,
+        "change_pp": 0.0010717459638653892
+      },
+      {
+        "omitted_doc_id": 3412,
+        "relative_loss_percent": 5.5080126267949,
+        "change_pp": 0.0029150485184370467
+      },
+      {
+        "omitted_doc_id": 293,
+        "relative_loss_percent": 5.507513738865333,
+        "change_pp": 0.0024161605888695092
+      },
+      {
+        "omitted_doc_id": 1828,
+        "relative_loss_percent": 5.476368325402392,
+        "change_pp": -0.028729252874071243
+      },
+      {
+        "omitted_doc_id": 1961,
+        "relative_loss_percent": 5.506647654979813,
+        "change_pp": 0.00155007670334939
+      },
+      {
+        "omitted_doc_id": 905,
+        "relative_loss_percent": 5.505952598580777,
+        "change_pp": 0.0008550203043133919
+      },
+      {
+        "omitted_doc_id": 4065,
+        "relative_loss_percent": 5.505541406725012,
+        "change_pp": 0.00044382844854862213
+      },
+      {
+        "omitted_doc_id": 2984,
+        "relative_loss_percent": 5.507855191548239,
+        "change_pp": 0.002757613271775483
+      },
+      {
+        "omitted_doc_id": 643,
+        "relative_loss_percent": 5.501871700498784,
+        "change_pp": -0.0032258777776794645
+      },
+      {
+        "omitted_doc_id": 2281,
+        "relative_loss_percent": 5.508020668373259,
+        "change_pp": 0.0029230900967958107
+      },
+      {
+        "omitted_doc_id": 3264,
+        "relative_loss_percent": 5.471189386511943,
+        "change_pp": -0.03390819176452009
+      },
+      {
+        "omitted_doc_id": 3699,
+        "relative_loss_percent": 5.507188141363284,
+        "change_pp": 0.0020905630868206515
+      },
+      {
+        "omitted_doc_id": 1983,
+        "relative_loss_percent": 5.507495503797344,
+        "change_pp": 0.002397925520880584
+      },
+      {
+        "omitted_doc_id": 1025,
+        "relative_loss_percent": 5.502362217743495,
+        "change_pp": -0.0027353605329683006
+      },
+      {
+        "omitted_doc_id": 2128,
+        "relative_loss_percent": 5.508473423917715,
+        "change_pp": 0.0033758456412513738
+      },
+      {
+        "omitted_doc_id": 760,
+        "relative_loss_percent": 5.505292254794658,
+        "change_pp": 0.00019467651819482512
+      },
+      {
+        "omitted_doc_id": 2675,
+        "relative_loss_percent": 5.506910487597394,
+        "change_pp": 0.0018129093209307001
+      },
+      {
+        "omitted_doc_id": 2862,
+        "relative_loss_percent": 5.504850568741326,
+        "change_pp": -0.0002470095351370105
+      },
+      {
+        "omitted_doc_id": 4211,
+        "relative_loss_percent": 5.508803068294399,
+        "change_pp": 0.003705490017935631
+      },
+      {
+        "omitted_doc_id": 1927,
+        "relative_loss_percent": 5.477866882686655,
+        "change_pp": -0.027230695589808285
+      },
+      {
+        "omitted_doc_id": 3666,
+        "relative_loss_percent": 5.506960760453938,
+        "change_pp": 0.0018631821774750534
+      },
+      {
+        "omitted_doc_id": 1738,
+        "relative_loss_percent": 5.505773384632628,
+        "change_pp": 0.0006758063561651539
+      },
+      {
+        "omitted_doc_id": 1362,
+        "relative_loss_percent": 5.508763929478633,
+        "change_pp": 0.0036663512021695155
+      },
+      {
+        "omitted_doc_id": 1116,
+        "relative_loss_percent": 5.501730346311096,
+        "change_pp": -0.0033672319653677008
+      },
+      {
+        "omitted_doc_id": 3390,
+        "relative_loss_percent": 5.50163467865159,
+        "change_pp": -0.003462899624873117
+      },
+      {
+        "omitted_doc_id": 3796,
+        "relative_loss_percent": 5.507570816162954,
+        "change_pp": 0.0024732378864911198
+      },
+      {
+        "omitted_doc_id": 2507,
+        "relative_loss_percent": 5.506418125075818,
+        "change_pp": 0.0013205467993548936
+      },
+      {
+        "omitted_doc_id": 3844,
+        "relative_loss_percent": 5.508974246727494,
+        "change_pp": 0.0038766684510305183
+      },
+      {
+        "omitted_doc_id": 3595,
+        "relative_loss_percent": 5.50194850335517,
+        "change_pp": -0.003149074921293682
+      },
+      {
+        "omitted_doc_id": 3140,
+        "relative_loss_percent": 5.5062082968810655,
+        "change_pp": 0.0011107186046022122
+      },
+      {
+        "omitted_doc_id": 3672,
+        "relative_loss_percent": 5.5023975022511,
+        "change_pp": -0.002700076025363707
+      },
+      {
+        "omitted_doc_id": 1173,
+        "relative_loss_percent": 5.507491060911285,
+        "change_pp": 0.002393482634821531
+      },
+      {
+        "omitted_doc_id": 2249,
+        "relative_loss_percent": 5.505290635721716,
+        "change_pp": 0.0001930574452524425
+      },
+      {
+        "omitted_doc_id": 3455,
+        "relative_loss_percent": 5.509977035304714,
+        "change_pp": 0.0048794570282506555
+      },
+      {
+        "omitted_doc_id": 3487,
+        "relative_loss_percent": 5.506126304838133,
+        "change_pp": 0.001028726561669302
+      },
+      {
+        "omitted_doc_id": 51,
+        "relative_loss_percent": 5.508905124324848,
+        "change_pp": 0.0038075460483844026
+      },
+      {
+        "omitted_doc_id": 4402,
+        "relative_loss_percent": 5.498491733576638,
+        "change_pp": -0.00660584469982517
+      },
+      {
+        "omitted_doc_id": 4701,
+        "relative_loss_percent": 5.510307207190546,
+        "change_pp": 0.005209628914082387
+      },
+      {
+        "omitted_doc_id": 649,
+        "relative_loss_percent": 5.510201938364645,
+        "change_pp": 0.005104360088181714
+      },
+      {
+        "omitted_doc_id": 2842,
+        "relative_loss_percent": 5.505411865724774,
+        "change_pp": 0.0003142874483108571
+      },
+      {
+        "omitted_doc_id": 217,
+        "relative_loss_percent": 5.507725237289196,
+        "change_pp": 0.0026276590127327637
+      },
+      {
+        "omitted_doc_id": 2520,
+        "relative_loss_percent": 5.510908520181856,
+        "change_pp": 0.005810941905393108
+      },
+      {
+        "omitted_doc_id": 3603,
+        "relative_loss_percent": 5.505916303355551,
+        "change_pp": 0.0008187250790880896
+      },
+      {
+        "omitted_doc_id": 319,
+        "relative_loss_percent": 5.505944704548438,
+        "change_pp": 0.0008471262719744743
+      },
+      {
+        "omitted_doc_id": 3273,
+        "relative_loss_percent": 5.509078585965921,
+        "change_pp": 0.0039810076894575275
+      },
+      {
+        "omitted_doc_id": 679,
+        "relative_loss_percent": 5.505330709317469,
+        "change_pp": 0.0002331310410053078
+      },
+      {
+        "omitted_doc_id": 4437,
+        "relative_loss_percent": 5.5066670491524805,
+        "change_pp": 0.0015694708760172205
+      },
+      {
+        "omitted_doc_id": 592,
+        "relative_loss_percent": 5.489160543701632,
+        "change_pp": -0.015937034574831088
+      },
+      {
+        "omitted_doc_id": 1932,
+        "relative_loss_percent": 5.506513109005495,
+        "change_pp": 0.0014155307290319996
+      },
+      {
+        "omitted_doc_id": 4365,
+        "relative_loss_percent": 5.506553129374359,
+        "change_pp": 0.0014555510978953023
+      },
+      {
+        "omitted_doc_id": 4021,
+        "relative_loss_percent": 5.505077358329369,
+        "change_pp": -2.021994709444641e-05
+      },
+      {
+        "omitted_doc_id": 4047,
+        "relative_loss_percent": 5.502664319000505,
+        "change_pp": -0.002433259275957944
+      },
+      {
+        "omitted_doc_id": 1259,
+        "relative_loss_percent": 5.501134573808053,
+        "change_pp": -0.003963004468410247
+      },
+      {
+        "omitted_doc_id": 2058,
+        "relative_loss_percent": 5.506914636766491,
+        "change_pp": 0.0018170584900278897
+      },
+      {
+        "omitted_doc_id": 2560,
+        "relative_loss_percent": 5.50465633389019,
+        "change_pp": -0.00044124438627335394
+      },
+      {
+        "omitted_doc_id": 3876,
+        "relative_loss_percent": 5.505360624390576,
+        "change_pp": 0.0002630461141128748
+      },
+      {
+        "omitted_doc_id": 1789,
+        "relative_loss_percent": 5.502692456311276,
+        "change_pp": -0.0024051219651877176
+      },
+      {
+        "omitted_doc_id": 1307,
+        "relative_loss_percent": 5.50746017040511,
+        "change_pp": 0.0023625921286463125
+      },
+      {
+        "omitted_doc_id": 3930,
+        "relative_loss_percent": 5.5080332663286935,
+        "change_pp": 0.002935688052230212
+      },
+      {
+        "omitted_doc_id": 2408,
+        "relative_loss_percent": 5.50291021417304,
+        "change_pp": -0.0021873641034231284
+      },
+      {
+        "omitted_doc_id": 4555,
+        "relative_loss_percent": 5.507033446478826,
+        "change_pp": 0.0019358682023629115
+      },
+      {
+        "omitted_doc_id": 4539,
+        "relative_loss_percent": 5.506366740158342,
+        "change_pp": 0.0012691618818783112
+      },
+      {
+        "omitted_doc_id": 490,
+        "relative_loss_percent": 5.508521932377164,
+        "change_pp": 0.003424354100700633
+      },
+      {
+        "omitted_doc_id": 1264,
+        "relative_loss_percent": 5.488830724438398,
+        "change_pp": -0.016266853838065032
+      },
+      {
+        "omitted_doc_id": 418,
+        "relative_loss_percent": 5.504630162650637,
+        "change_pp": -0.0004674156258266393
+      },
+      {
+        "omitted_doc_id": 413,
+        "relative_loss_percent": 5.485470616468469,
+        "change_pp": -0.019626961807994725
+      },
+      {
+        "omitted_doc_id": 1134,
+        "relative_loss_percent": 5.5023949414072515,
+        "change_pp": -0.002702636869211794
+      },
+      {
+        "omitted_doc_id": 2320,
+        "relative_loss_percent": 5.510290251487637,
+        "change_pp": 0.005192673211174004
+      },
+      {
+        "omitted_doc_id": 862,
+        "relative_loss_percent": 5.508513719907748,
+        "change_pp": 0.003416141631285008
+      },
+      {
+        "omitted_doc_id": 3691,
+        "relative_loss_percent": 5.49871389634351,
+        "change_pp": -0.006383681932953245
+      },
+      {
+        "omitted_doc_id": 330,
+        "relative_loss_percent": 5.508908718856209,
+        "change_pp": 0.003811140579745853
+      },
+      {
+        "omitted_doc_id": 2191,
+        "relative_loss_percent": 5.506839863727331,
+        "change_pp": 0.00174228545086752
+      },
+      {
+        "omitted_doc_id": 4216,
+        "relative_loss_percent": 5.503239348881728,
+        "change_pp": -0.0018582293947355666
+      },
+      {
+        "omitted_doc_id": 693,
+        "relative_loss_percent": 5.498750217304993,
+        "change_pp": -0.006347360971470373
+      },
+      {
+        "omitted_doc_id": 3938,
+        "relative_loss_percent": 5.503044311584815,
+        "change_pp": -0.0020532666916484033
+      },
+      {
+        "omitted_doc_id": 279,
+        "relative_loss_percent": 5.506663512515075,
+        "change_pp": 0.0015659342386120656
+      },
+      {
+        "omitted_doc_id": 2971,
+        "relative_loss_percent": 5.506346634124948,
+        "change_pp": 0.0012490558484845593
+      },
+      {
+        "omitted_doc_id": 1463,
+        "relative_loss_percent": 5.506388050944655,
+        "change_pp": 0.0012904726681917111
+      },
+      {
+        "omitted_doc_id": 94,
+        "relative_loss_percent": 5.508292302591022,
+        "change_pp": 0.0031947243145591386
+      },
+      {
+        "omitted_doc_id": 298,
+        "relative_loss_percent": 5.50637790887063,
+        "change_pp": 0.0012803305941666565
+      },
+      {
+        "omitted_doc_id": 1578,
+        "relative_loss_percent": 5.511525987891441,
+        "change_pp": 0.006428409614978037
+      },
+      {
+        "omitted_doc_id": 1995,
+        "relative_loss_percent": 5.494464831960011,
+        "change_pp": -0.01063274631645239
+      },
+      {
+        "omitted_doc_id": 2986,
+        "relative_loss_percent": 5.50605615784292,
+        "change_pp": 0.0009585795664568408
+      },
+      {
+        "omitted_doc_id": 1316,
+        "relative_loss_percent": 5.508941200576145,
+        "change_pp": 0.003843622299681826
+      },
+      {
+        "omitted_doc_id": 3508,
+        "relative_loss_percent": 5.505299212250603,
+        "change_pp": 0.00020163397413952566
+      },
+      {
+        "omitted_doc_id": 1934,
+        "relative_loss_percent": 5.5062235161218,
+        "change_pp": 0.0011259378453365443
+      },
+      {
+        "omitted_doc_id": 494,
+        "relative_loss_percent": 5.507550236589309,
+        "change_pp": 0.0024526583128459123
+      },
+      {
+        "omitted_doc_id": 904,
+        "relative_loss_percent": 5.502216299101681,
+        "change_pp": -0.002881279174782314
+      },
+      {
+        "omitted_doc_id": 364,
+        "relative_loss_percent": 5.508289574969272,
+        "change_pp": 0.003191996692808452
+      },
+      {
+        "omitted_doc_id": 3393,
+        "relative_loss_percent": 5.507224873307548,
+        "change_pp": 0.002127295031084664
+      },
+      {
+        "omitted_doc_id": 3062,
+        "relative_loss_percent": 5.5075628109999775,
+        "change_pp": 0.002465232723514177
+      },
+      {
+        "omitted_doc_id": 2650,
+        "relative_loss_percent": 5.507695348922925,
+        "change_pp": 0.0025977706464619388
+      },
+      {
+        "omitted_doc_id": 1764,
+        "relative_loss_percent": 5.507729783425397,
+        "change_pp": 0.0026322051489335863
+      },
+      {
+        "omitted_doc_id": 4615,
+        "relative_loss_percent": 5.5059550375135435,
+        "change_pp": 0.0008574592370802492
+      },
+      {
+        "omitted_doc_id": 853,
+        "relative_loss_percent": 5.506496786197945,
+        "change_pp": 0.0013992079214819597
+      },
+      {
+        "omitted_doc_id": 2366,
+        "relative_loss_percent": 5.492708114609135,
+        "change_pp": -0.012389463667328293
+      },
+      {
+        "omitted_doc_id": 4741,
+        "relative_loss_percent": 5.507191878825712,
+        "change_pp": 0.002094300549249084
+      },
+      {
+        "omitted_doc_id": 2203,
+        "relative_loss_percent": 5.507077482215106,
+        "change_pp": 0.0019799039386425576
+      },
+      {
+        "omitted_doc_id": 3271,
+        "relative_loss_percent": 5.50907173523465,
+        "change_pp": 0.00397415695818637
+      },
+      {
+        "omitted_doc_id": 1530,
+        "relative_loss_percent": 5.499516749257816,
+        "change_pp": -0.005580829018647648
+      },
+      {
+        "omitted_doc_id": 4151,
+        "relative_loss_percent": 5.503930769668219,
+        "change_pp": -0.0011668086082439189
+      },
+      {
+        "omitted_doc_id": 86,
+        "relative_loss_percent": 5.505734999375833,
+        "change_pp": 0.0006374210993698171
+      },
+      {
+        "omitted_doc_id": 4816,
+        "relative_loss_percent": 5.509337111211554,
+        "change_pp": 0.004239532935090828
+      },
+      {
+        "omitted_doc_id": 4511,
+        "relative_loss_percent": 5.505994232715716,
+        "change_pp": 0.0008966544392530196
+      },
+      {
+        "omitted_doc_id": 3537,
+        "relative_loss_percent": 5.507595739238602,
+        "change_pp": 0.00249816096213884
+      },
+      {
+        "omitted_doc_id": 813,
+        "relative_loss_percent": 5.504454201834541,
+        "change_pp": -0.0006433764419222499
+      },
+      {
+        "omitted_doc_id": 1746,
+        "relative_loss_percent": 5.467380784806375,
+        "change_pp": -0.03771679347008838
+      },
+      {
+        "omitted_doc_id": 1300,
+        "relative_loss_percent": 5.5090141765748335,
+        "change_pp": 0.003916598298370211
+      },
+      {
+        "omitted_doc_id": 3669,
+        "relative_loss_percent": 5.507953929253784,
+        "change_pp": 0.00285635097732051
+      },
+      {
+        "omitted_doc_id": 758,
+        "relative_loss_percent": 5.502808051350416,
+        "change_pp": -0.002289526926047003
+      },
+      {
+        "omitted_doc_id": 59,
+        "relative_loss_percent": 5.50595663389426,
+        "change_pp": 0.0008590556177967557
+      },
+      {
+        "omitted_doc_id": 1926,
+        "relative_loss_percent": 5.508465006028862,
+        "change_pp": 0.003367427752398733
+      },
+      {
+        "omitted_doc_id": 2307,
+        "relative_loss_percent": 5.503326903668859,
+        "change_pp": -0.0017706746076040503
+      },
+      {
+        "omitted_doc_id": 2078,
+        "relative_loss_percent": 5.508980504806105,
+        "change_pp": 0.003882926529641395
+      },
+      {
+        "omitted_doc_id": 3763,
+        "relative_loss_percent": 5.504847039241079,
+        "change_pp": -0.00025053903538463373
+      },
+      {
+        "omitted_doc_id": 169,
+        "relative_loss_percent": 5.50772204719856,
+        "change_pp": 0.0026244689220966677
+      },
+      {
+        "omitted_doc_id": 2843,
+        "relative_loss_percent": 5.50458169971213,
+        "change_pp": -0.0005158785643333275
+      },
+      {
+        "omitted_doc_id": 3661,
+        "relative_loss_percent": 5.507614340908873,
+        "change_pp": 0.0025167626324096304
+      },
+      {
+        "omitted_doc_id": 1024,
+        "relative_loss_percent": 5.503864584764417,
+        "change_pp": -0.0012329935120458657
+      },
+      {
+        "omitted_doc_id": 380,
+        "relative_loss_percent": 5.510307981733686,
+        "change_pp": 0.005210403457223123
+      },
+      {
+        "omitted_doc_id": 1840,
+        "relative_loss_percent": 5.508583283160773,
+        "change_pp": 0.0034857048843095484
+      },
+      {
+        "omitted_doc_id": 1914,
+        "relative_loss_percent": 5.506217237789746,
+        "change_pp": 0.0011196595132823006
+      },
+      {
+        "omitted_doc_id": 4766,
+        "relative_loss_percent": 5.502695431718552,
+        "change_pp": -0.0024021465579115997
+      },
+      {
+        "omitted_doc_id": 3417,
+        "relative_loss_percent": 5.498776662977112,
+        "change_pp": -0.006320915299351526
+      },
+      {
+        "omitted_doc_id": 761,
+        "relative_loss_percent": 5.5093055829084525,
+        "change_pp": 0.004208004631989226
+      },
+      {
+        "omitted_doc_id": 3777,
+        "relative_loss_percent": 5.506577151154324,
+        "change_pp": 0.001479572877860491
+      },
+      {
+        "omitted_doc_id": 1573,
+        "relative_loss_percent": 5.506427289578264,
+        "change_pp": 0.0013297113018007067
+      },
+      {
+        "omitted_doc_id": 4570,
+        "relative_loss_percent": 5.506559959415336,
+        "change_pp": 0.0014623811388725372
+      },
+      {
+        "omitted_doc_id": 4133,
+        "relative_loss_percent": 5.5104794753825015,
+        "change_pp": 0.005381897106038203
+      },
+      {
+        "omitted_doc_id": 1534,
+        "relative_loss_percent": 5.509559241009865,
+        "change_pp": 0.004461662733401539
+      },
+      {
+        "omitted_doc_id": 1128,
+        "relative_loss_percent": 5.502486497995385,
+        "change_pp": -0.0026110802810785927
+      },
+      {
+        "omitted_doc_id": 1614,
+        "relative_loss_percent": 5.504578705734597,
+        "change_pp": -0.000518872541865889
+      },
+      {
+        "omitted_doc_id": 476,
+        "relative_loss_percent": 5.50157034224279,
+        "change_pp": -0.003527236033673553
+      },
+      {
+        "omitted_doc_id": 2236,
+        "relative_loss_percent": 5.507370236576681,
+        "change_pp": 0.0022726583002175005
+      },
+      {
+        "omitted_doc_id": 304,
+        "relative_loss_percent": 5.5115804577324345,
+        "change_pp": 0.006482879455971258
+      },
+      {
+        "omitted_doc_id": 1728,
+        "relative_loss_percent": 5.505534434716375,
+        "change_pp": 0.0004368564399115371
+      },
+      {
+        "omitted_doc_id": 361,
+        "relative_loss_percent": 5.506100626736732,
+        "change_pp": 0.0010030484602685519
+      },
+      {
+        "omitted_doc_id": 2715,
+        "relative_loss_percent": 5.5056309092288425,
+        "change_pp": 0.000533330952379174
+      },
+      {
+        "omitted_doc_id": 900,
+        "relative_loss_percent": 5.508012627528136,
+        "change_pp": 0.002915049251672741
+      },
+      {
+        "omitted_doc_id": 475,
+        "relative_loss_percent": 5.507519369031333,
+        "change_pp": 0.0024217907548695905
+      },
+      {
+        "omitted_doc_id": 2584,
+        "relative_loss_percent": 5.506542421985849,
+        "change_pp": 0.0014448437093861344
+      },
+      {
+        "omitted_doc_id": 3171,
+        "relative_loss_percent": 5.509295310826667,
+        "change_pp": 0.0041977325502040586
+      },
+      {
+        "omitted_doc_id": 1318,
+        "relative_loss_percent": 5.507795762171508,
+        "change_pp": 0.0026981838950446146
+      },
+      {
+        "omitted_doc_id": 16,
+        "relative_loss_percent": 5.503738612473019,
+        "change_pp": -0.0013589658034440788
+      },
+      {
+        "omitted_doc_id": 2767,
+        "relative_loss_percent": 5.501882043290074,
+        "change_pp": -0.003215534986389379
+      },
+      {
+        "omitted_doc_id": 586,
+        "relative_loss_percent": 5.5051116730407745,
+        "change_pp": 1.4094764311245456e-05
+      },
+      {
+        "omitted_doc_id": 4277,
+        "relative_loss_percent": 5.512266032281943,
+        "change_pp": 0.0071684540054794965
+      },
+      {
+        "omitted_doc_id": 443,
+        "relative_loss_percent": 5.506838982627249,
+        "change_pp": 0.0017414043507857357
+      },
+      {
+        "omitted_doc_id": 4827,
+        "relative_loss_percent": 5.51168427237354,
+        "change_pp": 0.006586694097077128
+      },
+      {
+        "omitted_doc_id": 3981,
+        "relative_loss_percent": 5.50611567318362,
+        "change_pp": 0.0010180949071569856
+      },
+      {
+        "omitted_doc_id": 1638,
+        "relative_loss_percent": 5.509505921126712,
+        "change_pp": 0.004408342850248381
+      },
+      {
+        "omitted_doc_id": 4074,
+        "relative_loss_percent": 5.508676574537041,
+        "change_pp": 0.0035789962605781156
+      },
+      {
+        "omitted_doc_id": 860,
+        "relative_loss_percent": 5.506645562260348,
+        "change_pp": 0.001547983983885004
+      },
+      {
+        "omitted_doc_id": 2288,
+        "relative_loss_percent": 5.508706997380464,
+        "change_pp": 0.0036094191040003665
+      },
+      {
+        "omitted_doc_id": 4748,
+        "relative_loss_percent": 5.506136017362406,
+        "change_pp": 0.0010384390859430326
+      },
+      {
+        "omitted_doc_id": 1806,
+        "relative_loss_percent": 5.505427422549203,
+        "change_pp": 0.0003298442727395212
+      },
+      {
+        "omitted_doc_id": 3335,
+        "relative_loss_percent": 5.504735734508781,
+        "change_pp": -0.0003618437676822239
+      },
+      {
+        "omitted_doc_id": 4560,
+        "relative_loss_percent": 5.5078481284310365,
+        "change_pp": 0.0027505501545732614
+      },
+      {
+        "omitted_doc_id": 3776,
+        "relative_loss_percent": 5.505822606968724,
+        "change_pp": 0.0007250286922610982
+      },
+      {
+        "omitted_doc_id": 4125,
+        "relative_loss_percent": 5.505147278422617,
+        "change_pp": 4.970014615413021e-05
+      },
+      {
+        "omitted_doc_id": 4458,
+        "relative_loss_percent": 5.5014878633282915,
+        "change_pp": -0.0036097149481717494
+      },
+      {
+        "omitted_doc_id": 3505,
+        "relative_loss_percent": 5.508910324648819,
+        "change_pp": 0.0038127463723558463
+      },
+      {
+        "omitted_doc_id": 1324,
+        "relative_loss_percent": 5.506549745933054,
+        "change_pp": 0.0014521676565903974
+      },
+      {
+        "omitted_doc_id": 3679,
+        "relative_loss_percent": 5.501923722815816,
+        "change_pp": -0.0031738554606475233
+      },
+      {
+        "omitted_doc_id": 3242,
+        "relative_loss_percent": 5.506241631248399,
+        "change_pp": 0.0011440529719353165
+      },
+      {
+        "omitted_doc_id": 1930,
+        "relative_loss_percent": 5.50490091178768,
+        "change_pp": -0.00019666648878313708
+      },
+      {
+        "omitted_doc_id": 952,
+        "relative_loss_percent": 5.510581640578693,
+        "change_pp": 0.005484062302230086
+      },
+      {
+        "omitted_doc_id": 2425,
+        "relative_loss_percent": 5.504352781717237,
+        "change_pp": -0.000744796559226657
+      },
+      {
+        "omitted_doc_id": 3296,
+        "relative_loss_percent": 5.505190931579795,
+        "change_pp": 9.335330333204439e-05
+      },
+      {
+        "omitted_doc_id": 372,
+        "relative_loss_percent": 5.507730887601836,
+        "change_pp": 0.002633309325372757
+      },
+      {
+        "omitted_doc_id": 4338,
+        "relative_loss_percent": 5.510158931005882,
+        "change_pp": 0.0050613527294185445
+      },
+      {
+        "omitted_doc_id": 28,
+        "relative_loss_percent": 5.504292270487476,
+        "change_pp": -0.0008053077889869087
+      },
+      {
+        "omitted_doc_id": 913,
+        "relative_loss_percent": 5.5040433936582644,
+        "change_pp": -0.001054184618198839
+      },
+      {
+        "omitted_doc_id": 1172,
+        "relative_loss_percent": 5.508170161554404,
+        "change_pp": 0.003072583277941021
+      },
+      {
+        "omitted_doc_id": 306,
+        "relative_loss_percent": 5.50796416975623,
+        "change_pp": 0.0028665914797665337
+      },
+      {
+        "omitted_doc_id": 3248,
+        "relative_loss_percent": 5.509092882002764,
+        "change_pp": 0.003995303726300747
+      },
+      {
+        "omitted_doc_id": 2509,
+        "relative_loss_percent": 5.503477031041171,
+        "change_pp": -0.001620547235292591
+      },
+      {
+        "omitted_doc_id": 3970,
+        "relative_loss_percent": 5.508077326521121,
+        "change_pp": 0.002979748244658076
+      },
+      {
+        "omitted_doc_id": 879,
+        "relative_loss_percent": 5.505419144594503,
+        "change_pp": 0.0003215663180400341
+      },
+      {
+        "omitted_doc_id": 3484,
+        "relative_loss_percent": 5.5062540890677525,
+        "change_pp": 0.0011565107912892003
+      },
+      {
+        "omitted_doc_id": 4234,
+        "relative_loss_percent": 5.501328006307826,
+        "change_pp": -0.003769571968637031
+      },
+      {
+        "omitted_doc_id": 2926,
+        "relative_loss_percent": 5.507647803842786,
+        "change_pp": 0.0025502255663223394
+      },
+      {
+        "omitted_doc_id": 2158,
+        "relative_loss_percent": 5.506014084977995,
+        "change_pp": 0.0009165067015315387
+      },
+      {
+        "omitted_doc_id": 2653,
+        "relative_loss_percent": 5.50768253659486,
+        "change_pp": 0.0025849583183967795
+      },
+      {
+        "omitted_doc_id": 4326,
+        "relative_loss_percent": 5.509015536732997,
+        "change_pp": 0.0039179584565340875
+      },
+      {
+        "omitted_doc_id": 3418,
+        "relative_loss_percent": 5.50753975188587,
+        "change_pp": 0.002442173609407128
+      },
+      {
+        "omitted_doc_id": 401,
+        "relative_loss_percent": 5.50598445701127,
+        "change_pp": 0.0008868787348070839
+      },
+      {
+        "omitted_doc_id": 3200,
+        "relative_loss_percent": 5.508360393761569,
+        "change_pp": 0.0032628154851055413
+      },
+      {
+        "omitted_doc_id": 1363,
+        "relative_loss_percent": 5.506228593154838,
+        "change_pp": 0.0011310148783749696
+      },
+      {
+        "omitted_doc_id": 1762,
+        "relative_loss_percent": 5.50944411874652,
+        "change_pp": 0.004346540470057114
+      },
+      {
+        "omitted_doc_id": 513,
+        "relative_loss_percent": 5.506034550042349,
+        "change_pp": 0.0009369717658858079
+      },
+      {
+        "omitted_doc_id": 1275,
+        "relative_loss_percent": 5.505094680330269,
+        "change_pp": -2.8979461941247564e-06
+      },
+      {
+        "omitted_doc_id": 3080,
+        "relative_loss_percent": 5.5063905140838365,
+        "change_pp": 0.001292935807373219
+      },
+      {
+        "omitted_doc_id": 1013,
+        "relative_loss_percent": 5.504393639026994,
+        "change_pp": -0.0007039392494689878
+      },
+      {
+        "omitted_doc_id": 2448,
+        "relative_loss_percent": 5.506347697623637,
+        "change_pp": 0.0012501193471736727
+      },
+      {
+        "omitted_doc_id": 2462,
+        "relative_loss_percent": 5.505592035082274,
+        "change_pp": 0.0004944568058107279
+      },
+      {
+        "omitted_doc_id": 2437,
+        "relative_loss_percent": 5.506250450005101,
+        "change_pp": 0.001152871728637983
+      },
+      {
+        "omitted_doc_id": 1636,
+        "relative_loss_percent": 5.50254966950916,
+        "change_pp": -0.002547908767303042
+      },
+      {
+        "omitted_doc_id": 4655,
+        "relative_loss_percent": 5.506279905107436,
+        "change_pp": 0.0011823268309729684
+      },
+      {
+        "omitted_doc_id": 376,
+        "relative_loss_percent": 5.500383577081025,
+        "change_pp": -0.0047140011954383
+      },
+      {
+        "omitted_doc_id": 4519,
+        "relative_loss_percent": 5.474490318307357,
+        "change_pp": -0.030607259969106515
+      },
+      {
+        "omitted_doc_id": 2451,
+        "relative_loss_percent": 5.497874615373721,
+        "change_pp": -0.007222962902742047
+      },
+      {
+        "omitted_doc_id": 4561,
+        "relative_loss_percent": 5.504196430878472,
+        "change_pp": -0.0009011473979914086
+      },
+      {
+        "omitted_doc_id": 3307,
+        "relative_loss_percent": 5.508660450089065,
+        "change_pp": 0.003562871812601287
+      },
+      {
+        "omitted_doc_id": 4521,
+        "relative_loss_percent": 5.503906476835785,
+        "change_pp": -0.001191101440678466
+      },
+      {
+        "omitted_doc_id": 3873,
+        "relative_loss_percent": 5.506128027876311,
+        "change_pp": 0.0010304495998481045
+      },
+      {
+        "omitted_doc_id": 1835,
+        "relative_loss_percent": 5.505965086217435,
+        "change_pp": 0.000867507940971457
+      },
+      {
+        "omitted_doc_id": 98,
+        "relative_loss_percent": 5.509981082713256,
+        "change_pp": 0.0048835044367923075
+      },
+      {
+        "omitted_doc_id": 3213,
+        "relative_loss_percent": 5.507590204138912,
+        "change_pp": 0.002492625862449138
+      },
+      {
+        "omitted_doc_id": 2827,
+        "relative_loss_percent": 5.508063537920349,
+        "change_pp": 0.002965959643885796
+      },
+      {
+        "omitted_doc_id": 2838,
+        "relative_loss_percent": 5.504627569136256,
+        "change_pp": -0.00047000914020767226
+      },
+      {
+        "omitted_doc_id": 1989,
+        "relative_loss_percent": 5.50633761531012,
+        "change_pp": 0.0012400370336562716
+      },
+      {
+        "omitted_doc_id": 4110,
+        "relative_loss_percent": 5.510042914727231,
+        "change_pp": 0.00494533645076789
+      },
+      {
+        "omitted_doc_id": 989,
+        "relative_loss_percent": 5.506482001796331,
+        "change_pp": 0.0013844235198678945
+      },
+      {
+        "omitted_doc_id": 2696,
+        "relative_loss_percent": 5.511269010229514,
+        "change_pp": 0.006171431953050366
+      },
+      {
+        "omitted_doc_id": 454,
+        "relative_loss_percent": 5.506973590179354,
+        "change_pp": 0.0018760119028904398
+      },
+      {
+        "omitted_doc_id": 4405,
+        "relative_loss_percent": 5.504457645415517,
+        "change_pp": -0.000639932860946324
+      },
+      {
+        "omitted_doc_id": 4078,
+        "relative_loss_percent": 5.500538157940538,
+        "change_pp": -0.004559420335925601
+      },
+      {
+        "omitted_doc_id": 1657,
+        "relative_loss_percent": 5.507143156632366,
+        "change_pp": 0.0020455783559025775
+      },
+      {
+        "omitted_doc_id": 4250,
+        "relative_loss_percent": 5.509717735301534,
+        "change_pp": 0.004620157025070348
+      },
+      {
+        "omitted_doc_id": 4377,
+        "relative_loss_percent": 5.508165370355189,
+        "change_pp": 0.003067792078725873
+      },
+      {
+        "omitted_doc_id": 138,
+        "relative_loss_percent": 5.495074813263634,
+        "change_pp": -0.010022765012829282
+      },
+      {
+        "omitted_doc_id": 830,
+        "relative_loss_percent": 5.503450539532317,
+        "change_pp": -0.0016470387441458456
+      },
+      {
+        "omitted_doc_id": 4011,
+        "relative_loss_percent": 5.492293817091576,
+        "change_pp": -0.012803761184887463
+      },
+      {
+        "omitted_doc_id": 3539,
+        "relative_loss_percent": 5.5005822088109335,
+        "change_pp": -0.004515369465529773
+      },
+      {
+        "omitted_doc_id": 4231,
+        "relative_loss_percent": 5.505603421182337,
+        "change_pp": 0.0005058429058735214
+      },
+      {
+        "omitted_doc_id": 178,
+        "relative_loss_percent": 5.508773878452833,
+        "change_pp": 0.0036763001763695513
+      },
+      {
+        "omitted_doc_id": 3454,
+        "relative_loss_percent": 5.50463375768806,
+        "change_pp": -0.00046382058840332974
+      },
+      {
+        "omitted_doc_id": 1771,
+        "relative_loss_percent": 5.507310178008096,
+        "change_pp": 0.0022125997316324586
+      },
+      {
+        "omitted_doc_id": 2067,
+        "relative_loss_percent": 5.506942150903393,
+        "change_pp": 0.0018445726269300522
+      },
+      {
+        "omitted_doc_id": 3485,
+        "relative_loss_percent": 5.509088780471294,
+        "change_pp": 0.003991202194830734
+      },
+      {
+        "omitted_doc_id": 1427,
+        "relative_loss_percent": 5.506733301103983,
+        "change_pp": 0.001635722827519892
+      },
+      {
+        "omitted_doc_id": 739,
+        "relative_loss_percent": 5.504711760413539,
+        "change_pp": -0.00038581786292457565
+      },
+      {
+        "omitted_doc_id": 503,
+        "relative_loss_percent": 5.505959278579997,
+        "change_pp": 0.00086170030353383
+      },
+      {
+        "omitted_doc_id": 623,
+        "relative_loss_percent": 5.507404755149259,
+        "change_pp": 0.00230717687279558
+      },
+      {
+        "omitted_doc_id": 3927,
+        "relative_loss_percent": 5.493041333213244,
+        "change_pp": -0.012056245063218896
+      },
+      {
+        "omitted_doc_id": 986,
+        "relative_loss_percent": 5.506082786606226,
+        "change_pp": 0.0009852083297623437
+      },
+      {
+        "omitted_doc_id": 2976,
+        "relative_loss_percent": 5.506816158489958,
+        "change_pp": 0.0017185802134944694
+      },
+      {
+        "omitted_doc_id": 3086,
+        "relative_loss_percent": 5.47388609402375,
+        "change_pp": -0.031211484252713362
+      },
+      {
+        "omitted_doc_id": 2809,
+        "relative_loss_percent": 5.491148743176999,
+        "change_pp": -0.013948835099464318
+      },
+      {
+        "omitted_doc_id": 4333,
+        "relative_loss_percent": 5.506173191698527,
+        "change_pp": 0.001075613422063526
+      },
+      {
+        "omitted_doc_id": 2526,
+        "relative_loss_percent": 5.505229640088949,
+        "change_pp": 0.00013206181248559545
+      },
+      {
+        "omitted_doc_id": 1489,
+        "relative_loss_percent": 5.507006606054987,
+        "change_pp": 0.001909027778523864
+      },
+      {
+        "omitted_doc_id": 3976,
+        "relative_loss_percent": 5.48730340759771,
+        "change_pp": -0.01779417067875322
+      },
+      {
+        "omitted_doc_id": 4221,
+        "relative_loss_percent": 5.486113156427352,
+        "change_pp": -0.018984421849110866
+      },
+      {
+        "omitted_doc_id": 2912,
+        "relative_loss_percent": 5.508046557187352,
+        "change_pp": 0.0029489789108883002
+      },
+      {
+        "omitted_doc_id": 4597,
+        "relative_loss_percent": 5.50708358492944,
+        "change_pp": 0.0019860066529764353
+      },
+      {
+        "omitted_doc_id": 2136,
+        "relative_loss_percent": 5.507172202826327,
+        "change_pp": 0.002074624549863735
+      },
+      {
+        "omitted_doc_id": 1133,
+        "relative_loss_percent": 5.507059215603705,
+        "change_pp": 0.0019616373272413057
+      },
+      {
+        "omitted_doc_id": 2053,
+        "relative_loss_percent": 5.498025000594509,
+        "change_pp": -0.007072577681954684
+      },
+      {
+        "omitted_doc_id": 1380,
+        "relative_loss_percent": 5.5047242723604395,
+        "change_pp": -0.0003733059160238028
+      },
+      {
+        "omitted_doc_id": 3304,
+        "relative_loss_percent": 5.510010093898665,
+        "change_pp": 0.004912515622201852
+      },
+      {
+        "omitted_doc_id": 3071,
+        "relative_loss_percent": 5.507695646997135,
+        "change_pp": 0.002598068720671698
+      },
+      {
+        "omitted_doc_id": 798,
+        "relative_loss_percent": 5.479566066210029,
+        "change_pp": -0.02553151206643456
+      },
+      {
+        "omitted_doc_id": 2659,
+        "relative_loss_percent": 5.504334482707041,
+        "change_pp": -0.0007630955694226671
+      },
+      {
+        "omitted_doc_id": 4070,
+        "relative_loss_percent": 5.5102814521926335,
+        "change_pp": 0.005183873916170256
+      },
+      {
+        "omitted_doc_id": 3262,
+        "relative_loss_percent": 5.507998123610891,
+        "change_pp": 0.00290054533442774
+      },
+      {
+        "omitted_doc_id": 1196,
+        "relative_loss_percent": 5.505971558814204,
+        "change_pp": 0.0008739805377411258
+      },
+      {
+        "omitted_doc_id": 648,
+        "relative_loss_percent": 5.508871667104653,
+        "change_pp": 0.003774088828190081
+      },
+      {
+        "omitted_doc_id": 4136,
+        "relative_loss_percent": 5.4930540892662805,
+        "change_pp": -0.012043489010182817
+      },
+      {
+        "omitted_doc_id": 1528,
+        "relative_loss_percent": 5.506268251429658,
+        "change_pp": 0.0011706731531946346
+      },
+      {
+        "omitted_doc_id": 659,
+        "relative_loss_percent": 5.506661283645475,
+        "change_pp": 0.0015637053690120695
+      },
+      {
+        "omitted_doc_id": 1358,
+        "relative_loss_percent": 5.509841401598248,
+        "change_pp": 0.004743823321784468
+      },
+      {
+        "omitted_doc_id": 2220,
+        "relative_loss_percent": 5.506920737521193,
+        "change_pp": 0.001823159244729311
+      },
+      {
+        "omitted_doc_id": 3433,
+        "relative_loss_percent": 5.504142134923451,
+        "change_pp": -0.0009554433530123418
+      },
+      {
+        "omitted_doc_id": 4237,
+        "relative_loss_percent": 5.505539071907428,
+        "change_pp": 0.00044149363096490646
+      },
+      {
+        "omitted_doc_id": 207,
+        "relative_loss_percent": 5.508746042335821,
+        "change_pp": 0.0036484640593581474
+      },
+      {
+        "omitted_doc_id": 2022,
+        "relative_loss_percent": 5.5046021481284235,
+        "change_pp": -0.000495430148039766
+      },
+      {
+        "omitted_doc_id": 2123,
+        "relative_loss_percent": 5.5073842872818135,
+        "change_pp": 0.002286709005350218
+      },
+      {
+        "omitted_doc_id": 3155,
+        "relative_loss_percent": 5.505129260010055,
+        "change_pp": 3.168173359213711e-05
+      },
+      {
+        "omitted_doc_id": 911,
+        "relative_loss_percent": 5.505911643977668,
+        "change_pp": 0.0008140657012045693
+      },
+      {
+        "omitted_doc_id": 2051,
+        "relative_loss_percent": 5.503055414772384,
+        "change_pp": -0.002042163504079042
+      },
+      {
+        "omitted_doc_id": 396,
+        "relative_loss_percent": 5.509879685535912,
+        "change_pp": 0.004782107259448942
+      },
+      {
+        "omitted_doc_id": 2383,
+        "relative_loss_percent": 5.512724323228335,
+        "change_pp": 0.007626744951871878
+      },
+      {
+        "omitted_doc_id": 2434,
+        "relative_loss_percent": 5.507324219506149,
+        "change_pp": 0.002226641229685633
+      },
+      {
+        "omitted_doc_id": 818,
+        "relative_loss_percent": 5.5064713683188105,
+        "change_pp": 0.0013737900423471672
+      },
+      {
+        "omitted_doc_id": 714,
+        "relative_loss_percent": 5.505890137771008,
+        "change_pp": 0.000792559494544598
+      },
+      {
+        "omitted_doc_id": 2968,
+        "relative_loss_percent": 5.507510544123684,
+        "change_pp": 0.002412965847220505
+      },
+      {
+        "omitted_doc_id": 4289,
+        "relative_loss_percent": 5.506498660687109,
+        "change_pp": 0.0014010824106458486
+      },
+      {
+        "omitted_doc_id": 3366,
+        "relative_loss_percent": 5.5073171259503395,
+        "change_pp": 0.002219547673876221
+      },
+      {
+        "omitted_doc_id": 515,
+        "relative_loss_percent": 5.507974026795126,
+        "change_pp": 0.0028764485186627553
+      },
+      {
+        "omitted_doc_id": 2961,
+        "relative_loss_percent": 5.506252232263686,
+        "change_pp": 0.001154653987223142
+      },
+      {
+        "omitted_doc_id": 1387,
+        "relative_loss_percent": 5.506071271951574,
+        "change_pp": 0.0009736936751103542
+      },
+      {
+        "omitted_doc_id": 3898,
+        "relative_loss_percent": 5.506583633888451,
+        "change_pp": 0.00148605561198778
+      },
+      {
+        "omitted_doc_id": 4314,
+        "relative_loss_percent": 5.473103714140803,
+        "change_pp": -0.031993864135659855
+      },
+      {
+        "omitted_doc_id": 3104,
+        "relative_loss_percent": 5.504768954096018,
+        "change_pp": -0.000328624180445658
+      },
+      {
+        "omitted_doc_id": 1705,
+        "relative_loss_percent": 5.506564921108481,
+        "change_pp": 0.0014673428320177706
+      },
+      {
+        "omitted_doc_id": 3716,
+        "relative_loss_percent": 5.506470752315207,
+        "change_pp": 0.0013731740387434854
+      },
+      {
+        "omitted_doc_id": 4776,
+        "relative_loss_percent": 5.50835270555301,
+        "change_pp": 0.0032551272765468653
+      },
+      {
+        "omitted_doc_id": 1314,
+        "relative_loss_percent": 5.509459847134446,
+        "change_pp": 0.004362268857982521
+      },
+      {
+        "omitted_doc_id": 3521,
+        "relative_loss_percent": 5.512273954805802,
+        "change_pp": 0.007176376529338668
+      },
+      {
+        "omitted_doc_id": 3866,
+        "relative_loss_percent": 5.505729460486286,
+        "change_pp": 0.0006318822098227983
+      },
+      {
+        "omitted_doc_id": 1787,
+        "relative_loss_percent": 5.503719102603588,
+        "change_pp": -0.0013784756728751901
+      },
+      {
+        "omitted_doc_id": 994,
+        "relative_loss_percent": 5.5074137096641,
+        "change_pp": 0.002316131387636311
+      },
+      {
+        "omitted_doc_id": 3045,
+        "relative_loss_percent": 5.5016699982330275,
+        "change_pp": -0.003427580043435796
+      },
+      {
+        "omitted_doc_id": 434,
+        "relative_loss_percent": 5.507935103821726,
+        "change_pp": 0.0028375255452628423
+      },
+      {
+        "omitted_doc_id": 2485,
+        "relative_loss_percent": 5.50765448914361,
+        "change_pp": 0.002556910867146378
+      },
+      {
+        "omitted_doc_id": 1180,
+        "relative_loss_percent": 5.495900453580238,
+        "change_pp": -0.009197124696225245
+      },
+      {
+        "omitted_doc_id": 3722,
+        "relative_loss_percent": 5.505207459373462,
+        "change_pp": 0.0001098810969990538
+      },
+      {
+        "omitted_doc_id": 496,
+        "relative_loss_percent": 5.5056338973255015,
+        "change_pp": 0.0005363190490381697
+      },
+      {
+        "omitted_doc_id": 471,
+        "relative_loss_percent": 5.508145604388437,
+        "change_pp": 0.003048026111973634
+      },
+      {
+        "omitted_doc_id": 4053,
+        "relative_loss_percent": 5.508323005463978,
+        "change_pp": 0.003225427187514285
+      },
+      {
+        "omitted_doc_id": 4456,
+        "relative_loss_percent": 5.508973802309547,
+        "change_pp": 0.0038762240330836306
+      },
+      {
+        "omitted_doc_id": 609,
+        "relative_loss_percent": 5.507315541747682,
+        "change_pp": 0.002217963471218276
+      },
+      {
+        "omitted_doc_id": 613,
+        "relative_loss_percent": 5.505036600874846,
+        "change_pp": -6.0977401616924e-05
+      },
+      {
+        "omitted_doc_id": 1017,
+        "relative_loss_percent": 5.510613461185798,
+        "change_pp": 0.005515882909334913
+      },
+      {
+        "omitted_doc_id": 2064,
+        "relative_loss_percent": 5.508934871438953,
+        "change_pp": 0.0038372931624897078
+      },
+      {
+        "omitted_doc_id": 4694,
+        "relative_loss_percent": 5.502950552284069,
+        "change_pp": -0.002147025992393914
+      },
+      {
+        "omitted_doc_id": 1174,
+        "relative_loss_percent": 5.505162511428963,
+        "change_pp": 6.493315249933573e-05
+      },
+      {
+        "omitted_doc_id": 184,
+        "relative_loss_percent": 5.505639669282014,
+        "change_pp": 0.0005420910055509154
+      },
+      {
+        "omitted_doc_id": 3817,
+        "relative_loss_percent": 5.507834703223291,
+        "change_pp": 0.0027371249468277625
+      },
+      {
+        "omitted_doc_id": 1846,
+        "relative_loss_percent": 5.508209003586351,
+        "change_pp": 0.0031114253098873945
+      },
+      {
+        "omitted_doc_id": 495,
+        "relative_loss_percent": 5.500017404231716,
+        "change_pp": -0.005080174044747032
+      },
+      {
+        "omitted_doc_id": 3829,
+        "relative_loss_percent": 5.506910423740763,
+        "change_pp": 0.0018128454642996061
+      },
+      {
+        "omitted_doc_id": 2832,
+        "relative_loss_percent": 5.506539389771148,
+        "change_pp": 0.0014418114946845861
+      },
+      {
+        "omitted_doc_id": 3753,
+        "relative_loss_percent": 5.509210169655021,
+        "change_pp": 0.004112591378557795
+      },
+      {
+        "omitted_doc_id": 2574,
+        "relative_loss_percent": 5.504584139317559,
+        "change_pp": -0.000513438958904544
+      },
+      {
+        "omitted_doc_id": 2697,
+        "relative_loss_percent": 5.505518617515093,
+        "change_pp": 0.00042103923862946147
+      },
+      {
+        "omitted_doc_id": 2850,
+        "relative_loss_percent": 5.506109584962449,
+        "change_pp": 0.0010120066859853338
+      },
+      {
+        "omitted_doc_id": 182,
+        "relative_loss_percent": 5.506705208812757,
+        "change_pp": 0.001607630536293314
+      },
+      {
+        "omitted_doc_id": 564,
+        "relative_loss_percent": 5.5089366298507025,
+        "change_pp": 0.0038390515742392495
+      },
+      {
+        "omitted_doc_id": 3314,
+        "relative_loss_percent": 5.510158234030271,
+        "change_pp": 0.0050606557538079855
+      },
+      {
+        "omitted_doc_id": 1136,
+        "relative_loss_percent": 5.509076729771567,
+        "change_pp": 0.00397915149510375
+      },
+      {
+        "omitted_doc_id": 4824,
+        "relative_loss_percent": 5.510580542911225,
+        "change_pp": 0.005482964634762055
+      },
+      {
+        "omitted_doc_id": 10,
+        "relative_loss_percent": 5.508630926879987,
+        "change_pp": 0.0035333486035238337
+      },
+      {
+        "omitted_doc_id": 718,
+        "relative_loss_percent": 5.508597814809146,
+        "change_pp": 0.0035002365326830542
+      },
+      {
+        "omitted_doc_id": 2759,
+        "relative_loss_percent": 5.501628972928563,
+        "change_pp": -0.0034686053479004997
+      },
+      {
+        "omitted_doc_id": 81,
+        "relative_loss_percent": 5.507328231594966,
+        "change_pp": 0.0022306533185023625
+      },
+      {
+        "omitted_doc_id": 665,
+        "relative_loss_percent": 5.4720315936672925,
+        "change_pp": -0.03306598460917076
+      },
+      {
+        "omitted_doc_id": 3961,
+        "relative_loss_percent": 5.502978124684299,
+        "change_pp": -0.0021194535921642554
+      },
+      {
+        "omitted_doc_id": 2872,
+        "relative_loss_percent": 5.503892477831296,
+        "change_pp": -0.0012051004451674174
+      },
+      {
+        "omitted_doc_id": 4397,
+        "relative_loss_percent": 5.5089052827606455,
+        "change_pp": 0.003807704484182217
+      },
+      {
+        "omitted_doc_id": 1872,
+        "relative_loss_percent": 5.508622712998479,
+        "change_pp": 0.003525134722015544
+      },
+      {
+        "omitted_doc_id": 3729,
+        "relative_loss_percent": 5.505505196427141,
+        "change_pp": 0.00040761815067735796
+      },
+      {
+        "omitted_doc_id": 1218,
+        "relative_loss_percent": 5.509263993773783,
+        "change_pp": 0.004166415497319775
+      },
+      {
+        "omitted_doc_id": 4341,
+        "relative_loss_percent": 5.506686971341668,
+        "change_pp": 0.0015893930652044475
+      },
+      {
+        "omitted_doc_id": 4255,
+        "relative_loss_percent": 5.507903764206801,
+        "change_pp": 0.002806185930337435
+      },
+      {
+        "omitted_doc_id": 242,
+        "relative_loss_percent": 5.506674025328695,
+        "change_pp": 0.0015764470522316998
+      },
+      {
+        "omitted_doc_id": 2718,
+        "relative_loss_percent": 5.506510028880962,
+        "change_pp": 0.001412450604498794
+      },
+      {
+        "omitted_doc_id": 1319,
+        "relative_loss_percent": 5.506175938114377,
+        "change_pp": 0.0010783598379138226
+      },
+      {
+        "omitted_doc_id": 3591,
+        "relative_loss_percent": 5.508505275593323,
+        "change_pp": 0.003407697316859526
+      },
+      {
+        "omitted_doc_id": 4415,
+        "relative_loss_percent": 5.501098922358905,
+        "change_pp": -0.003998655917558658
+      },
+      {
+        "omitted_doc_id": 4866,
+        "relative_loss_percent": 5.508113786079183,
+        "change_pp": 0.003016207802719606
+      },
+      {
+        "omitted_doc_id": 4105,
+        "relative_loss_percent": 5.506896954919194,
+        "change_pp": 0.0017993766427304436
+      },
+      {
+        "omitted_doc_id": 3576,
+        "relative_loss_percent": 5.492506528997665,
+        "change_pp": -0.012591049278798394
+      },
+      {
+        "omitted_doc_id": 4836,
+        "relative_loss_percent": 5.508344699797507,
+        "change_pp": 0.003247121521043894
+      },
+      {
+        "omitted_doc_id": 4706,
+        "relative_loss_percent": 5.505340242184609,
+        "change_pp": 0.00024266390814542405
+      },
+      {
+        "omitted_doc_id": 4482,
+        "relative_loss_percent": 5.496639221876132,
+        "change_pp": -0.008458356400331546
+      },
+      {
+        "omitted_doc_id": 3613,
+        "relative_loss_percent": 5.500315487926555,
+        "change_pp": -0.004782090349908508
+      },
+      {
+        "omitted_doc_id": 2398,
+        "relative_loss_percent": 5.507682678705206,
+        "change_pp": 0.002585100428742493
+      },
+      {
+        "omitted_doc_id": 1488,
+        "relative_loss_percent": 5.506411209336415,
+        "change_pp": 0.0013136310599515255
+      },
+      {
+        "omitted_doc_id": 675,
+        "relative_loss_percent": 5.506820151716063,
+        "change_pp": 0.001722573439599806
+      },
+      {
+        "omitted_doc_id": 3969,
+        "relative_loss_percent": 5.506804413039212,
+        "change_pp": 0.001706834762749132
+      },
+      {
+        "omitted_doc_id": 4436,
+        "relative_loss_percent": 5.510407928740668,
+        "change_pp": 0.005310350464204916
+      },
+      {
+        "omitted_doc_id": 3407,
+        "relative_loss_percent": 5.506630377776611,
+        "change_pp": 0.0015327995001479522
+      },
+      {
+        "omitted_doc_id": 2407,
+        "relative_loss_percent": 5.508368766887695,
+        "change_pp": 0.0032711886112313238
+      },
+      {
+        "omitted_doc_id": 1197,
+        "relative_loss_percent": 5.506011148811063,
+        "change_pp": 0.000913570534599728
+      },
+      {
+        "omitted_doc_id": 843,
+        "relative_loss_percent": 5.491483636966166,
+        "change_pp": -0.013613941310297584
+      },
+      {
+        "omitted_doc_id": 3972,
+        "relative_loss_percent": 5.50928708077667,
+        "change_pp": 0.0041895025002069985
+      },
+      {
+        "omitted_doc_id": 2472,
+        "relative_loss_percent": 5.510064964645256,
+        "change_pp": 0.004967386368792681
+      },
+      {
+        "omitted_doc_id": 448,
+        "relative_loss_percent": 5.502709322523858,
+        "change_pp": -0.0023882557526055948
+      },
+      {
+        "omitted_doc_id": 1460,
+        "relative_loss_percent": 5.506786488549875,
+        "change_pp": 0.0016889102734118921
+      },
+      {
+        "omitted_doc_id": 2688,
+        "relative_loss_percent": 5.495102643771754,
+        "change_pp": -0.009994934504709008
+      },
+      {
+        "omitted_doc_id": 2714,
+        "relative_loss_percent": 5.492731641187798,
+        "change_pp": -0.01236593708866529
+      },
+      {
+        "omitted_doc_id": 4299,
+        "relative_loss_percent": 5.503275427826337,
+        "change_pp": -0.0018221504501259034
+      },
+      {
+        "omitted_doc_id": 3788,
+        "relative_loss_percent": 5.507886203565393,
+        "change_pp": 0.002788625288929758
+      },
+      {
+        "omitted_doc_id": 4308,
+        "relative_loss_percent": 5.49792145739032,
+        "change_pp": -0.007176120886143167
+      },
+      {
+        "omitted_doc_id": 4554,
+        "relative_loss_percent": 5.506308825898465,
+        "change_pp": 0.0012112476220016433
+      },
+      {
+        "omitted_doc_id": 2262,
+        "relative_loss_percent": 5.508359041254818,
+        "change_pp": 0.0032614629783545013
+      },
+      {
+        "omitted_doc_id": 1644,
+        "relative_loss_percent": 5.502161012617046,
+        "change_pp": -0.002936565659417134
+      },
+      {
+        "omitted_doc_id": 759,
+        "relative_loss_percent": 5.506892088776372,
+        "change_pp": 0.0017945104999084194
+      },
+      {
+        "omitted_doc_id": 552,
+        "relative_loss_percent": 5.506308370184199,
+        "change_pp": 0.0012107919077353202
+      },
+      {
+        "omitted_doc_id": 1221,
+        "relative_loss_percent": 5.505292144776397,
+        "change_pp": 0.00019456649993365716
+      },
+      {
+        "omitted_doc_id": 1669,
+        "relative_loss_percent": 5.505444284920347,
+        "change_pp": 0.0003467066438833655
+      },
+      {
+        "omitted_doc_id": 2678,
+        "relative_loss_percent": 5.510559256088543,
+        "change_pp": 0.005461677812079735
+      },
+      {
+        "omitted_doc_id": 3960,
+        "relative_loss_percent": 5.508599924794488,
+        "change_pp": 0.003502346518025057
+      },
+      {
+        "omitted_doc_id": 3939,
+        "relative_loss_percent": 5.507343228733097,
+        "change_pp": 0.0022456504566337188
+      },
+      {
+        "omitted_doc_id": 472,
+        "relative_loss_percent": 5.462041217251934,
+        "change_pp": -0.043056361024529366
+      },
+      {
+        "omitted_doc_id": 363,
+        "relative_loss_percent": 5.5079177027403725,
+        "change_pp": 0.0028201244639092238
+      },
+      {
+        "omitted_doc_id": 3647,
+        "relative_loss_percent": 5.506772621039802,
+        "change_pp": 0.001675042763338297
+      },
+      {
+        "omitted_doc_id": 3238,
+        "relative_loss_percent": 5.504520256981116,
+        "change_pp": -0.0005773212953474882
+      },
+      {
+        "omitted_doc_id": 2282,
+        "relative_loss_percent": 5.497390648509803,
+        "change_pp": -0.007706929766659876
+      },
+      {
+        "omitted_doc_id": 774,
+        "relative_loss_percent": 5.502874779208211,
+        "change_pp": -0.002222799068252179
+      },
+      {
+        "omitted_doc_id": 2229,
+        "relative_loss_percent": 5.510369630937695,
+        "change_pp": 0.005272052661231541
+      },
+      {
+        "omitted_doc_id": 2796,
+        "relative_loss_percent": 5.508429446280627,
+        "change_pp": 0.0033318680041638515
+      },
+      {
+        "omitted_doc_id": 127,
+        "relative_loss_percent": 5.494750396229042,
+        "change_pp": -0.010347182047421022
+      },
+      {
+        "omitted_doc_id": 715,
+        "relative_loss_percent": 5.508859193207671,
+        "change_pp": 0.0037616149312080793
+      },
+      {
+        "omitted_doc_id": 4023,
+        "relative_loss_percent": 5.492997782790865,
+        "change_pp": -0.012099795485598364
+      },
+      {
+        "omitted_doc_id": 2299,
+        "relative_loss_percent": 5.509031330227243,
+        "change_pp": 0.003933751950779829
+      },
+      {
+        "omitted_doc_id": 2316,
+        "relative_loss_percent": 5.473774419004496,
+        "change_pp": -0.031323159271967604
+      },
+      {
+        "omitted_doc_id": 3974,
+        "relative_loss_percent": 5.506804443535729,
+        "change_pp": 0.0017068652592655553
+      },
+      {
+        "omitted_doc_id": 1162,
+        "relative_loss_percent": 5.50239464186697,
+        "change_pp": -0.0027029364094932617
+      },
+      {
+        "omitted_doc_id": 4229,
+        "relative_loss_percent": 5.506747109039956,
+        "change_pp": 0.0016495307634922796
+      },
+      {
+        "omitted_doc_id": 1963,
+        "relative_loss_percent": 5.5084556248551575,
+        "change_pp": 0.003358046578694207
+      },
+      {
+        "omitted_doc_id": 323,
+        "relative_loss_percent": 5.508766488715255,
+        "change_pp": 0.003668910438792139
+      },
+      {
+        "omitted_doc_id": 3281,
+        "relative_loss_percent": 5.5066928107532,
+        "change_pp": 0.0015952324767365411
+      },
+      {
+        "omitted_doc_id": 3551,
+        "relative_loss_percent": 5.506773056515857,
+        "change_pp": 0.001675478239393513
+      },
+      {
+        "omitted_doc_id": 2182,
+        "relative_loss_percent": 5.508367388298696,
+        "change_pp": 0.003269810022232811
+      },
+      {
+        "omitted_doc_id": 4679,
+        "relative_loss_percent": 5.508948092274069,
+        "change_pp": 0.003850513997605276
+      },
+      {
+        "omitted_doc_id": 400,
+        "relative_loss_percent": 5.504257725583317,
+        "change_pp": -0.0008398526931463479
+      },
+      {
+        "omitted_doc_id": 1233,
+        "relative_loss_percent": 5.506084034204828,
+        "change_pp": 0.000986455928364549
+      },
+      {
+        "omitted_doc_id": 1695,
+        "relative_loss_percent": 5.507936627835952,
+        "change_pp": 0.002839049559488771
+      },
+      {
+        "omitted_doc_id": 2889,
+        "relative_loss_percent": 5.50815127000468,
+        "change_pp": 0.0030536917282164566
+      },
+      {
+        "omitted_doc_id": 398,
+        "relative_loss_percent": 5.507115040862831,
+        "change_pp": 0.002017462586367813
+      },
+      {
+        "omitted_doc_id": 852,
+        "relative_loss_percent": 5.506000641677855,
+        "change_pp": 0.0009030634013917904
+      },
+      {
+        "omitted_doc_id": 555,
+        "relative_loss_percent": 5.506667253941555,
+        "change_pp": 0.0015696756650918076
+      },
+      {
+        "omitted_doc_id": 2883,
+        "relative_loss_percent": 5.505839197436524,
+        "change_pp": 0.0007416191600606581
+      },
+      {
+        "omitted_doc_id": 4644,
+        "relative_loss_percent": 5.505360201492437,
+        "change_pp": 0.00026262321597414484
+      },
+      {
+        "omitted_doc_id": 612,
+        "relative_loss_percent": 5.5065011772447825,
+        "change_pp": 0.0014035989683192085
+      },
+      {
+        "omitted_doc_id": 4761,
+        "relative_loss_percent": 5.495903092802656,
+        "change_pp": -0.009194485473806857
+      },
+      {
+        "omitted_doc_id": 4734,
+        "relative_loss_percent": 5.507489873989324,
+        "change_pp": 0.0023922957128608147
+      },
+      {
+        "omitted_doc_id": 2720,
+        "relative_loss_percent": 5.506214049806202,
+        "change_pp": 0.001116471529738483
+      },
+      {
+        "omitted_doc_id": 1777,
+        "relative_loss_percent": 5.507874118374434,
+        "change_pp": 0.002776540097970681
+      },
+      {
+        "omitted_doc_id": 1426,
+        "relative_loss_percent": 5.511206993790374,
+        "change_pp": 0.006109415513910754
+      },
+      {
+        "omitted_doc_id": 1015,
+        "relative_loss_percent": 5.507221667979678,
+        "change_pp": 0.002124089703214871
+      },
+      {
+        "omitted_doc_id": 3929,
+        "relative_loss_percent": 5.507641586307366,
+        "change_pp": 0.0025440080309024893
+      },
+      {
+        "omitted_doc_id": 2312,
+        "relative_loss_percent": 5.504904070164263,
+        "change_pp": -0.00019350811220064656
+      },
+      {
+        "omitted_doc_id": 2943,
+        "relative_loss_percent": 5.505422359985523,
+        "change_pp": 0.00032478170906014014
+      },
+      {
+        "omitted_doc_id": 433,
+        "relative_loss_percent": 5.5061587395660805,
+        "change_pp": 0.0010611612896171962
+      },
+      {
+        "omitted_doc_id": 4805,
+        "relative_loss_percent": 5.506054788445236,
+        "change_pp": 0.0009572101687727042
+      },
+      {
+        "omitted_doc_id": 4853,
+        "relative_loss_percent": 5.505796689667086,
+        "change_pp": 0.0006991113906229529
+      },
+      {
+        "omitted_doc_id": 2521,
+        "relative_loss_percent": 5.495043829695345,
+        "change_pp": -0.010053748581118072
+      },
+      {
+        "omitted_doc_id": 2036,
+        "relative_loss_percent": 5.5065677330765395,
+        "change_pp": 0.0014701548000761733
+      },
+      {
+        "omitted_doc_id": 3846,
+        "relative_loss_percent": 5.507858878000316,
+        "change_pp": 0.0027612997238524173
+      },
+      {
+        "omitted_doc_id": 3301,
+        "relative_loss_percent": 5.507214270453398,
+        "change_pp": 0.0021166921769344427
+      },
+      {
+        "omitted_doc_id": 251,
+        "relative_loss_percent": 5.5062020333577655,
+        "change_pp": 0.0011044550813021914
+      },
+      {
+        "omitted_doc_id": 4093,
+        "relative_loss_percent": 5.502079697364537,
+        "change_pp": -0.0030178809119263406
+      },
+      {
+        "omitted_doc_id": 4372,
+        "relative_loss_percent": 5.507728231774012,
+        "change_pp": 0.0026306534975484297
+      },
+      {
+        "omitted_doc_id": 598,
+        "relative_loss_percent": 5.507947141089042,
+        "change_pp": 0.0028495628125790873
+      },
+      {
+        "omitted_doc_id": 2270,
+        "relative_loss_percent": 5.505021920306485,
+        "change_pp": -7.565796997788254e-05
+      },
+      {
+        "omitted_doc_id": 1239,
+        "relative_loss_percent": 5.507696688524399,
+        "change_pp": 0.0025991102479361317
+      },
+      {
+        "omitted_doc_id": 4867,
+        "relative_loss_percent": 5.5097825316506865,
+        "change_pp": 0.004684953374223255
+      },
+      {
+        "omitted_doc_id": 3637,
+        "relative_loss_percent": 5.510025927443896,
+        "change_pp": 0.004928349167432344
+      },
+      {
+        "omitted_doc_id": 4140,
+        "relative_loss_percent": 5.507603908745562,
+        "change_pp": 0.00250633046909865
+      },
+      {
+        "omitted_doc_id": 4731,
+        "relative_loss_percent": 5.507961133392336,
+        "change_pp": 0.0028635551158728845
+      },
+      {
+        "omitted_doc_id": 2499,
+        "relative_loss_percent": 5.505489807286246,
+        "change_pp": 0.0003922290097824188
+      },
+      {
+        "omitted_doc_id": 1205,
+        "relative_loss_percent": 5.507962971625258,
+        "change_pp": 0.0028653933487943206
+      },
+      {
+        "omitted_doc_id": 4614,
+        "relative_loss_percent": 5.50059929735458,
+        "change_pp": -0.00449828092188298
+      },
+      {
+        "omitted_doc_id": 3768,
+        "relative_loss_percent": 5.505192767885503,
+        "change_pp": 9.518960903953655e-05
+      },
+      {
+        "omitted_doc_id": 4491,
+        "relative_loss_percent": 5.510865311154656,
+        "change_pp": 0.005767732878192433
+      },
+      {
+        "omitted_doc_id": 1809,
+        "relative_loss_percent": 5.513006004309018,
+        "change_pp": 0.007908426032554594
+      },
+      {
+        "omitted_doc_id": 130,
+        "relative_loss_percent": 5.505560631669315,
+        "change_pp": 0.0004630533928517977
+      },
+      {
+        "omitted_doc_id": 78,
+        "relative_loss_percent": 5.509895677049781,
+        "change_pp": 0.004798098773317605
+      },
+      {
+        "omitted_doc_id": 3227,
+        "relative_loss_percent": 5.506305988862703,
+        "change_pp": 0.001208410586239772
+      },
+      {
+        "omitted_doc_id": 747,
+        "relative_loss_percent": 5.510112278852053,
+        "change_pp": 0.005014700575589615
+      },
+      {
+        "omitted_doc_id": 216,
+        "relative_loss_percent": 5.508766497563222,
+        "change_pp": 0.0036689192867589426
+      },
+      {
+        "omitted_doc_id": 1681,
+        "relative_loss_percent": 5.504948823370381,
+        "change_pp": -0.0001487549060819049
+      },
+      {
+        "omitted_doc_id": 4767,
+        "relative_loss_percent": 5.481453055902352,
+        "change_pp": -0.023644522374111077
+      },
+      {
+        "omitted_doc_id": 837,
+        "relative_loss_percent": 5.496085215263946,
+        "change_pp": -0.009012363012517177
+      },
+      {
+        "omitted_doc_id": 3925,
+        "relative_loss_percent": 5.508234536318768,
+        "change_pp": 0.0031369580423046273
+      },
+      {
+        "omitted_doc_id": 1572,
+        "relative_loss_percent": 5.508936529995245,
+        "change_pp": 0.0038389517187820132
+      },
+      {
+        "omitted_doc_id": 2176,
+        "relative_loss_percent": 5.508930205083873,
+        "change_pp": 0.0038326268074095893
+      },
+      {
+        "omitted_doc_id": 123,
+        "relative_loss_percent": 5.506004781458418,
+        "change_pp": 0.0009072031819545856
+      },
+      {
+        "omitted_doc_id": 1659,
+        "relative_loss_percent": 5.505074896441453,
+        "change_pp": -2.2681835010196494e-05
+      },
+      {
+        "omitted_doc_id": 240,
+        "relative_loss_percent": 5.510530274842007,
+        "change_pp": 0.005432696565543793
+      },
+      {
+        "omitted_doc_id": 3259,
+        "relative_loss_percent": 5.500902181354195,
+        "change_pp": -0.004195396922268557
+      },
+      {
+        "omitted_doc_id": 1949,
+        "relative_loss_percent": 5.503975137475048,
+        "change_pp": -0.0011224408014154363
+      },
+      {
+        "omitted_doc_id": 906,
+        "relative_loss_percent": 5.506409888706454,
+        "change_pp": 0.001312310429990582
+      },
+      {
+        "omitted_doc_id": 143,
+        "relative_loss_percent": 5.506500567804884,
+        "change_pp": 0.0014029895284206617
+      },
+      {
+        "omitted_doc_id": 4157,
+        "relative_loss_percent": 5.508717335811308,
+        "change_pp": 0.003619757534845114
+      },
+      {
+        "omitted_doc_id": 800,
+        "relative_loss_percent": 5.509254261662644,
+        "change_pp": 0.004156683386180582
+      },
+      {
+        "omitted_doc_id": 2911,
+        "relative_loss_percent": 5.5068663633473625,
+        "change_pp": 0.0017687850708991704
+      },
+      {
+        "omitted_doc_id": 932,
+        "relative_loss_percent": 5.509436260233169,
+        "change_pp": 0.004338681956705948
+      },
+      {
+        "omitted_doc_id": 3154,
+        "relative_loss_percent": 5.510180021559141,
+        "change_pp": 0.005082443282677929
+      },
+      {
+        "omitted_doc_id": 1164,
+        "relative_loss_percent": 5.50562838249089,
+        "change_pp": 0.000530804214426972
+      },
+      {
+        "omitted_doc_id": 2965,
+        "relative_loss_percent": 5.506182485146649,
+        "change_pp": 0.0010849068701856979
+      },
+      {
+        "omitted_doc_id": 2294,
+        "relative_loss_percent": 5.507335547193981,
+        "change_pp": 0.0022379689175178186
+      },
+      {
+        "omitted_doc_id": 4257,
+        "relative_loss_percent": 5.510796461641587,
+        "change_pp": 0.005698883365123919
+      },
+      {
+        "omitted_doc_id": 295,
+        "relative_loss_percent": 5.510419889797724,
+        "change_pp": 0.005322311521260836
+      },
+      {
+        "omitted_doc_id": 2211,
+        "relative_loss_percent": 5.503581124855317,
+        "change_pp": -0.0015164534211464797
+      },
+      {
+        "omitted_doc_id": 1862,
+        "relative_loss_percent": 5.503765408153138,
+        "change_pp": -0.0013321701233248717
+      },
+      {
+        "omitted_doc_id": 2171,
+        "relative_loss_percent": 5.510189238102936,
+        "change_pp": 0.00509165982647275
+      },
+      {
+        "omitted_doc_id": 3814,
+        "relative_loss_percent": 5.5073952818630145,
+        "change_pp": 0.0022977035865512363
+      },
+      {
+        "omitted_doc_id": 1471,
+        "relative_loss_percent": 5.5102414851814,
+        "change_pp": 0.0051439069049363795
+      },
+      {
+        "omitted_doc_id": 3463,
+        "relative_loss_percent": 5.508186983346164,
+        "change_pp": 0.003089405069700568
+      },
+      {
+        "omitted_doc_id": 850,
+        "relative_loss_percent": 5.507878096729635,
+        "change_pp": 0.00278051845317151
+      },
+      {
+        "omitted_doc_id": 4834,
+        "relative_loss_percent": 5.507050190336216,
+        "change_pp": 0.00195261205975239
+      },
+      {
+        "omitted_doc_id": 1554,
+        "relative_loss_percent": 5.500476294238732,
+        "change_pp": -0.004621284037731321
+      },
+      {
+        "omitted_doc_id": 3574,
+        "relative_loss_percent": 5.502660355384492,
+        "change_pp": -0.0024372228919711247
+      },
+      {
+        "omitted_doc_id": 3302,
+        "relative_loss_percent": 5.507803437514069,
+        "change_pp": 0.002705859237606134
+      },
+      {
+        "omitted_doc_id": 669,
+        "relative_loss_percent": 5.478662417390301,
+        "change_pp": -0.02643516088616238
+      },
+      {
+        "omitted_doc_id": 2763,
+        "relative_loss_percent": 5.497471905758755,
+        "change_pp": -0.007625672517708182
+      },
+      {
+        "omitted_doc_id": 959,
+        "relative_loss_percent": 5.508296753561703,
+        "change_pp": 0.0031991752852400523
+      },
+      {
+        "omitted_doc_id": 954,
+        "relative_loss_percent": 5.507491215356364,
+        "change_pp": 0.002393637079900479
+      },
+      {
+        "omitted_doc_id": 4049,
+        "relative_loss_percent": 5.507167293415582,
+        "change_pp": 0.0020697151391191326
+      },
+      {
+        "omitted_doc_id": 1767,
+        "relative_loss_percent": 5.508801190062607,
+        "change_pp": 0.0037036117861433127
+      },
+      {
+        "omitted_doc_id": 3042,
+        "relative_loss_percent": 5.500888106592838,
+        "change_pp": -0.004209471683624955
+      },
+      {
+        "omitted_doc_id": 3444,
+        "relative_loss_percent": 5.507449757130334,
+        "change_pp": 0.0023521788538705124
+      },
+      {
+        "omitted_doc_id": 258,
+        "relative_loss_percent": 5.5065823176228434,
+        "change_pp": 0.0014847393463801595
+      },
+      {
+        "omitted_doc_id": 4144,
+        "relative_loss_percent": 5.507099717307495,
+        "change_pp": 0.0020021390310320797
+      },
+      {
+        "omitted_doc_id": 4625,
+        "relative_loss_percent": 5.503433901938015,
+        "change_pp": -0.0016636763384481057
+      },
+      {
+        "omitted_doc_id": 1900,
+        "relative_loss_percent": 5.505001772165641,
+        "change_pp": -9.58061108224939e-05
+      },
+      {
+        "omitted_doc_id": 1517,
+        "relative_loss_percent": 5.5030389689530335,
+        "change_pp": -0.0020586093234298275
+      },
+      {
+        "omitted_doc_id": 3173,
+        "relative_loss_percent": 5.510340872667929,
+        "change_pp": 0.00524329439146598
+      },
+      {
+        "omitted_doc_id": 4376,
+        "relative_loss_percent": 5.508609870979031,
+        "change_pp": 0.0035122927025676987
+      },
+      {
+        "omitted_doc_id": 4066,
+        "relative_loss_percent": 5.505018401186823,
+        "change_pp": -7.917708964022552e-05
+      },
+      {
+        "omitted_doc_id": 945,
+        "relative_loss_percent": 5.5094152805547525,
+        "change_pp": 0.004317702278289204
+      },
+      {
+        "omitted_doc_id": 4262,
+        "relative_loss_percent": 5.506054951507244,
+        "change_pp": 0.0009573732307810445
+      },
+      {
+        "omitted_doc_id": 234,
+        "relative_loss_percent": 5.4724759456428185,
+        "change_pp": -0.032621632633644815
+      },
+      {
+        "omitted_doc_id": 4350,
+        "relative_loss_percent": 5.507968704951827,
+        "change_pp": 0.002871126675363378
+      },
+      {
+        "omitted_doc_id": 2794,
+        "relative_loss_percent": 5.507743970958812,
+        "change_pp": 0.002646392682348342
+      },
+      {
+        "omitted_doc_id": 197,
+        "relative_loss_percent": 5.5054349178950135,
+        "change_pp": 0.0003373396185502031
+      },
+      {
+        "omitted_doc_id": 1957,
+        "relative_loss_percent": 5.481674929369329,
+        "change_pp": -0.023422648907134302
+      },
+      {
+        "omitted_doc_id": 2738,
+        "relative_loss_percent": 5.505544064737022,
+        "change_pp": 0.00044648646055911456
+      },
+      {
+        "omitted_doc_id": 1990,
+        "relative_loss_percent": 5.50542607693516,
+        "change_pp": 0.00032849865869710726
+      },
+      {
+        "omitted_doc_id": 1090,
+        "relative_loss_percent": 5.506328423127216,
+        "change_pp": 0.0012308448507525327
+      },
+      {
+        "omitted_doc_id": 3205,
+        "relative_loss_percent": 5.502596818476979,
+        "change_pp": -0.0025007597994841646
+      },
+      {
+        "omitted_doc_id": 4325,
+        "relative_loss_percent": 5.481179453093876,
+        "change_pp": -0.02391812518258707
+      },
+      {
+        "omitted_doc_id": 1072,
+        "relative_loss_percent": 5.506315774275716,
+        "change_pp": 0.0012181959992529912
+      },
+      {
+        "omitted_doc_id": 3377,
+        "relative_loss_percent": 5.5059761861126155,
+        "change_pp": 0.0008786078361522343
+      },
+      {
+        "omitted_doc_id": 4312,
+        "relative_loss_percent": 5.506394867086861,
+        "change_pp": 0.001297288810397923
+      },
+      {
+        "omitted_doc_id": 2354,
+        "relative_loss_percent": 5.50737477894967,
+        "change_pp": 0.0022772006732063588
+      },
+      {
+        "omitted_doc_id": 872,
+        "relative_loss_percent": 5.506349687445433,
+        "change_pp": 0.0012521091689698949
+      },
+      {
+        "omitted_doc_id": 235,
+        "relative_loss_percent": 5.508703478531385,
+        "change_pp": 0.003605900254921579
+      },
+      {
+        "omitted_doc_id": 4870,
+        "relative_loss_percent": 5.506057200968795,
+        "change_pp": 0.0009596226923314077
+      },
+      {
+        "omitted_doc_id": 3499,
+        "relative_loss_percent": 5.507981181114108,
+        "change_pp": 0.002883602837644439
+      },
+      {
+        "omitted_doc_id": 489,
+        "relative_loss_percent": 5.4968960901241815,
+        "change_pp": -0.008201488152281833
+      },
+      {
+        "omitted_doc_id": 2658,
+        "relative_loss_percent": 5.492826877927093,
+        "change_pp": -0.0122707003493705
+      },
+      {
+        "omitted_doc_id": 923,
+        "relative_loss_percent": 5.504712112417542,
+        "change_pp": -0.0003854658589208526
+      },
+      {
+        "omitted_doc_id": 2504,
+        "relative_loss_percent": 5.506589103421677,
+        "change_pp": 0.001491525145214112
+      },
+      {
+        "omitted_doc_id": 162,
+        "relative_loss_percent": 5.504529401629199,
+        "change_pp": -0.0005681766472642735
+      },
+      {
+        "omitted_doc_id": 221,
+        "relative_loss_percent": 5.509902427750202,
+        "change_pp": 0.004804849473738493
+      },
+      {
+        "omitted_doc_id": 1212,
+        "relative_loss_percent": 5.507904557546861,
+        "change_pp": 0.002806979270397747
+      },
+      {
+        "omitted_doc_id": 4794,
+        "relative_loss_percent": 5.507269700334061,
+        "change_pp": 0.0021721220575976474
+      },
+      {
+        "omitted_doc_id": 4116,
+        "relative_loss_percent": 5.505846024382688,
+        "change_pp": 0.0007484461062245984
+      },
+      {
+        "omitted_doc_id": 3812,
+        "relative_loss_percent": 5.504743012879287,
+        "change_pp": -0.00035456539717593216
+      },
+      {
+        "omitted_doc_id": 1284,
+        "relative_loss_percent": 5.504926135394395,
+        "change_pp": -0.0001714428820687175
+      },
+      {
+        "omitted_doc_id": 21,
+        "relative_loss_percent": 5.506697861092014,
+        "change_pp": 0.001600282815550358
+      },
+      {
+        "omitted_doc_id": 2228,
+        "relative_loss_percent": 5.507347049702149,
+        "change_pp": 0.0022494714256859893
+      },
+      {
+        "omitted_doc_id": 4432,
+        "relative_loss_percent": 5.503745457068576,
+        "change_pp": -0.0013521212078870803
+      },
+      {
+        "omitted_doc_id": 2786,
+        "relative_loss_percent": 5.502503251455493,
+        "change_pp": -0.002594326820970494
+      }
+    ],
+    "loo_min": 5.435645979715442,
+    "loo_max": 5.516841842269704,
+    "exclude_ten_largest": {
+      "omitted_doc_ids": [
+        3878,
+        472,
+        762,
+        799,
+        1746,
+        234,
+        1889,
+        4314,
+        3264,
+        665
+      ],
+      "intact_loss": 2.242970758435524,
+      "magnitude_loss": 2.357656567936113,
+      "random_loss_by_seed": [
+        17.96816302662535,
+        17.872835552433774,
+        17.93002405392348
+      ],
+      "relative_loss_percent": 5.113121027961265,
+      "loss_bounds": [
+        4.846094610888694,
+        5.392501484704819
+      ],
+      "normalized_gap_pp": 693.9911090912043,
+      "gap_bounds": [
+        683.164235521547,
+        705.5828635807752
+      ],
+      "loss_side": "unresolved",
+      "gap_side": "above_margin",
+      "verdict": "inconclusive",
+      "loss_prediction_miss": false,
+      "gap_prediction_miss": false,
+      "loss_interpretation_differs": true
+    },
+    "exclude_ten_smallest": {
+      "omitted_doc_ids": [
+        2696,
+        1826,
+        4257,
+        304,
+        952,
+        752,
+        4277,
+        1762,
+        4771,
+        240
+      ],
+      "intact_loss": 2.2289842277530147,
+      "magnitude_loss": 2.3530584908213608,
+      "random_loss_by_seed": [
+        17.95446902713362,
+        17.88778297905856,
+        17.927763231642384
+      ],
+      "relative_loss_percent": 5.566403814055798,
+      "loss_bounds": [
+        5.227563692459621,
+        5.926521313598966
+      ],
+      "normalized_gap_pp": 698.537016454629,
+      "gap_bounds": [
+        687.1581935262137,
+        710.3904708005161
+      ],
+      "loss_side": "above_tolerance",
+      "gap_side": "above_margin",
+      "verdict": "refuted",
+      "loss_prediction_miss": false,
+      "gap_prediction_miss": false,
+      "loss_interpretation_differs": false
+    }
+  },
+  "cluster_edges": [
+    {
+      "documents": [
+        307,
+        4766
+      ],
+      "jaccard": 0.6711409395973155
+    }
+  ],
+  "max_jaccard": 0.6711409395973155,
+  "cluster_count": 1023,
+  "numpy_version": "2.5.5",
+  "resamples": 10000,
+  "seed": 48,
+  "descriptive": {
+    "baseline": {
+      "loss": 2.2316415214154404,
+      "loss_after_16": 2.13997023893171,
+      "loss_after_32": 2.1213881312287413,
+      "kl": 0.0,
+      "agreement": 1.0
+    },
+    "magnitude_4992": {
+      "loss": 2.354495564766694,
+      "loss_after_16": 2.26383982115658,
+      "loss_after_32": 2.244419787573861,
+      "kl": 0.1368566513992846,
+      "agreement": 0.8429031372070312
+    },
+    "random_4992_48": {
+      "loss": 17.96338931005448,
+      "loss_after_16": 17.84529344458133,
+      "loss_after_32": 17.78063489869237,
+      "kl": 15.791933148168027,
+      "agreement": 0.00177764892578125
+    },
+    "random_4992_49": {
+      "loss": 17.879173799417913,
+      "loss_after_16": 17.750594069249928,
+      "loss_after_32": 17.691660972312093,
+      "kl": 15.703543880954385,
+      "agreement": 0.002002716064453125
+    },
+    "random_4992_50": {
+      "loss": 17.92734358739108,
+      "loss_after_16": 17.80329674296081,
+      "loss_after_32": 17.748848534189165,
+      "kl": 15.75096324738115,
+      "agreement": 0.002044677734375
+    },
+    "full_retention": {
+      "loss": 2.2316415214154404,
+      "loss_after_16": 2.13997023893171,
+      "loss_after_32": 2.1213881312287413,
+      "kl": 0.0,
+      "agreement": 1.0
+    }
+  },
+  "top1_meets_95_percent": false,
+  "historical_comparison": {
+    "relative_loss_percent": 5.0853,
+    "loss_bounds": [
+      4.629,
+      5.583
+    ],
+    "normalized_gap_pp": 689.9854,
+    "gap_bounds": [
+      666.6806,
+      714.2479
+    ]
+  }
+}

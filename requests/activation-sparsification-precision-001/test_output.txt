@@ -1,0 +1,32 @@
+test_cluster_weighting (test_precision_analysis.Tests.test_cluster_weighting) ... ok
+test_full_size_synthetic (test_precision_analysis.Tests.test_full_size_synthetic) ... ok
+test_gap_sensitivity_with_unchanged_joint_verdict (test_precision_analysis.Tests.test_gap_sensitivity_with_unchanged_joint_verdict) ... ok
+test_invalid (test_precision_analysis.Tests.test_invalid) ... ok
+test_known_shifts_and_reference (test_precision_analysis.Tests.test_known_shifts_and_reference) ... ok
+test_manifest (test_precision_analysis.Tests.test_manifest) ... ok
+test_numerical (test_precision_analysis.Tests.test_numerical) ... ok
+test_pilot_and_historical (test_precision_analysis.Tests.test_pilot_and_historical) ... ok
+test_verdict_boundaries (test_precision_analysis.Tests.test_verdict_boundaries) ... ok
+test_blob (historical_reference.ReferenceTests.test_blob) ... ok
+test_historical_failure (historical_reference.ReferenceTests.test_historical_failure) ... ok
+test_tampered_loss (historical_reference.ReferenceTests.test_tampered_loss) ... ok
+test_valid_reference (historical_reference.ReferenceTests.test_valid_reference) ... ok
+test_wrong_order (historical_reference.ReferenceTests.test_wrong_order) ... ok
+test_wrong_revision (historical_reference.ReferenceTests.test_wrong_revision) ... ok
+test_wrong_token (historical_reference.ReferenceTests.test_wrong_token) ... ok
+test_deadline (test_runner.RunnerTests.test_deadline) ... ok
+test_evaluation_failure_preserves_diagnostics (test_runner.RunnerTests.test_evaluation_failure_preserves_diagnostics) ... ok
+test_evaluation_six_forwards (test_runner.RunnerTests.test_evaluation_six_forwards) ... ok
+test_forward_cap (test_runner.RunnerTests.test_forward_cap) ... ok
+test_historical_two_forwards (test_runner.RunnerTests.test_historical_two_forwards) ... ok
+test_partial_analysis_rejected (test_runner.RunnerTests.test_partial_analysis_rejected) ... ok
+test_pilot_identity_retry (test_runner.RunnerTests.test_pilot_identity_retry) ... ok
+test_pilot_nine_forwards_and_gates (test_runner.RunnerTests.test_pilot_nine_forwards_and_gates) ... ok
+test_pilot_unresolved_identity (test_runner.RunnerTests.test_pilot_unresolved_identity) ... ok
+test_reference_score (test_runner.RunnerTests.test_reference_score) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 3.506s
+
+OK
+Synthetic tests passed: near duplicates, exact threshold, source overlap, insufficient sample, original hash guard.

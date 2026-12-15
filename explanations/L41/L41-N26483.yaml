@@ -1,0 +1,63 @@
+neuron: L41-N26483
+data: pilot/fineweb-10m-sparse
+label: "Fires on 'do'; negative on 'did' and 'does'"
+positive:
+  status: explained
+  confidence: weak
+  cue_type: lexical
+  explanation: >-
+    Fires on the word "do" (and "Do", "DO"), most strongly when it is a question or clause-opening auxiliary:
+    "how long do you suppose", "what do you think", ", do you think", "Do you know". It is mostly quiet on the
+    infinitive "to do". Max +74.0. Of the 32 top exemplars (29 documents, +61.8 to +74.0), 24 are on "do" itself (20
+    " do", 2 " DO", 1 "DO", 1 " Do"). The other 8 are pieces of rare words that start with "do": six are the "x" token
+    of "doxycycline" (do|x|yc|ycl), one is the "-" in "Do-pamin" and one the "0" in "D0nny", so the cue is the
+    string "do", including as a word opening ("doable", "doff", "docket").
+  fires_on: >-
+    ' do' and its case variants (unstored counted as 0, so rates are floors): 15.4% of 12,006 ' do' tokens pass
+    pos_q999 (+23.1), 63.2% of 975 ' Do', 73.7% of 445 'Do', 62.0% of 137 ' DO'. Strongest after a question word or
+    comma: ' do' after how/What/what (any case) 614 of 736 (83.4%; " how do" 132 of 151, " How do" 138 of 161), after
+    "," 186 of 334 (55.7%), after "I" 62 of 616 (10.1%). Contractions are weaker: " Don" 33.7% of 783, " don" 2.1% of
+    5,382. Of 4,194 firings past pos_q999, 3,465 (82.6%) are on these tokens; the top by size are ' do' 44.0%, ' Do'
+    14.7%, 'Do' 7.8%, ' Don' 6.3%. At twice the threshold or more (+46.2): 310 of 348 (89.1%). Held-out check: the
+    rule "' do' after how/How/','" was derived on even doc_ids only (278 of 401 past q999, 69%) and tested on odd
+    doc_ids: 287 of 383 (75%), against 641 of 5,518 (11.6%) for ' do' after anything else (even docs: 638 of 5,704,
+    11.2%). Held out from the 58 exemplar documents, firings past q999 are 83.2% on these tokens (3,372 of 4,055).
+  not_on: >-
+    The infinitive "to do": 22 of 3,280 (0.7%) past pos_q999. "can do" 1 of 542, "you do" 12 of 757, "we do" 8 of 414,
+    "they do" 4 of 397. Other auxiliaries almost never fire positive: "is", "are", "was", "have", "can", "will",
+    "has", "had" together 1 of 290,744 past pos_q999; "did", "does", "done", "doing" 0 of 12,701 (the first two are the
+    negative side). Sparse-tier rates (top 64 neurons per token), so these are floors.
+  evidence: [1, 4, 5, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17, 18, 19, 20, 22, 24, 25, 26, 27, 28, 29, 31]
+  verification: untested
+negative:
+  status: explained
+  confidence: high
+  cue_type: lexical
+  explanation: >-
+    Fires negative on "did" and, more weakly, "does": "has not did", "such as did", "did not want", "Did you know".
+    Min -61.3 (weaker than the positive max of +74.0 but the same size order). Of the 32 top exemplars (31 documents,
+    -61.3 to -38.5), 31 are on the word "did" (22 " did", 6 " Did", 2 "Did", 1 "did"); the 32nd is the "d" of
+    "d|idactic". Several exemplars are "did" as the opening piece of "didactic" ("a didactic purpose", "didactic
+    role"). The side is the past-tense counterpart of the positive "do".
+  fires_on: >-
+    ' did': 50.9% of 4,641 pass neg_q999 (-8.74), median -9.3. ' Did' 62.9% of 202, 'Did' 75.2% of 129 (97/129).
+    ' does' is weaker: 625 of 3,736 (16.7%), median 0. Of 3,542 firings past neg_q999, 3,284 (92.7%) are on did/does
+    tokens (including the "didn"/"doesn" pieces of didn't/doesn't): ' did' 66.7%, ' does' 17.6%, ' Did' 3.6%, 'Did' 2.7%. At twice the threshold or more (-17.5): 1,399 of 1,433
+    (97.6%) are on did/does tokens. Fires almost regardless of the preceding word: ' did' after "," 67.2%, "and"
+    65.3%, "she" 59.1%, "I" 55.5%, "they" 50.6%, "he" 44.3%.
+  not_on: >-
+    "How did": 4 of 157 (2.5%) past neg_q999; "What did" is in between, 20 of 75 (26.7%). Against that, ' did' after
+    any other token passes 2,340 of 4,409 (53.1%). Held out by parity, that last rule holds on even doc_ids (1,170 of
+    2,242) and odd (1,170 of 2,167); held out from the 62 exemplar documents of both sides, firings past neg_q999 are
+    92.7% on did/does tokens (3,185 of 3,437). The positive side does fire on "How do" (83% with "what"), so a leading
+    how/what is where do and did part ways. "didn" (16 of 2,580, 0.6%), "doesn" (17 of 1,929, 0.9%) and "done" (21
+    of 2,241, 0.9%) barely fire. No do-family token passes the negative threshold (0 of 20,494 do/don tokens).
+    Sparse-tier rates are floors.
+  evidence: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31]
+  verification: untested
+relation: variant
+relation_note: >-
+  Both sides are the same auxiliary verb in two tenses: the positive side marks present-tense "do" (and "Do"), the
+  negative side marks past-tense "did" and, less, "does", so the pair carries opposite signs for the do/did contrast.
+by:
+  - {github: faisalhacks, method: agent, model: claude-sonnet-5-5}

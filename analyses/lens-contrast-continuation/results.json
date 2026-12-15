@@ -1,0 +1,2182 @@
+{
+ "seed": 39,
+ "n_control": 200,
+ "neurons": {
+  "L38-N24400": {
+   "side": "-",
+   "n_pairs": 20,
+   "outcome": "confirmed",
+   "high_t1_top10": 1.0,
+   "high_t1_top100": 1.0,
+   "low_t1_top10": 0.0,
+   "low_t1_top100": 0.0,
+   "high_t2_top10": 0.0,
+   "low_t2_top10": 0.0,
+   "high_any_top10": 1.0,
+   "low_any_top10": 0.0,
+   "control_high_t1_top10": 0.0,
+   "control_low_t1_top10": 0.00025,
+   "pairs_same_t1": 0,
+   "pair_best_rank_win_share": 1.0,
+   "median_best_rank_high": 1.0,
+   "median_best_rank_low": 33453.0,
+   "spearman_act_vs_best_rank": 0.7674722238838729,
+   "aligned": true,
+   "discriminating": true,
+   "rows": [
+    {
+     "high": {
+      "text": "The car was not[[ fast]] enough to win the race.",
+      "target": " fast",
+      "act": -11.5,
+      "t1": " enough",
+      "t2": " to",
+      "t1_id": 3403,
+      "t2_id": 311,
+      "t1_rank": 1,
+      "t2_rank": 78620,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The car was too[[ fast]] for the narrow road.",
+      "target": " fast",
+      "act": -0.98046875,
+      "t1": " for",
+      "t2": " the",
+      "t1_id": 369,
+      "t2_id": 279,
+      "t1_rank": 108264,
+      "t2_rank": 33188,
+      "best_rank": 33188
+     }
+    },
+    {
+     "high": {
+      "text": "The ladder was not[[ long]] enough to reach the roof.",
+      "target": " long",
+      "act": -30.0,
+      "t1": " enough",
+      "t2": " to",
+      "t1_id": 3403,
+      "t2_id": 311,
+      "t1_rank": 1,
+      "t2_rank": 78620,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The ladder was too[[ long]] to fit in the van.",
+      "target": " long",
+      "act": -1.2421875,
+      "t1": " to",
+      "t2": " fit",
+      "t1_id": 311,
+      "t2_id": 5052,
+      "t1_rank": 78620,
+      "t2_rank": 17496,
+      "best_rank": 17496
+     }
+    },
+    {
+     "high": {
+      "text": "The coach said we were not training[[ hard]] enough.",
+      "target": " hard",
+      "act": -56.0,
+      "t1": " enough",
+      "t2": ".",
+      "t1_id": 3403,
+      "t2_id": 13,
+      "t1_rank": 1,
+      "t2_rank": 96827,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The coach said we were training too[[ hard]] this week.",
+      "target": " hard",
+      "act": -0.7578125,
+      "t1": " this",
+      "t2": " week",
+      "t1_id": 420,
+      "t2_id": 2046,
+      "t1_rank": 35795,
+      "t2_rank": 81155,
+      "best_rank": 35795
+     }
+    },
+    {
+     "high": {
+      "text": "The wall was not[[ high]] enough to keep the deer out.",
+      "target": " high",
+      "act": -6.0625,
+      "t1": " enough",
+      "t2": " to",
+      "t1_id": 3403,
+      "t2_id": 311,
+      "t1_rank": 1,
+      "t2_rank": 78620,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The wall was far too[[ high]] to climb.",
+      "target": " high",
+      "act": -3.109375,
+      "t1": " to",
+      "t2": " climb",
+      "t1_id": 311,
+      "t2_id": 26438,
+      "t1_rank": 78620,
+      "t2_rank": 126481,
+      "best_rank": 78620
+     }
+    },
+    {
+     "high": {
+      "text": "The room is not[[ big]] enough for a piano.",
+      "target": " big",
+      "act": -3.65625,
+      "t1": " enough",
+      "t2": " for",
+      "t1_id": 3403,
+      "t2_id": 369,
+      "t1_rank": 1,
+      "t2_rank": 108264,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The room is too[[ big]] to heat in winter.",
+      "target": " big",
+      "act": -1.984375,
+      "t1": " to",
+      "t2": " heat",
+      "t1_id": 311,
+      "t2_id": 8798,
+      "t1_rank": 78620,
+      "t2_rank": 56061,
+      "best_rank": 56061
+     }
+    },
+    {
+     "high": {
+      "text": "The rope was not[[ strong]] enough to hold his weight.",
+      "target": " strong",
+      "act": -19.25,
+      "t1": " enough",
+      "t2": " to",
+      "t1_id": 3403,
+      "t2_id": 311,
+      "t1_rank": 1,
+      "t2_rank": 78620,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The coffee was too[[ strong]] for her taste.",
+      "target": " strong",
+      "act": -0.89453125,
+      "t1": " for",
+      "t2": " her",
+      "t1_id": 369,
+      "t2_id": 1077,
+      "t1_rank": 108264,
+      "t2_rank": 73648,
+      "best_rank": 73648
+     }
+    },
+    {
+     "high": {
+      "text": "We did not walk[[ far]] enough to see the lake.",
+      "target": " far",
+      "act": -4.84375,
+      "t1": " enough",
+      "t2": " to",
+      "t1_id": 3403,
+      "t2_id": 311,
+      "t1_rank": 1,
+      "t2_rank": 78620,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "We walked too[[ far]] and got lost.",
+      "target": " far",
+      "act": -1.828125,
+      "t1": " and",
+      "t2": " got",
+      "t1_id": 323,
+      "t2_id": 2751,
+      "t1_rank": 60356,
+      "t2_rank": 108061,
+      "best_rank": 60356
+     }
+    },
+    {
+     "high": {
+      "text": "She could not shout[[ loud]] enough for the back row to hear.",
+      "target": " loud",
+      "act": -8.125,
+      "t1": " enough",
+      "t2": " for",
+      "t1_id": 3403,
+      "t2_id": 369,
+      "t1_rank": 1,
+      "t2_rank": 108264,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The music was too[[ loud]] for the baby.",
+      "target": " loud",
+      "act": -0.5234375,
+      "t1": " for",
+      "t2": " the",
+      "t1_id": 369,
+      "t2_id": 279,
+      "t1_rank": 108264,
+      "t2_rank": 33188,
+      "best_rank": 33188
+     }
+    },
+    {
+     "high": {
+      "text": "The pool is not[[ deep]] enough for diving.",
+      "target": " deep",
+      "act": -11.4375,
+      "t1": " enough",
+      "t2": " for",
+      "t1_id": 3403,
+      "t2_id": 369,
+      "t1_rank": 1,
+      "t2_rank": 108264,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The pool is too[[ deep]] for small children.",
+      "target": " deep",
+      "act": -3.484375,
+      "t1": " for",
+      "t2": " small",
+      "t1_id": 369,
+      "t2_id": 2678,
+      "t1_rank": 108264,
+      "t2_rank": 6033,
+      "best_rank": 6033
+     }
+    },
+    {
+     "high": {
+      "text": "I can't thank[[ you]] enough for your help.",
+      "target": " you",
+      "act": -31.25,
+      "t1": " enough",
+      "t2": " for",
+      "t1_id": 3403,
+      "t2_id": 369,
+      "t1_rank": 1,
+      "t2_rank": 108264,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "I want to thank[[ you]] for your help.",
+      "target": " you",
+      "act": -0.412109375,
+      "t1": " for",
+      "t2": " your",
+      "t1_id": 369,
+      "t2_id": 701,
+      "t1_rank": 108264,
+      "t2_rank": 32834,
+      "best_rank": 32834
+     }
+    },
+    {
+     "high": {
+      "text": "The fence was not[[ tall]] enough to stop the dog.",
+      "target": " tall",
+      "act": -10.3125,
+      "t1": " enough",
+      "t2": " to",
+      "t1_id": 3403,
+      "t2_id": 311,
+      "t1_rank": 1,
+      "t2_rank": 78620,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The fence was too[[ tall]] to see over.",
+      "target": " tall",
+      "act": -4.6875,
+      "t1": " to",
+      "t2": " see",
+      "t1_id": 311,
+      "t2_id": 1518,
+      "t1_rank": 78620,
+      "t2_rank": 72704,
+      "best_rank": 72704
+     }
+    },
+    {
+     "high": {
+      "text": "He did not leave[[ early]] enough to catch the train.",
+      "target": " early",
+      "act": -5.6875,
+      "t1": " enough",
+      "t2": " to",
+      "t1_id": 3403,
+      "t2_id": 311,
+      "t1_rank": 1,
+      "t2_rank": 78620,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "He left too[[ early]] and had to wait.",
+      "target": " early",
+      "act": -0.099609375,
+      "t1": " and",
+      "t2": " had",
+      "t1_id": 323,
+      "t2_id": 1047,
+      "t1_rank": 60356,
+      "t2_rank": 104471,
+      "best_rank": 60356
+     }
+    },
+    {
+     "high": {
+      "text": "The bridge is not[[ wide]] enough for two trucks.",
+      "target": " wide",
+      "act": -7.25,
+      "t1": " enough",
+      "t2": " for",
+      "t1_id": 3403,
+      "t2_id": 369,
+      "t1_rank": 1,
+      "t2_rank": 108264,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The bridge is too[[ wide]] to paint in a day.",
+      "target": " wide",
+      "act": -2.90625,
+      "t1": " to",
+      "t2": " paint",
+      "t1_id": 311,
+      "t2_id": 6308,
+      "t1_rank": 78620,
+      "t2_rank": 87795,
+      "best_rank": 78620
+     }
+    },
+    {
+     "high": {
+      "text": "The coat was not[[ warm]] enough for the mountains.",
+      "target": " warm",
+      "act": -13.6875,
+      "t1": " enough",
+      "t2": " for",
+      "t1_id": 3403,
+      "t2_id": 369,
+      "t1_rank": 1,
+      "t2_rank": 108264,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The coat was too[[ warm]] for spring.",
+      "target": " warm",
+      "act": -0.306640625,
+      "t1": " for",
+      "t2": " spring",
+      "t1_id": 369,
+      "t2_id": 10683,
+      "t1_rank": 108264,
+      "t2_rank": 33718,
+      "best_rank": 33718
+     }
+    },
+    {
+     "high": {
+      "text": "The rescue team could not get there[[ quickly]] enough.",
+      "target": " quickly",
+      "act": -29.375,
+      "t1": " enough",
+      "t2": ".",
+      "t1_id": 3403,
+      "t2_id": 13,
+      "t1_rank": 1,
+      "t2_rank": 96827,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The milk went sour too[[ quickly]] in the heat.",
+      "target": " quickly",
+      "act": -0.349609375,
+      "t1": " in",
+      "t2": " the",
+      "t1_id": 304,
+      "t2_id": 279,
+      "t1_rank": 72308,
+      "t2_rank": 33188,
+      "best_rank": 33188
+     }
+    },
+    {
+     "high": {
+      "text": "We were not standing[[ close]] enough to hear the speech.",
+      "target": " close",
+      "act": -5.59375,
+      "t1": " enough",
+      "t2": " to",
+      "t1_id": 3403,
+      "t2_id": 311,
+      "t1_rank": 1,
+      "t2_rank": 78620,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "We were standing too[[ close]] to the fire.",
+      "target": " close",
+      "act": -1.828125,
+      "t1": " to",
+      "t2": " the",
+      "t1_id": 311,
+      "t2_id": 279,
+      "t1_rank": 78620,
+      "t2_rank": 33188,
+      "best_rank": 33188
+     }
+    },
+    {
+     "high": {
+      "text": "I cannot say this[[ often]] enough: back up your files.",
+      "target": " often",
+      "act": -110.5,
+      "t1": " enough",
+      "t2": ":",
+      "t1_id": 3403,
+      "t2_id": 25,
+      "t1_rank": 1,
+      "t2_rank": 69188,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "We do not eat out too[[ often]] these days.",
+      "target": " often",
+      "act": -0.263671875,
+      "t1": " these",
+      "t2": " days",
+      "t1_id": 1521,
+      "t2_id": 2919,
+      "t1_rank": 51805,
+      "t2_rank": 22761,
+      "best_rank": 22761
+     }
+    },
+    {
+     "high": {
+      "text": "The batter was not[[ thick]] enough, so we added flour.",
+      "target": " thick",
+      "act": -22.75,
+      "t1": " enough",
+      "t2": ",",
+      "t1_id": 3403,
+      "t2_id": 11,
+      "t1_rank": 1,
+      "t2_rank": 90896,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The batter was too[[ thick]], so we added milk.",
+      "target": " thick",
+      "act": -1.59375,
+      "t1": ",",
+      "t2": " so",
+      "t1_id": 11,
+      "t2_id": 779,
+      "t1_rank": 90896,
+      "t2_rank": 17316,
+      "best_rank": 17316
+     }
+    },
+    {
+     "high": {
+      "text": "The anchor was not[[ heavy]] enough to hold the boat.",
+      "target": " heavy",
+      "act": -15.25,
+      "t1": " enough",
+      "t2": " to",
+      "t1_id": 3403,
+      "t2_id": 311,
+      "t1_rank": 1,
+      "t2_rank": 78620,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The box was too[[ heavy]] to lift.",
+      "target": " heavy",
+      "act": -1.0,
+      "t1": " to",
+      "t2": " lift",
+      "t1_id": 311,
+      "t2_id": 12157,
+      "t1_rank": 78620,
+      "t2_rank": 77770,
+      "best_rank": 77770
+     }
+    },
+    {
+     "high": {
+      "text": "The lamp was not[[ bright]] enough to read by.",
+      "target": " bright",
+      "act": -21.375,
+      "t1": " enough",
+      "t2": " to",
+      "t1_id": 3403,
+      "t2_id": 311,
+      "t1_rank": 1,
+      "t2_rank": 78620,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The lamp was too[[ bright]] for the bedroom.",
+      "target": " bright",
+      "act": -0.765625,
+      "t1": " for",
+      "t2": " the",
+      "t1_id": 369,
+      "t2_id": 279,
+      "t1_rank": 108264,
+      "t2_rank": 33188,
+      "best_rank": 33188
+     }
+    }
+   ]
+  },
+  "L42-N8668": {
+   "side": "+",
+   "n_pairs": 20,
+   "outcome": "confirmed",
+   "high_t1_top10": 1.0,
+   "high_t1_top100": 1.0,
+   "low_t1_top10": 0.0,
+   "low_t1_top100": 0.0,
+   "high_t2_top10": 0.0,
+   "low_t2_top10": 0.0,
+   "high_any_top10": 1.0,
+   "low_any_top10": 0.0,
+   "control_high_t1_top10": 0.0,
+   "control_low_t1_top10": 0.0,
+   "pairs_same_t1": 0,
+   "pair_best_rank_win_share": 1.0,
+   "median_best_rank_high": 2.0,
+   "median_best_rank_low": 42606.0,
+   "spearman_act_vs_best_rank": 0.8050566203567852,
+   "aligned": true,
+   "discriminating": true,
+   "rows": [
+    {
+     "high": {
+      "text": "Almost every family was touched by the war in one[[ way]] or another.",
+      "target": " way",
+      "act": 124.0,
+      "t1": " or",
+      "t2": " another",
+      "t1_id": 477,
+      "t2_id": 2500,
+      "t1_rank": 2,
+      "t2_rank": 73,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "Almost every family was touched by the war in the same[[ way]] as ours.",
+      "target": " way",
+      "act": 3.84375,
+      "t1": " as",
+      "t2": " ours",
+      "t1_id": 439,
+      "t2_id": 11604,
+      "t1_rank": 42606,
+      "t2_rank": 43190,
+      "best_rank": 42606
+     }
+    },
+    {
+     "high": {
+      "text": "We will get the money back, one[[ way]] or another.",
+      "target": " way",
+      "act": 95.0,
+      "t1": " or",
+      "t2": " another",
+      "t1_id": 477,
+      "t2_id": 2500,
+      "t1_rank": 2,
+      "t2_rank": 73,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "We will get the money back, but the only[[ way]] is through the courts.",
+      "target": " way",
+      "act": 0.671875,
+      "t1": " is",
+      "t2": " through",
+      "t1_id": 374,
+      "t2_id": 1555,
+      "t1_rank": 63847,
+      "t2_rank": 3973,
+      "best_rank": 3973
+     }
+    },
+    {
+     "high": {
+      "text": "The rule affects each of our members in one[[ way]] or the other.",
+      "target": " way",
+      "act": 121.5,
+      "t1": " or",
+      "t2": " the",
+      "t1_id": 477,
+      "t2_id": 279,
+      "t1_rank": 2,
+      "t2_rank": 42180,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "The rule affects each of our members in a different[[ way]], depending on age.",
+      "target": " way",
+      "act": 1.0625,
+      "t1": ",",
+      "t2": " depending",
+      "t1_id": 11,
+      "t2_id": 11911,
+      "t1_rank": 106314,
+      "t2_rank": 67889,
+      "best_rank": 67889
+     }
+    },
+    {
+     "high": {
+      "text": "Whatever happens, this dispute will be settled one[[ way]] or the other by Friday.",
+      "target": " way",
+      "act": 121.5,
+      "t1": " or",
+      "t2": " the",
+      "t1_id": 477,
+      "t2_id": 279,
+      "t1_rank": 2,
+      "t2_rank": 42180,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "Whatever happens, this dispute will be settled the right[[ way]] by Friday.",
+      "target": " way",
+      "act": 0.4375,
+      "t1": " by",
+      "t2": " Friday",
+      "t1_id": 555,
+      "t2_id": 6740,
+      "t1_rank": 46058,
+      "t2_rank": 53833,
+      "best_rank": 46058
+     }
+    },
+    {
+     "high": {
+      "text": "Nearly every town keeps the old custom in one[[ form]] or another.",
+      "target": " form",
+      "act": 159.0,
+      "t1": " or",
+      "t2": " another",
+      "t1_id": 477,
+      "t2_id": 2500,
+      "t1_rank": 2,
+      "t2_rank": 73,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "Nearly every town keeps the old custom in its original[[ form]], unchanged.",
+      "target": " form",
+      "act": 6.65625,
+      "t1": ",",
+      "t2": " unchanged",
+      "t1_id": 11,
+      "t2_id": 35957,
+      "t1_rank": 106314,
+      "t2_rank": 84572,
+      "best_rank": 84572
+     }
+    },
+    {
+     "high": {
+      "text": "Bullying exists at every school in one[[ form]] or another.",
+      "target": " form",
+      "act": 128.0,
+      "t1": " or",
+      "t2": " another",
+      "t1_id": 477,
+      "t2_id": 2500,
+      "t1_rank": 2,
+      "t2_rank": 73,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "Bullying at the school must be reported on a written[[ form]] to the head teacher.",
+      "target": " form",
+      "act": -0.77734375,
+      "t1": " to",
+      "t2": " the",
+      "t1_id": 311,
+      "t2_id": 279,
+      "t1_rank": 103086,
+      "t2_rank": 42180,
+      "best_rank": 42180
+     }
+    },
+    {
+     "high": {
+      "text": "Each of these drugs is sold in one[[ form]] or the other, pill or syrup.",
+      "target": " form",
+      "act": 71.5,
+      "t1": " or",
+      "t2": " the",
+      "t1_id": 477,
+      "t2_id": 279,
+      "t1_rank": 2,
+      "t2_rank": 42180,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "Each of these drugs is sold in liquid[[ form]] at most pharmacies.",
+      "target": " form",
+      "act": 0.09326171875,
+      "t1": " at",
+      "t2": " most",
+      "t1_id": 520,
+      "t2_id": 1455,
+      "t1_rank": 76128,
+      "t2_rank": 79988,
+      "best_rank": 76128
+     }
+    },
+    {
+     "high": {
+      "text": "For one[[ reason]] or another, the meeting was put off again.",
+      "target": " reason",
+      "act": 81.0,
+      "t1": " or",
+      "t2": " another",
+      "t1_id": 477,
+      "t2_id": 2500,
+      "t1_rank": 2,
+      "t2_rank": 73,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "For the simple[[ reason]] that nobody came, the meeting was put off again.",
+      "target": " reason",
+      "act": 1.09375,
+      "t1": " that",
+      "t2": " nobody",
+      "t1_id": 430,
+      "t2_id": 19093,
+      "t1_rank": 110092,
+      "t2_rank": 74212,
+      "best_rank": 74212
+     }
+    },
+    {
+     "high": {
+      "text": "Many people never finish the course, for one[[ reason]] or another.",
+      "target": " reason",
+      "act": 103.5,
+      "t1": " or",
+      "t2": " another",
+      "t1_id": 477,
+      "t2_id": 2500,
+      "t1_rank": 2,
+      "t2_rank": 73,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "Many people never finish the course, and the main[[ reason]] is cost.",
+      "target": " reason",
+      "act": -0.67578125,
+      "t1": " is",
+      "t2": " cost",
+      "t1_id": 374,
+      "t2_id": 2853,
+      "t1_rank": 63847,
+      "t2_rank": 92993,
+      "best_rank": 63847
+     }
+    },
+    {
+     "high": {
+      "text": "The flight was cancelled for one[[ reason]] or other.",
+      "target": " reason",
+      "act": 72.0,
+      "t1": " or",
+      "t2": " other",
+      "t1_id": 477,
+      "t2_id": 1023,
+      "t1_rank": 2,
+      "t2_rank": 14185,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "The flight was cancelled for a technical[[ reason]], the airline said.",
+      "target": " reason",
+      "act": -0.146484375,
+      "t1": ",",
+      "t2": " the",
+      "t1_id": 11,
+      "t2_id": 279,
+      "t1_rank": 106314,
+      "t2_rank": 42180,
+      "best_rank": 42180
+     }
+    },
+    {
+     "high": {
+      "text": "We have all made that mistake at one[[ time]] or another.",
+      "target": " time",
+      "act": 118.0,
+      "t1": " or",
+      "t2": " another",
+      "t1_id": 477,
+      "t2_id": 2500,
+      "t1_rank": 2,
+      "t2_rank": 73,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "We have all made that mistake at least one[[ time]] this year.",
+      "target": " time",
+      "act": 24.5,
+      "t1": " this",
+      "t2": " year",
+      "t1_id": 420,
+      "t2_id": 1060,
+      "t1_rank": 102437,
+      "t2_rank": 14221,
+      "best_rank": 14221
+     }
+    },
+    {
+     "high": {
+      "text": "Every player on the team has been injured at one[[ time]] or another.",
+      "target": " time",
+      "act": 94.0,
+      "t1": " or",
+      "t2": " another",
+      "t1_id": 477,
+      "t2_id": 2500,
+      "t1_rank": 2,
+      "t2_rank": 73,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "Every player on the team was injured at the same[[ time]] last season.",
+      "target": " time",
+      "act": -0.921875,
+      "t1": " last",
+      "t2": " season",
+      "t1_id": 1566,
+      "t2_id": 3280,
+      "t1_rank": 76936,
+      "t2_rank": 22452,
+      "best_rank": 22452
+     }
+    },
+    {
+     "high": {
+      "text": "All of us are shaped by our parents to one[[ extent]] or another.",
+      "target": " extent",
+      "act": 111.0,
+      "t1": " or",
+      "t2": " another",
+      "t1_id": 477,
+      "t2_id": 2500,
+      "t1_rank": 2,
+      "t2_rank": 73,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "All of us are shaped by our parents to a large[[ extent]], says the study.",
+      "target": " extent",
+      "act": 8.125,
+      "t1": ",",
+      "t2": " says",
+      "t1_id": 11,
+      "t2_id": 2795,
+      "t1_rank": 106314,
+      "t2_rank": 50455,
+      "best_rank": 50455
+     }
+    },
+    {
+     "high": {
+      "text": "Every country relies on imports to one[[ extent]] or another.",
+      "target": " extent",
+      "act": 111.0,
+      "t1": " or",
+      "t2": " another",
+      "t1_id": 477,
+      "t2_id": 2500,
+      "t1_rank": 2,
+      "t2_rank": 73,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "Every country relies on imports, though Japan does so to a greater[[ extent]].",
+      "target": " extent",
+      "act": -0.451171875,
+      "t1": ".",
+      "t2": null,
+      "t1_id": 13,
+      "t2_id": null,
+      "t1_rank": 81951,
+      "t2_rank": null,
+      "best_rank": 81951
+     }
+    },
+    {
+     "high": {
+      "text": "Most of the guests brought a gift of one[[ kind]] or another.",
+      "target": " kind",
+      "act": 129.0,
+      "t1": " or",
+      "t2": " another",
+      "t1_id": 477,
+      "t2_id": 2500,
+      "t1_rank": 2,
+      "t2_rank": 73,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "Most of the guests brought a gift of the same[[ kind]] as last year.",
+      "target": " kind",
+      "act": 0.1357421875,
+      "t1": " as",
+      "t2": " last",
+      "t1_id": 439,
+      "t2_id": 1566,
+      "t1_rank": 42606,
+      "t2_rank": 76936,
+      "best_rank": 42606
+     }
+    },
+    {
+     "high": {
+      "text": "The village has had trouble of one[[ sort]] or another for years.",
+      "target": " sort",
+      "act": 152.0,
+      "t1": " or",
+      "t2": " another",
+      "t1_id": 477,
+      "t2_id": 2500,
+      "t1_rank": 2,
+      "t2_rank": 73,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "The village has never had trouble of this[[ sort]] before.",
+      "target": " sort",
+      "act": 0.59765625,
+      "t1": " before",
+      "t2": ".",
+      "t1_id": 1603,
+      "t2_id": 13,
+      "t1_rank": 65007,
+      "t2_rank": 81951,
+      "best_rank": 65007
+     }
+    },
+    {
+     "high": {
+      "text": "They meant to win the vote by one[[ means]] or another.",
+      "target": " means",
+      "act": 40.75,
+      "t1": " or",
+      "t2": " another",
+      "t1_id": 477,
+      "t2_id": 2500,
+      "t1_rank": 2,
+      "t2_rank": 73,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "They meant to win the vote by peaceful[[ means]] only.",
+      "target": " means",
+      "act": -0.310546875,
+      "t1": " only",
+      "t2": ".",
+      "t1_id": 1193,
+      "t2_id": 13,
+      "t1_rank": 12658,
+      "t2_rank": 81951,
+      "best_rank": 12658
+     }
+    },
+    {
+     "high": {
+      "text": "If he keeps lying, he will get caught[[ sooner]] or later.",
+      "target": " sooner",
+      "act": 100.5,
+      "t1": " or",
+      "t2": " later",
+      "t1_id": 477,
+      "t2_id": 3010,
+      "t1_rank": 2,
+      "t2_rank": 32971,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "If he had left earlier, he would have got home much[[ sooner]] than us.",
+      "target": " sooner",
+      "act": 3.03125,
+      "t1": " than",
+      "t2": " us",
+      "t1_id": 1109,
+      "t2_id": 603,
+      "t1_rank": 3598,
+      "t2_rank": 72379,
+      "best_rank": 3598
+     }
+    },
+    {
+     "high": {
+      "text": "Every engine breaks down[[ sooner]] or later.",
+      "target": " sooner",
+      "act": 129.0,
+      "t1": " or",
+      "t2": " later",
+      "t1_id": 477,
+      "t2_id": 3010,
+      "t1_rank": 2,
+      "t2_rank": 32971,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "The new engine broke down even[[ sooner]] than the old one.",
+      "target": " sooner",
+      "act": 0.353515625,
+      "t1": " than",
+      "t2": " the",
+      "t1_id": 1109,
+      "t2_id": 279,
+      "t1_rank": 3598,
+      "t2_rank": 42180,
+      "best_rank": 3598
+     }
+    },
+    {
+     "high": {
+      "text": "The truth always comes out[[ sooner]] or later.",
+      "target": " sooner",
+      "act": 110.5,
+      "t1": " or",
+      "t2": " later",
+      "t1_id": 477,
+      "t2_id": 3010,
+      "t1_rank": 2,
+      "t2_rank": 32971,
+      "best_rank": 2
+     },
+     "low": {
+      "text": "The test results came out a week[[ sooner]] than expected.",
+      "target": " sooner",
+      "act": 1.6640625,
+      "t1": " than",
+      "t2": " expected",
+      "t1_id": 1109,
+      "t2_id": 3685,
+      "t1_rank": 3598,
+      "t2_rank": 40665,
+      "best_rank": 3598
+     }
+    }
+   ]
+  },
+  "L43-N22771": {
+   "side": "+",
+   "n_pairs": 20,
+   "outcome": "confirmed",
+   "high_t1_top10": 1.0,
+   "high_t1_top100": 1.0,
+   "low_t1_top10": 0.0,
+   "low_t1_top100": 0.0,
+   "high_t2_top10": 0.0,
+   "low_t2_top10": 0.0,
+   "high_any_top10": 1.0,
+   "low_any_top10": 0.0,
+   "control_high_t1_top10": 0.0,
+   "control_low_t1_top10": 0.00025,
+   "pairs_same_t1": 0,
+   "pair_best_rank_win_share": 1.0,
+   "median_best_rank_high": 1.0,
+   "median_best_rank_low": 101379.0,
+   "spearman_act_vs_best_rank": 0.812505696829887,
+   "aligned": true,
+   "discriminating": true,
+   "rows": [
+    {
+     "high": {
+      "text": "You may leave early if you wish to[[ do]] so.",
+      "target": " do",
+      "act": 128.0,
+      "t1": " so",
+      "t2": ".",
+      "t1_id": 779,
+      "t2_id": 13,
+      "t1_rank": 1,
+      "t2_rank": 126409,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "You may leave early if you have little to[[ do]] today.",
+      "target": " do",
+      "act": 8.875,
+      "t1": " today",
+      "t2": ".",
+      "t1_id": 3432,
+      "t2_id": 13,
+      "t1_rank": 124102,
+      "t2_rank": 126409,
+      "best_rank": 124102
+     }
+    },
+    {
+     "high": {
+      "text": "Members who want a refund are welcome to[[ do]] so by mail.",
+      "target": " do",
+      "act": 114.0,
+      "t1": " so",
+      "t2": " by",
+      "t1_id": 779,
+      "t2_id": 555,
+      "t1_rank": 1,
+      "t2_rank": 116966,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "Members who want a refund know what to[[ do]] by now.",
+      "target": " do",
+      "act": -1.59375,
+      "t1": " by",
+      "t2": " now",
+      "t1_id": 555,
+      "t2_id": 1457,
+      "t1_rank": 116966,
+      "t2_rank": 61706,
+      "best_rank": 61706
+     }
+    },
+    {
+     "high": {
+      "text": "The firm has paid its debts on time and will continue to[[ do]] so.",
+      "target": " do",
+      "act": 196.0,
+      "t1": " so",
+      "t2": ".",
+      "t1_id": 779,
+      "t2_id": 13,
+      "t1_rank": 1,
+      "t2_rank": 126409,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The firm has paid its debts on time and will decide what to[[ do]] next.",
+      "target": " do",
+      "act": -1.1328125,
+      "t1": " next",
+      "t2": ".",
+      "t1_id": 1828,
+      "t2_id": 13,
+      "t1_rank": 102883,
+      "t2_rank": 126409,
+      "best_rank": 102883
+     }
+    },
+    {
+     "high": {
+      "text": "She quit the band, and in[[ doing]] so lost her best friend.",
+      "target": " doing",
+      "act": 146.0,
+      "t1": " so",
+      "t2": " lost",
+      "t1_id": 779,
+      "t2_id": 5675,
+      "t1_rank": 1,
+      "t2_rank": 101218,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "She quit the band, and has been[[ doing]] well since then.",
+      "target": " doing",
+      "act": 2.328125,
+      "t1": " well",
+      "t2": " since",
+      "t1_id": 1664,
+      "t2_id": 2533,
+      "t1_rank": 55026,
+      "t2_rank": 89019,
+      "best_rank": 55026
+     }
+    },
+    {
+     "high": {
+      "text": "He refused to sign, and by[[ doing]] so ended the deal.",
+      "target": " doing",
+      "act": 140.0,
+      "t1": " so",
+      "t2": " ended",
+      "t1_id": 779,
+      "t2_id": 9670,
+      "t1_rank": 1,
+      "t2_rank": 122563,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "He refused to sign, and spent the day[[ doing]] chores.",
+      "target": " doing",
+      "act": 10.3125,
+      "t1": " chores",
+      "t2": ".",
+      "t1_id": 82569,
+      "t2_id": 13,
+      "t1_rank": 117260,
+      "t2_rank": 126409,
+      "best_rank": 117260
+     }
+    },
+    {
+     "high": {
+      "text": "If you have not already[[ done]] so, please register today.",
+      "target": " done",
+      "act": 217.0,
+      "t1": " so",
+      "t2": ",",
+      "t1_id": 779,
+      "t2_id": 11,
+      "t1_rank": 1,
+      "t2_rank": 115527,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "If the bread is not fully[[ done]] yet, bake it longer.",
+      "target": " done",
+      "act": 1.4375,
+      "t1": " yet",
+      "t2": ",",
+      "t1_id": 3686,
+      "t2_id": 11,
+      "t1_rank": 104651,
+      "t2_rank": 115527,
+      "best_rank": 104651
+     }
+    },
+    {
+     "high": {
+      "text": "Anyone who has not yet[[ done]] so should renew their pass.",
+      "target": " done",
+      "act": 138.0,
+      "t1": " so",
+      "t2": " should",
+      "t1_id": 779,
+      "t2_id": 1288,
+      "t1_rank": 1,
+      "t2_rank": 121699,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "Anyone whose chores are not[[ done]] by noon should stay home.",
+      "target": " done",
+      "act": -1.53125,
+      "t1": " by",
+      "t2": " noon",
+      "t1_id": 555,
+      "t2_id": 38245,
+      "t1_rank": 116966,
+      "t2_rank": 121349,
+      "best_rank": 116966
+     }
+    },
+    {
+     "high": {
+      "text": "Ask whether the shop is open and,[[ if]] so, buy some milk.",
+      "target": " if",
+      "act": 103.0,
+      "t1": " so",
+      "t2": ",",
+      "t1_id": 779,
+      "t2_id": 11,
+      "t1_rank": 1,
+      "t2_rank": 115527,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "Walk to the shop after lunch and,[[ if]] possible, buy some milk.",
+      "target": " if",
+      "act": 1.15625,
+      "t1": " possible",
+      "t2": ",",
+      "t1_id": 3284,
+      "t2_id": 11,
+      "t1_rank": 123665,
+      "t2_rank": 115527,
+      "best_rank": 115527
+     }
+    },
+    {
+     "high": {
+      "text": "Is there a fee for parking, and[[ if]] so, how much is it?",
+      "target": " if",
+      "act": 197.0,
+      "t1": " so",
+      "t2": ",",
+      "t1_id": 779,
+      "t2_id": 11,
+      "t1_rank": 1,
+      "t2_rank": 115527,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "Tell me about the fee for parking, and[[ if]] you can, the hours.",
+      "target": " if",
+      "act": 31.25,
+      "t1": " you",
+      "t2": " can",
+      "t1_id": 499,
+      "t2_id": 649,
+      "t1_rank": 99875,
+      "t2_rank": 107753,
+      "best_rank": 99875
+     }
+    },
+    {
+     "high": {
+      "text": "Check whether the file exists and,[[ if]] so, delete it.",
+      "target": " if",
+      "act": 96.0,
+      "t1": " so",
+      "t2": ",",
+      "t1_id": 779,
+      "t2_id": 11,
+      "t1_rank": 1,
+      "t2_rank": 115527,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "Open the file in an editor and,[[ if]] needed, delete it.",
+      "target": " if",
+      "act": -1.75,
+      "t1": " needed",
+      "t2": ",",
+      "t1_id": 4460,
+      "t2_id": 11,
+      "t1_rank": 110585,
+      "t2_rank": 115527,
+      "best_rank": 110585
+     }
+    },
+    {
+     "high": {
+      "text": "The repair will take an hour[[ or]] so.",
+      "target": " or",
+      "act": 57.5,
+      "t1": " so",
+      "t2": ".",
+      "t1_id": 779,
+      "t2_id": 13,
+      "t1_rank": 1,
+      "t2_rank": 126409,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The repair will take a hammer[[ or]] a wrench.",
+      "target": " or",
+      "act": 5.96875,
+      "t1": " a",
+      "t2": " wrench",
+      "t1_id": 264,
+      "t2_id": 60588,
+      "t1_rank": 119001,
+      "t2_rank": 31072,
+      "best_rank": 31072
+     }
+    },
+    {
+     "high": {
+      "text": "We waited a week[[ or]] so for the reply.",
+      "target": " or",
+      "act": 86.0,
+      "t1": " so",
+      "t2": " for",
+      "t1_id": 779,
+      "t2_id": 369,
+      "t1_rank": 1,
+      "t2_rank": 122207,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "We waited by the door[[ or]] near the gate.",
+      "target": " or",
+      "act": 2.234375,
+      "t1": " near",
+      "t2": " the",
+      "t1_id": 3221,
+      "t2_id": 279,
+      "t1_rank": 102944,
+      "t2_rank": 124469,
+      "best_rank": 102944
+     }
+    },
+    {
+     "high": {
+      "text": "She stayed in Paris for a month[[ or]] so last year.",
+      "target": " or",
+      "act": 72.5,
+      "t1": " so",
+      "t2": " last",
+      "t1_id": 779,
+      "t2_id": 1566,
+      "t1_rank": 1,
+      "t2_rank": 93753,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "She stayed in Paris with a friend[[ or]] two last year.",
+      "target": " or",
+      "act": 5.46875,
+      "t1": " two",
+      "t2": " last",
+      "t1_id": 1403,
+      "t2_id": 1566,
+      "t1_rank": 89288,
+      "t2_rank": 93753,
+      "best_rank": 89288
+     }
+    },
+    {
+     "high": {
+      "text": "Is the bridge closed today? I don't[[ think]] so.",
+      "target": " think",
+      "act": 169.0,
+      "t1": " so",
+      "t2": ".",
+      "t1_id": 779,
+      "t2_id": 13,
+      "t1_rank": 1,
+      "t2_rank": 126409,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "Is the bridge closed today? I can't[[ think]] straight.",
+      "target": " think",
+      "act": 41.0,
+      "t1": " straight",
+      "t2": ".",
+      "t1_id": 7833,
+      "t2_id": 13,
+      "t1_rank": 110997,
+      "t2_rank": 126409,
+      "best_rank": 110997
+     }
+    },
+    {
+     "high": {
+      "text": "Will the train be late again? I[[ think]] so.",
+      "target": " think",
+      "act": 67.5,
+      "t1": " so",
+      "t2": ".",
+      "t1_id": 779,
+      "t2_id": 13,
+      "t1_rank": 1,
+      "t2_rank": 126409,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "Will the train be late again? Let me[[ think]] about it.",
+      "target": " think",
+      "act": 4.875,
+      "t1": " about",
+      "t2": " it",
+      "t1_id": 922,
+      "t2_id": 433,
+      "t1_rank": 75386,
+      "t2_rank": 124610,
+      "best_rank": 75386
+     }
+    },
+    {
+     "high": {
+      "text": "The referee was criticized, and[[ rightly]] so.",
+      "target": " rightly",
+      "act": 175.0,
+      "t1": " so",
+      "t2": ".",
+      "t1_id": 779,
+      "t2_id": 13,
+      "t1_rank": 1,
+      "t2_rank": 126409,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The referee was criticized, and he[[ rightly]] apologized.",
+      "target": " rightly",
+      "act": 63.25,
+      "t1": " apologized",
+      "t2": ".",
+      "t1_id": 58077,
+      "t2_id": 13,
+      "t1_rank": 3784,
+      "t2_rank": 126409,
+      "best_rank": 3784
+     }
+    },
+    {
+     "high": {
+      "text": "Voters were angry, and quite[[ rightly]] so.",
+      "target": " rightly",
+      "act": 122.0,
+      "t1": " so",
+      "t2": ".",
+      "t1_id": 779,
+      "t2_id": 13,
+      "t1_rank": 1,
+      "t2_rank": 126409,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "Voters were angry, and they[[ rightly]] voted him out.",
+      "target": " rightly",
+      "act": 50.0,
+      "t1": " voted",
+      "t2": " him",
+      "t1_id": 16626,
+      "t2_id": 1461,
+      "t1_rank": 80329,
+      "t2_rank": 108473,
+      "best_rank": 80329
+     }
+    },
+    {
+     "high": {
+      "text": "The first book was dark, and the sequel even[[ more]] so.",
+      "target": " more",
+      "act": 155.0,
+      "t1": " so",
+      "t2": ".",
+      "t1_id": 779,
+      "t2_id": 13,
+      "t1_rank": 1,
+      "t2_rank": 126409,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "The first book was dark, and the sequel had[[ more]] pages.",
+      "target": " more",
+      "act": 3.53125,
+      "t1": " pages",
+      "t2": ".",
+      "t1_id": 6959,
+      "t2_id": 13,
+      "t1_rank": 47028,
+      "t2_rank": 126409,
+      "best_rank": 47028
+     }
+    },
+    {
+     "high": {
+      "text": "Anna was nervous, and her brother only slightly[[ less]] so.",
+      "target": " less",
+      "act": 193.0,
+      "t1": " so",
+      "t2": ".",
+      "t1_id": 779,
+      "t2_id": 13,
+      "t1_rank": 1,
+      "t2_rank": 126409,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "Anna was nervous, and her brother ate slightly[[ less]] food.",
+      "target": " less",
+      "act": -0.1982421875,
+      "t1": " food",
+      "t2": ".",
+      "t1_id": 3691,
+      "t2_id": 13,
+      "t1_rank": 83956,
+      "t2_rank": 126409,
+      "best_rank": 83956
+     }
+    },
+    {
+     "high": {
+      "text": "Was the trip worth it? Very[[ much]] so.",
+      "target": " much",
+      "act": 127.0,
+      "t1": " so",
+      "t2": ".",
+      "t1_id": 779,
+      "t2_id": 13,
+      "t1_rank": 1,
+      "t2_rank": 126409,
+      "best_rank": 1
+     },
+     "low": {
+      "text": "Was the trip worth it? Not[[ much]] fun.",
+      "target": " much",
+      "act": 9.625,
+      "t1": " fun",
+      "t2": ".",
+      "t1_id": 2523,
+      "t2_id": 13,
+      "t1_rank": 116509,
+      "t2_rank": 126409,
+      "best_rank": 116509
+     }
+    }
+   ]
+  },
+  "L49-N23999": {
+   "side": "+",
+   "n_pairs": 20,
+   "outcome": "confirmed",
+   "high_t1_top10": 0.0,
+   "high_t1_top100": 1.0,
+   "low_t1_top10": 0.0,
+   "low_t1_top100": 0.0,
+   "high_t2_top10": 0.0,
+   "low_t2_top10": 0.0,
+   "high_any_top10": 0.0,
+   "low_any_top10": 0.0,
+   "control_high_t1_top10": 0.0,
+   "control_low_t1_top10": 0.0,
+   "pairs_same_t1": 0,
+   "pair_best_rank_win_share": 1.0,
+   "median_best_rank_high": 56.0,
+   "median_best_rank_low": 85589.0,
+   "spearman_act_vs_best_rank": 0.8023453829818518,
+   "aligned": false,
+   "discriminating": false,
+   "rows": [
+    {
+     "high": {
+      "text": "Skip the warm-up and you will[[ end]] up with an injury.",
+      "target": " end",
+      "act": 72.5,
+      "t1": " up",
+      "t2": " with",
+      "t1_id": 709,
+      "t2_id": 449,
+      "t1_rank": 56,
+      "t2_rank": 98606,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "Skip to the[[ end]] of the chapter and read the summary.",
+      "target": " end",
+      "act": -3.046875,
+      "t1": " of",
+      "t2": " the",
+      "t1_id": 315,
+      "t2_id": 279,
+      "t1_rank": 90197,
+      "t2_rank": 85589,
+      "best_rank": 85589
+     }
+    },
+    {
+     "high": {
+      "text": "If I never learn to budget, I might[[ end]] up in debt.",
+      "target": " end",
+      "act": 94.0,
+      "t1": " up",
+      "t2": " in",
+      "t1_id": 709,
+      "t2_id": 304,
+      "t1_rank": 56,
+      "t2_rank": 74708,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "If I do not hurry, I will miss the[[ end]] of the film.",
+      "target": " end",
+      "act": -0.859375,
+      "t1": " of",
+      "t2": " the",
+      "t1_id": 315,
+      "t2_id": 279,
+      "t1_rank": 90197,
+      "t2_rank": 85589,
+      "best_rank": 85589
+     }
+    },
+    {
+     "high": {
+      "text": "Most people who start this diet[[ end]] up quitting.",
+      "target": " end",
+      "act": 89.5,
+      "t1": " up",
+      "t2": " quitting",
+      "t1_id": 709,
+      "t2_id": 69184,
+      "t1_rank": 56,
+      "t2_rank": 32876,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "Most people who start this novel never reach the[[ end]].",
+      "target": " end",
+      "act": -5.28125,
+      "t1": ".",
+      "t2": null,
+      "t1_id": 13,
+      "t2_id": null,
+      "t1_rank": 82688,
+      "t2_rank": null,
+      "best_rank": 82688
+     }
+    },
+    {
+     "high": {
+      "text": "Do not leave the keys there, or they will[[ end]] up lost.",
+      "target": " end",
+      "act": 80.0,
+      "t1": " up",
+      "t2": " lost",
+      "t1_id": 709,
+      "t2_id": 5675,
+      "t1_rank": 56,
+      "t2_rank": 102380,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "Please sign your name at the[[ end]] of the form.",
+      "target": " end",
+      "act": -1.4453125,
+      "t1": " of",
+      "t2": " the",
+      "t1_id": 315,
+      "t2_id": 279,
+      "t1_rank": 90197,
+      "t2_rank": 85589,
+      "best_rank": 85589
+     }
+    },
+    {
+     "high": {
+      "text": "Without a map, hikers often[[ end]] up miles off course.",
+      "target": " end",
+      "act": 68.5,
+      "t1": " up",
+      "t2": " miles",
+      "t1_id": 709,
+      "t2_id": 8931,
+      "t1_rank": 56,
+      "t2_rank": 121972,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "Without any warning, we reached the[[ end]] of the trail.",
+      "target": " end",
+      "act": -5.28125,
+      "t1": " of",
+      "t2": " the",
+      "t1_id": 315,
+      "t2_id": 279,
+      "t1_rank": 90197,
+      "t2_rank": 85589,
+      "best_rank": 85589
+     }
+    },
+    {
+     "high": {
+      "text": "I hope we do not[[ end]] up arguing again.",
+      "target": " end",
+      "act": 72.0,
+      "t1": " up",
+      "t2": " arguing",
+      "t1_id": 709,
+      "t2_id": 30674,
+      "t1_rank": 56,
+      "t2_rank": 16468,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "We all hope for an[[ end]] to the arguing.",
+      "target": " end",
+      "act": -14.5,
+      "t1": " to",
+      "t2": " the",
+      "t1_id": 311,
+      "t2_id": 279,
+      "t1_rank": 99582,
+      "t2_rank": 85589,
+      "best_rank": 85589
+     }
+    },
+    {
+     "high": {
+      "text": "Whatever you cook, the leftovers will[[ end]] up in my lunch.",
+      "target": " end",
+      "act": 103.5,
+      "t1": " up",
+      "t2": " in",
+      "t1_id": 709,
+      "t2_id": 304,
+      "t1_rank": 56,
+      "t2_rank": 74708,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "Whatever you decide, the[[ end]] of the month is the deadline.",
+      "target": " end",
+      "act": -7.25,
+      "t1": " of",
+      "t2": " the",
+      "t1_id": 315,
+      "t2_id": 279,
+      "t1_rank": 90197,
+      "t2_rank": 85589,
+      "best_rank": 85589
+     }
+    },
+    {
+     "high": {
+      "text": "Talk to him long enough and you will[[ end]] up agreeing.",
+      "target": " end",
+      "act": 60.25,
+      "t1": " up",
+      "t2": " agreeing",
+      "t1_id": 709,
+      "t2_id": 39427,
+      "t1_rank": 56,
+      "t2_rank": 114311,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "Talk to us at the[[ end]] of the meeting.",
+      "target": " end",
+      "act": -0.47265625,
+      "t1": " of",
+      "t2": " the",
+      "t1_id": 315,
+      "t2_id": 279,
+      "t1_rank": 90197,
+      "t2_rank": 85589,
+      "best_rank": 85589
+     }
+    },
+    {
+     "high": {
+      "text": "Many small shops[[ end]] up closing within a year.",
+      "target": " end",
+      "act": 66.0,
+      "t1": " up",
+      "t2": " closing",
+      "t1_id": 709,
+      "t2_id": 15676,
+      "t1_rank": 56,
+      "t2_rank": 1805,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "Many small shops struggle until the[[ end]] of the year.",
+      "target": " end",
+      "act": 4.0625,
+      "t1": " of",
+      "t2": " the",
+      "t1_id": 315,
+      "t2_id": 279,
+      "t1_rank": 90197,
+      "t2_rank": 85589,
+      "best_rank": 85589
+     }
+    },
+    {
+     "high": {
+      "text": "Take the wrong train and you will[[ end]] up in another city.",
+      "target": " end",
+      "act": 28.625,
+      "t1": " up",
+      "t2": " in",
+      "t1_id": 709,
+      "t2_id": 304,
+      "t1_rank": 56,
+      "t2_rank": 74708,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "Take the train to the[[ end]] of the line.",
+      "target": " end",
+      "act": -3.609375,
+      "t1": " of",
+      "t2": " the",
+      "t1_id": 315,
+      "t2_id": 279,
+      "t1_rank": 90197,
+      "t2_rank": 85589,
+      "best_rank": 85589
+     }
+    },
+    {
+     "high": {
+      "text": "Those old photos always[[ end]] up in the attic.",
+      "target": " end",
+      "act": 106.5,
+      "t1": " up",
+      "t2": " in",
+      "t1_id": 709,
+      "t2_id": 304,
+      "t1_rank": 56,
+      "t2_rank": 74708,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "Those old stories always have a sad[[ end]].",
+      "target": " end",
+      "act": -4.40625,
+      "t1": ".",
+      "t2": null,
+      "t1_id": 13,
+      "t2_id": null,
+      "t1_rank": 82688,
+      "t2_rank": null,
+      "best_rank": 82688
+     }
+    },
+    {
+     "high": {
+      "text": "Pour in too much water and the soup will[[ end]] up thin.",
+      "target": " end",
+      "act": 88.0,
+      "t1": " up",
+      "t2": " thin",
+      "t1_id": 709,
+      "t2_id": 15792,
+      "t1_rank": 56,
+      "t2_rank": 46254,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "Pour in the water and cut off the[[ end]] of the carrot.",
+      "target": " end",
+      "act": -4.90625,
+      "t1": " of",
+      "t2": " the",
+      "t1_id": 315,
+      "t2_id": 279,
+      "t1_rank": 90197,
+      "t2_rank": 85589,
+      "best_rank": 85589
+     }
+    },
+    {
+     "high": {
+      "text": "We got lost twice, and we finally[[ ended]] up at a gas station.",
+      "target": " ended",
+      "act": 54.5,
+      "t1": " up",
+      "t2": " at",
+      "t1_id": 709,
+      "t2_id": 520,
+      "t1_rank": 56,
+      "t2_rank": 73171,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "We got lost twice, and the trip finally[[ ended]] at a gas station.",
+      "target": " ended",
+      "act": 41.0,
+      "t1": " at",
+      "t2": " a",
+      "t1_id": 520,
+      "t2_id": 264,
+      "t1_rank": 73171,
+      "t2_rank": 86849,
+      "best_rank": 73171
+     }
+    },
+    {
+     "high": {
+      "text": "After trying three jobs, she[[ ended]] up in sales.",
+      "target": " ended",
+      "act": 78.0,
+      "t1": " up",
+      "t2": " in",
+      "t1_id": 709,
+      "t2_id": 304,
+      "t1_rank": 56,
+      "t2_rank": 74708,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "After three long hours, the show[[ ended]] early.",
+      "target": " ended",
+      "act": 0.60546875,
+      "t1": " early",
+      "t2": ".",
+      "t1_id": 4216,
+      "t2_id": 13,
+      "t1_rank": 19811,
+      "t2_rank": 82688,
+      "best_rank": 19811
+     }
+    },
+    {
+     "high": {
+      "text": "He never planned to teach, but he[[ ended]] up loving it.",
+      "target": " ended",
+      "act": 138.0,
+      "t1": " up",
+      "t2": " loving",
+      "t1_id": 709,
+      "t2_id": 21955,
+      "t1_rank": 56,
+      "t2_rank": 38049,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "He never planned to teach, but the school year[[ ended]] with a party.",
+      "target": " ended",
+      "act": 33.5,
+      "t1": " with",
+      "t2": " a",
+      "t1_id": 449,
+      "t2_id": 264,
+      "t1_rank": 98606,
+      "t2_rank": 86849,
+      "best_rank": 86849
+     }
+    },
+    {
+     "high": {
+      "text": "They argued all night and[[ ended]] up friends.",
+      "target": " ended",
+      "act": 69.0,
+      "t1": " up",
+      "t2": " friends",
+      "t1_id": 709,
+      "t2_id": 4885,
+      "t1_rank": 56,
+      "t2_rank": 74693,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "They argued all night until the storm[[ ended]] around dawn.",
+      "target": " ended",
+      "act": 15.5,
+      "t1": " around",
+      "t2": " dawn",
+      "t1_id": 2212,
+      "t2_id": 39493,
+      "t1_rank": 96206,
+      "t2_rank": 47179,
+      "best_rank": 47179
+     }
+    },
+    {
+     "high": {
+      "text": "Take the back road and you might[[ wind]] up lost.",
+      "target": " wind",
+      "act": 58.75,
+      "t1": " up",
+      "t2": " lost",
+      "t1_id": 709,
+      "t2_id": 5675,
+      "t1_rank": 56,
+      "t2_rank": 102380,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "Take a warm coat, because the[[ wind]] is strong.",
+      "target": " wind",
+      "act": -5.78125,
+      "t1": " is",
+      "t2": " strong",
+      "t1_id": 374,
+      "t2_id": 3831,
+      "t1_rank": 84087,
+      "t2_rank": 61322,
+      "best_rank": 61322
+     }
+    },
+    {
+     "high": {
+      "text": "Careless investors often[[ wind]] up broke.",
+      "target": " wind",
+      "act": 89.0,
+      "t1": " up",
+      "t2": " broke",
+      "t1_id": 709,
+      "t2_id": 14760,
+      "t1_rank": 56,
+      "t2_rank": 106889,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "Careful sailors always watch the[[ wind]] and the waves.",
+      "target": " wind",
+      "act": -1.53125,
+      "t1": " and",
+      "t2": " the",
+      "t1_id": 323,
+      "t2_id": 279,
+      "t1_rank": 64932,
+      "t2_rank": 85589,
+      "best_rank": 64932
+     }
+    },
+    {
+     "high": {
+      "text": "After years of travel, they[[ wound]] up in Lisbon.",
+      "target": " wound",
+      "act": 79.0,
+      "t1": " up",
+      "t2": " in",
+      "t1_id": 709,
+      "t2_id": 304,
+      "t1_rank": 56,
+      "t2_rank": 74708,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "After the accident, the nurse cleaned the[[ wound]] carefully.",
+      "target": " wound",
+      "act": 0.298828125,
+      "t1": " carefully",
+      "t2": ".",
+      "t1_id": 15884,
+      "t2_id": 13,
+      "t1_rank": 114049,
+      "t2_rank": 82688,
+      "best_rank": 82688
+     }
+    },
+    {
+     "high": {
+      "text": "The two rivals[[ wound]] up sharing the prize.",
+      "target": " wound",
+      "act": 32.75,
+      "t1": " up",
+      "t2": " sharing",
+      "t1_id": 709,
+      "t2_id": 11821,
+      "t1_rank": 56,
+      "t2_rank": 28655,
+      "best_rank": 56
+     },
+     "low": {
+      "text": "The soldier pressed a cloth on the[[ wound]] to stop the bleeding.",
+      "target": " wound",
+      "act": -0.3046875,
+      "t1": " to",
+      "t2": " stop",
+      "t1_id": 311,
+      "t2_id": 3009,
+      "t1_rank": 99582,
+      "t2_rank": 128234,
+      "best_rank": 99582
+     }
+    }
+   ]
+  }
+ }
+}

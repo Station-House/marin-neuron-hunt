@@ -1,0 +1,18 @@
+type: steering
+neuron: L31-N20012
+side: "+"
+k: 4
+prompts:
+  - "At the end of the day, she sat down on the couch and[[ felt]]"
+  - "He looked at the letter on the table and[[ felt]]"
+  - "When the door closed behind her, she suddenly[[ felt]]"
+  - "Walking home through the park that evening, he[[ felt]]"
+  - "After the phone call ended, she sat quietly and[[ felt]]"
+  - "Standing at the window, he watched the street and[[ felt]]"
+  - "As the train pulled out of the station, she[[ felt]]"
+  - "He read the message one more time and[[ felt]]"
+  - "Lying in bed that night, she thought about the day and[[ felt]]"
+  - "When he saw his reflection in the mirror, he[[ felt]]"
+expect_up: [" hopeless", " worthless", " useless", " empty"]
+expect_down: []
+by: {github: taruntrivedi3, method: agent, model: claude-opus-5-5}

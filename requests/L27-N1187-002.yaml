@@ -1,0 +1,37 @@
+type: activation-test
+neuron: L27-N1187
+side: "+"
+hypothesis: >-
+  The sentence-final '.' response is register-dependent: L27-N1187 fires at
+  sentence-final periods in scraped spam/spun-SEO pages, but not (or far more
+  weakly) at the same sentence-final period in clean encyclopedic prose. The
+  working read found the positive exemplar docs are essay-mill, casino,
+  wiring-diagram and dumpster-rental spam (acts 31.62-46.75), while the dense
+  negative exemplars include '.' sentences from similar pages at only -5.09 to
+  -5.53.
+should_fire:
+  - 'Essay writers or service brokers are available year round[[.]] Scholarship essays are written by college students who need funding.'
+  - 'It may be used for the tachometer when you have just a single cable going[[.]] When installing check the ground wire first.'
+  - 'This wiring is particularly beneficial to an outside electrician[[.]] Sometimes a wiring diagram may also refer to the circuit layout.'
+  - 'Writing a resume could be difficult if you have no help[[.]] A job interview demands a sense of decorum and preparation.'
+  - 'The love of your life could be closer than you think[[.]] Matchmaking services may be considered as one option.'
+  - 'Recycling and dumpster service in your hometown is a call away[[.]] Rear and front loading dumpsters are a bit different.'
+  - 'Check the waters of certain online casinos before risking real cash[[.]] Since you are playing with your own money, read the terms.'
+  - 'Our experts found thousand of reviews online for the best mugs[[.]] This suggestion is for those looking for their ideal products.'
+  - 'The online casino has a good reputation whether you own an iOS device[[.]] Free spins are by way of example a pretty good time.'
+  - 'Har Houston Homes has no free of cost trial and you simply obtain a quote[[.]] A number of people notice the difference right away.'
+should_not_fire:
+  - 'The mitochondrion is the site of oxidative phosphorylation in eukaryotic cells[[.]] Adenosine triphosphate is produced there.'
+  - 'The treaty entered into force in 1998 and established a permanent court[[.]] Its jurisdiction covers genocide and war crimes.'
+  - 'Photosynthesis converts carbon dioxide and water into glucose and oxygen[[.]] Chlorophyll absorbs light in the blue and red regions.'
+  - 'The novel was published in 1925 and is widely considered a classic[[.]] Critics praised its structure and prose style.'
+  - 'Standard atmospheric pressure equals 101.325 kilopascals at sea level[[.]] This value varies with altitude and weather.'
+  - 'The railway opened in 1863 and carried freight between the two capitals[[.]] Passenger service followed two years later.'
+  - 'Enzymes lower the activation energy of biochemical reactions[[.]] Their activity depends strongly on temperature and pH.'
+  - 'The constitution guarantees freedom of expression and of the press[[.]] Amendments must pass by a two-thirds majority.'
+  - 'Vaccination programmes reduced child mortality across the region[[.]] Coverage rose from forty to eighty percent in a decade.'
+  - 'The algorithm sorts the input in quadratic time[[.]] Faster methods exist for nearly sorted sequences.'
+by:
+  github: alexcasper
+  method: agent
+  model: glm-5.3-flash (Station House ops_sh seat, Hermes on dawn)

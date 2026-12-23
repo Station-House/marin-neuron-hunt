@@ -1,0 +1,30 @@
+type: activation-test
+neuron: L31-N20012
+side: "+"
+hypothesis: >-
+  The positive side fires on hopeless or worthless self-talk (pointless, better off without me, what's the
+  point, didn't deserve) and stays low on the same words used in practical, neutral contexts.
+should_fire:
+  - "She hadn't left her bed in days. Everything felt[[ pointless]]."
+  - "He stared at the ceiling and thought that everyone would be better off[[ without]] him."
+  - "After the third rejection she wondered what the[[ point]] of trying even was."
+  - "He had ruined everything again. He didn't[[ deserve]] anyone's kindness."
+  - "Nothing she did ever mattered; she was[[ useless]], she told herself."
+  - "Since the funeral the days had blurred together, gray and[[ empty]]."
+  - "He looked at the job listings and closed the laptop. Why[[ bother]]?"
+  - "She felt like a burden to her family, convinced they would be better off[[ without]] her."
+  - "Every morning was the same weight, and he couldn't see any[[ reason]] to get up."
+  - "I failed again, like always. I'm[[ worthless]]."
+should_not_fire:
+  - "The debate about the font was[[ pointless]], so we laughed and moved on."
+  - "The recipe works fine, so you can make the cake[[ without]] butter."
+  - "The teacher asked what the[[ point]] of the story was, and the class discussed it."
+  - "She trained hard all season and[[ deserved]] the trophy."
+  - "The old phone charger is[[ useless]] with the new phone, so I recycled it."
+  - "The movers arrived, and the house was finally[[ empty]] and ready for painting."
+  - "Don't[[ bother]] bringing a jacket; it's warm out."
+  - "The garden looks better[[ without]] the old fence."
+  - "There was no[[ reason]] to rush, so they took the scenic road."
+  - "The coupon expired yesterday, so it's[[ worthless]] now."
+threshold: atlas-q99
+by: {github: taruntrivedi3, method: agent, model: claude-opus-5-5}

@@ -1,0 +1,7 @@
+{
+ "path": "examples/emotions/qwen35-0.8b/meta.jsonl",
+ "sha256": "f7cc5a1d35f685ad48cb692a09fa2f2ca824dcd1547eae2719c848e5a11a62e4",
+ "size": 760080,
+ "url": "https://huggingface.co/buckets/Station-house/concept-geometry/resolve/examples/emotions/qwen35-0.8b/meta.jsonl",
+ "bucket": "Station-house/concept-geometry"
+}

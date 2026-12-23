@@ -1,0 +1,124 @@
+request: L27-N1187-003
+type: contrast
+outcome: refuted
+reason: null
+summary:
+  threshold: 0.342891126871109
+  pairs_in_predicted_direction: 0.8
+  mean_diff: -0.35819091796875
+  mean_diff_needed: 0.1714455634355545
+per_prompt:
+- high: 'It may be used for the tachometer when you have just a single cable going[[.
+
+    ]]When you have just a single cable going to the starter.'
+  low: 'Make gambling money, there are many types of rewards when it comes to slots[[,
+
+    ]]and the machines pay out at random intervals.'
+  act_high: 0.033447265625
+  act_low: 0.0751953125
+  diff: -0.041748046875
+- high: 'Very important to consider your upcoming technology plans[[.
+
+    ]]Installing a tachometer on your vehicles is a simple job.'
+  low: 'Attendance sheet formats are easy to download and print[[,
+
+    ]]The transcript is going to be emailed for you after the session ends.'
+  act_high: 0.04150390625
+  act_low: -0.15234375
+  diff: 0.19384765625
+- high: 'Writing a resume could be difficult if you have no help[[.
+
+    ]]A job interview demands a sense of decorum and preparation.'
+  low: 'Google users found us today by entering these math terms in the box[[,
+
+    ]]Blitzer college algebra sixth edition torrent downloads are common.'
+  act_high: 0.6328125
+  act_low: 0.03466796875
+  diff: 0.59814453125
+- high: 'The transcript is going to be emailed for you after the session ends[[.
+
+    ]]What is truly going with attendance sheet formats.'
+  low: 'On the reverse side, if you have got a sheet of the forms[[,
+
+    ]]Annually until faculty, your child brings the form back home.'
+  act_high: 3.421875
+  act_low: 9.375
+  diff: -5.953125
+- high: 'Newspaper page text from Charlotte[[.
+
+    ]]Lift the border on tax reduction was the headline that morning.'
+  low: 'The St. Louis Republican, a Democratic newspaper, has secured letters[[,
+
+    ]]Hon. John G. Carlisle of Kentucky replied this week.'
+  act_high: 0.05517578125
+  act_low: 0.004150390625
+  diff: 0.051025390625
+- high: 'Scholarship essays are written by college students who need funding[[.
+
+    ]]Most people now believe scholarships are just for seniors.'
+  low: 'Subscription one dollar a year, entered at the post office at Pickens[[,
+
+    ]]A new post office has been established at the store.'
+  act_high: 0.251953125
+  act_low: 0.0184326171875
+  diff: 0.2335205078125
+- high: 'It is alright to buy a used part of furniture at the sale[[.
+
+    ]]New Thomasville bedroom sets portrait your style at a fraction of the cost.'
+  low: 'If you are contemplating getting a utilized part of the set[[,
+
+    ]]The people journal printed the notice in its Tuesday edition.'
+  act_high: 0.890625
+  act_low: 0.302734375
+  diff: 0.587890625
+- high: 'Try our free online math solver before the term starts[[.
+
+    ]]Google users found us today by entering these math terms in the search box.'
+  low: 'The Peoples Journal printed the daily editorial list[[,
+
+    ]]T. J. Martin was the editor and W. L. Maheny the business manager.'
+  act_high: 0.2412109375
+  act_low: 0.0296630859375
+  diff: 0.2115478515625
+- high: 'A two letter brief example is included for every section of the guide[[.
+
+    ]]If you are thinking about how to compose an invitation, read on.'
+  low: 'Vordruck zum Ausfullen of the German letter examples page continues[[,
+
+    ]]Most people now believe scholarships are just for seniors.'
+  act_high: 0.53515625
+  act_low: 0.05224609375
+  diff: 0.48291015625
+- high: 'The people journal announced the new subscription rates for members[[.
+
+    ]]Read more about the four hundred and ten English pages.'
+  low: 'Charlotte is the largest city in the county of the same name[[,
+
+    ]]Samuel S. Aikens and other members signed the public letter of reply.'
+  act_high: 0.0045166015625
+  act_low: -0.049560546875
+  diff: 0.0540771484375
+model: marin-community/marin-32b-base@f19b346615212ff9a6d92c10861a9cdb100cbf97
+runner_commit: 9f966693dee5038d8a24e04e3cd7b76e95f49e80
+request_commit: 08f578c9c394659f88c652cdba939883b10833ae
+gpu: NVIDIA H200
+date: '2026-12-23'
+seconds: 0.2
+atlas_stats:
+  n: 9995501.0
+  mean: 0.013825248926877975
+  std: 0.22202828526496887
+  frac_pos: 0.5427358746528625
+  max: 46.75
+  min: -6.0
+  scale_abs_p999: 1.2521497011184692
+  pos_q5: 0.05327979102730751
+  pos_q9: 0.16548171639442444
+  pos_q99: 0.342891126871109
+  pos_q999: 2.035137414932251
+  pos_q9999: 13.097472190856934
+  neg_q5: 0.04531583562493324
+  neg_q9: 0.14074645936489105
+  neg_q99: 0.2689598798751831
+  neg_q999: 0.7104974389076233
+  neg_q9999: 1.5963385105133057

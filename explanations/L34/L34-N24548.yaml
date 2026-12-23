@@ -1,0 +1,41 @@
+# Evidence entries are token_idx values at Atlas revision
+# 6402b9eb747e285b2809d0c51a1b1b8bc2da27a8.
+neuron: L34-N24548
+data: pilot/fineweb-10m-sparse
+label: "Chocolate words, pixels, and selected numbers"
+positive:
+  status: explained
+  confidence: high
+  cue_type: lexical
+  explanation: >-
+    Strong positive activations occur on “chocolate”, “chocolates”, and “cocoa”,
+    including uses in names and color descriptions. Some pieces of split
+    spellings and related words such as “candy” also give stored activations.
+  fires_on: >-
+    The tokens for “chocolate”, “chocolates”, and “cocoa” in several case and
+    spacing variants, and pieces such as “acao” in “cacao”.
+  not_on: >-
+    The dense tier had no comparable positions for checking non-firing.
+  evidence: [943094, 1896449, 1963846, 7502935, 3044490, 6702877, 7390128]
+  verification: untested
+negative:
+  status: explained
+  confidence: weak
+  cue_type: mixed
+  explanation: >-
+    Strong negative activations occur on “pixel” and “pixels” and on some
+    three-digit tokens. The numeric pattern is weaker and includes tokens
+    that occur alone or inside longer numbers.
+  fires_on: >-
+    Pixel words in imaging and ad-tracking text, and some three-digit
+    tokens such as “154”, “156”, and “157”.
+  not_on: >-
+    The dense tier had no comparable positions for checking non-firing.
+  evidence: [2078313, 5704285, 813195, 5376693, 5776299, 4644235]
+  verification: untested
+relation: unrelated
+relation_note: >-
+  The observed chocolate-word cues and the pixel and number cues occur in
+  different contexts.
+by:
+  - {github: tomerzipori, method: agent, model: "Codex (GPT-6)"}

@@ -1,0 +1,35 @@
+# Evidence entries are token_idx values at Atlas revision
+# 6402b9eb747e285b2809d0c51a1b1b8bc2da27a8.
+neuron: L34-N22558
+data: pilot/fineweb-10m-sparse
+label: "Moon vocabulary"
+positive:
+  status: unclear
+  cue_type: none
+  explanation: >-
+    Punctuation and contractions recur among the strongest positive examples.
+    Comparisons with nearby word positions and layer-34 controls leave the cue unclear.
+  fires_on: >-
+    Strong examples include sentence punctuation, a contraction fragment,
+    and words such as “flyer”.
+  not_on: "Dense coverage is too limited to characterize non-firing."
+  evidence: [7943846, 4381468, 5633146, 8911409]
+  verification: untested
+negative:
+  status: explained
+  confidence: high
+  cue_type: lexical
+  explanation: >-
+    The negative side shows strong activations on “moon”, “moons”, and “lunar”
+    tokens. It also responds to these token forms in names, idioms, and longer
+    words, with weaker responses on some “sun” and “solar” tokens.
+  fires_on: >-
+    Tokens for Earth’s Moon and other moons, plus matching token forms in
+    “aim for the moon”, “many moons ago”, “RedMoon”, and “moonsault”.
+  not_on: "Dense coverage is too limited to characterize non-firing."
+  evidence: [3433499, 7110071, 6578605, 4601064, 3876091, 5130250, 8065402, 355027, 9573988]
+  verification: untested
+relation: none
+relation_note: "The relation between the two sides is unresolved while the positive cue remains unclear."
+by:
+  - {github: tomerzipori, method: agent, model: "Codex (GPT-6)"}

@@ -1,0 +1,30 @@
+neuron: L54-N6358
+data: pilot/fineweb-10m-sparse
+label: "space before a day number in dates"
+positive:
+  status: explained
+  confidence: weak
+  cue_type: next-token
+  explanation: >-
+    Fires on the space token after a month name, right before the day number, as in "February 24",
+    "January 5" and "April 22". 12 of the top 32 exemplars fit. In a random sample of 40 of its 973 strong
+    firings, 6 fit. The rest of the top firings have no shared pattern.
+  fires_on: "the space between a month name and the day number that follows"
+  not_on: "untested"
+  evidence: [2, 11, 13, 16, 18, 20, 22, 23, 24, 25, 27, 31]
+  verification: untested
+negative:
+  status: unclear
+  cue_type: mixed
+  explanation: >-
+    The top three firings are "the" right before a named model or person ("the bbX", "the xA", "the
+    country's first"). The rest are mixed: bond ratings, Windows versions, census terms and lists.
+  fires_on: "mixed, sometimes \"the\" before a named item"
+  not_on: "untested"
+  evidence: [0, 1, 2]
+  verification: untested
+relation: none
+relation_note: >-
+  The negative side has no clear job of its own, so no relation to the positive side could be found.
+by:
+  - {github: roshaneyshah, method: human}

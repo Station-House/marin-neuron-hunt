@@ -1,0 +1,1051 @@
+{
+  "task": 65,
+  "layer": 57,
+  "repo": "alxcspr/stationhouse",
+  "revision": "5b6a7495fbdb9923306bd4773cb17989bf11ecfe",
+  "numpy_version": "2.5.5",
+  "python_version": "3.12.10",
+  "resampling_seed": 65,
+  "resampling_draws": 200,
+  "script_sha256": "126c033fda140652c9435a4e0ce4b4d958d737044c53029b2de1ff1137e49003",
+  "chunk_latents": 128,
+  "masked_neurons": [
+    3872,
+    13777
+  ],
+  "limitations": [
+    "Weight-only exploratory screen, no firing-frequency filter or activation validation.",
+    "32k and 64k differ in preprocessing and training; no causal width interpretation.",
+    "Joint product |encoder_i * decoder_i| cancels positive reciprocal coordinate scaling, but does not establish feature identity.",
+    "Native agreement is coordinate-dependent; both masked and unmasked versions reported.",
+    "All absolute-weight nominations ignore sign; agreement is not evidence of shared semantics.",
+    "Matched-size subsampling addresses dictionary size only, not training or activity differences.",
+    "Independence benchmark is descriptive, not a significance test."
+  ],
+  "checkpoints": {
+    "32k": {
+      "file": "sae-32k/layer=57/sae_L57_final/sae.safetensors",
+      "bytes": 3623999840,
+      "sha256": "6b5454f13b5e277b5531a07b9e1dfdebe3617743e0e0a350f8bb6217742dd149",
+      "tensors": {
+        "encoder.weight": {
+          "dtype": "BF16",
+          "shape": [
+            32768,
+            27648
+          ]
+        },
+        "W_dec": {
+          "dtype": "BF16",
+          "shape": [
+            32768,
+            27648
+          ]
+        }
+      },
+      "modes": {
+        "unmasked": {
+          "native_agreement": {
+            "nominated_latents": 4455,
+            "fraction_of_all_latents": 0.135955810546875,
+            "distinct_neurons": 1187,
+            "top_neurons": [
+              {
+                "neuron": 3872,
+                "count": 2168
+              },
+              {
+                "neuron": 7902,
+                "count": 101
+              },
+              {
+                "neuron": 1734,
+                "count": 61
+              },
+              {
+                "neuron": 26966,
+                "count": 18
+              },
+              {
+                "neuron": 12438,
+                "count": 14
+              },
+              {
+                "neuron": 25305,
+                "count": 14
+              },
+              {
+                "neuron": 8094,
+                "count": 12
+              },
+              {
+                "neuron": 27011,
+                "count": 11
+              },
+              {
+                "neuron": 6279,
+                "count": 10
+              },
+              {
+                "neuron": 4057,
+                "count": 9
+              }
+            ]
+          },
+          "joint_product": {
+            "nominated_latents": 32341,
+            "fraction_of_all_latents": 0.986968994140625,
+            "distinct_neurons": 7989,
+            "top_neurons": [
+              {
+                "neuron": 3872,
+                "count": 8230
+              },
+              {
+                "neuron": 7902,
+                "count": 933
+              },
+              {
+                "neuron": 1734,
+                "count": 777
+              },
+              {
+                "neuron": 26966,
+                "count": 281
+              },
+              {
+                "neuron": 25305,
+                "count": 206
+              },
+              {
+                "neuron": 6279,
+                "count": 151
+              },
+              {
+                "neuron": 18336,
+                "count": 136
+              },
+              {
+                "neuron": 22737,
+                "count": 65
+              },
+              {
+                "neuron": 23057,
+                "count": 62
+              },
+              {
+                "neuron": 6255,
+                "count": 52
+              }
+            ]
+          },
+          "encoder_top": {
+            "nominated_latents": 27489,
+            "fraction_of_all_latents": 0.838897705078125,
+            "distinct_neurons": 9666,
+            "top_neurons": [
+              {
+                "neuron": 3872,
+                "count": 2596
+              },
+              {
+                "neuron": 7902,
+                "count": 350
+              },
+              {
+                "neuron": 1734,
+                "count": 311
+              },
+              {
+                "neuron": 26966,
+                "count": 178
+              },
+              {
+                "neuron": 25305,
+                "count": 136
+              },
+              {
+                "neuron": 6279,
+                "count": 93
+              },
+              {
+                "neuron": 18336,
+                "count": 86
+              },
+              {
+                "neuron": 22737,
+                "count": 51
+              },
+              {
+                "neuron": 23057,
+                "count": 43
+              },
+              {
+                "neuron": 27011,
+                "count": 43
+              }
+            ]
+          },
+          "decoder_top": {
+            "nominated_latents": 31512,
+            "fraction_of_all_latents": 0.961669921875,
+            "distinct_neurons": 3798,
+            "top_neurons": [
+              {
+                "neuron": 3872,
+                "count": 12240
+              },
+              {
+                "neuron": 1734,
+                "count": 2459
+              },
+              {
+                "neuron": 7902,
+                "count": 2094
+              },
+              {
+                "neuron": 26966,
+                "count": 839
+              },
+              {
+                "neuron": 25305,
+                "count": 777
+              },
+              {
+                "neuron": 6279,
+                "count": 503
+              },
+              {
+                "neuron": 18336,
+                "count": 332
+              },
+              {
+                "neuron": 6255,
+                "count": 243
+              },
+              {
+                "neuron": 13081,
+                "count": 214
+              },
+              {
+                "neuron": 11239,
+                "count": 198
+              }
+            ]
+          },
+          "native_agreement_independent_marginal_fraction": 0.031406957656145096
+        },
+        "outlier_masked": {
+          "native_agreement": {
+            "nominated_latents": 4016,
+            "fraction_of_all_latents": 0.12255859375,
+            "distinct_neurons": 1701,
+            "top_neurons": [
+              {
+                "neuron": 7902,
+                "count": 159
+              },
+              {
+                "neuron": 1734,
+                "count": 132
+              },
+              {
+                "neuron": 25305,
+                "count": 37
+              },
+              {
+                "neuron": 26966,
+                "count": 37
+              },
+              {
+                "neuron": 27011,
+                "count": 25
+              },
+              {
+                "neuron": 6279,
+                "count": 18
+              },
+              {
+                "neuron": 12438,
+                "count": 17
+              },
+              {
+                "neuron": 18336,
+                "count": 17
+              },
+              {
+                "neuron": 8094,
+                "count": 16
+              },
+              {
+                "neuron": 4057,
+                "count": 14
+              }
+            ]
+          },
+          "joint_product": {
+            "nominated_latents": 32165,
+            "fraction_of_all_latents": 0.981597900390625,
+            "distinct_neurons": 9187,
+            "top_neurons": [
+              {
+                "neuron": 7902,
+                "count": 1182
+              },
+              {
+                "neuron": 1734,
+                "count": 1000
+              },
+              {
+                "neuron": 26966,
+                "count": 376
+              },
+              {
+                "neuron": 25305,
+                "count": 293
+              },
+              {
+                "neuron": 6279,
+                "count": 206
+              },
+              {
+                "neuron": 18336,
+                "count": 182
+              },
+              {
+                "neuron": 22737,
+                "count": 99
+              },
+              {
+                "neuron": 23057,
+                "count": 82
+              },
+              {
+                "neuron": 6255,
+                "count": 80
+              },
+              {
+                "neuron": 27011,
+                "count": 71
+              }
+            ]
+          },
+          "encoder_top": {
+            "nominated_latents": 27422,
+            "fraction_of_all_latents": 0.83685302734375,
+            "distinct_neurons": 10171,
+            "top_neurons": [
+              {
+                "neuron": 7902,
+                "count": 391
+              },
+              {
+                "neuron": 1734,
+                "count": 353
+              },
+              {
+                "neuron": 26966,
+                "count": 206
+              },
+              {
+                "neuron": 25305,
+                "count": 156
+              },
+              {
+                "neuron": 6279,
+                "count": 117
+              },
+              {
+                "neuron": 18336,
+                "count": 98
+              },
+              {
+                "neuron": 22737,
+                "count": 54
+              },
+              {
+                "neuron": 23057,
+                "count": 49
+              },
+              {
+                "neuron": 27011,
+                "count": 48
+              },
+              {
+                "neuron": 5725,
+                "count": 39
+              }
+            ]
+          },
+          "decoder_top": {
+            "nominated_latents": 30950,
+            "fraction_of_all_latents": 0.94451904296875,
+            "distinct_neurons": 4927,
+            "top_neurons": [
+              {
+                "neuron": 1734,
+                "count": 3283
+              },
+              {
+                "neuron": 7902,
+                "count": 2956
+              },
+              {
+                "neuron": 26966,
+                "count": 1267
+              },
+              {
+                "neuron": 25305,
+                "count": 1209
+              },
+              {
+                "neuron": 6279,
+                "count": 803
+              },
+              {
+                "neuron": 18336,
+                "count": 506
+              },
+              {
+                "neuron": 6255,
+                "count": 434
+              },
+              {
+                "neuron": 13081,
+                "count": 415
+              },
+              {
+                "neuron": 11239,
+                "count": 395
+              },
+              {
+                "neuron": 22737,
+                "count": 317
+              }
+            ]
+          },
+          "native_agreement_independent_marginal_fraction": 0.002924693748354912
+        }
+      }
+    },
+    "64k": {
+      "file": "sae-64k/layer=57/sae_L57w64_final_s21000/sae.safetensors",
+      "bytes": 7247944032,
+      "sha256": "cc63369ef7469093f2e01c47a896ca646699372ae3a94e29dd11dd4a656dbc19",
+      "tensors": {
+        "encoder.weight": {
+          "dtype": "BF16",
+          "shape": [
+            65536,
+            27648
+          ]
+        },
+        "W_dec": {
+          "dtype": "BF16",
+          "shape": [
+            65536,
+            27648
+          ]
+        }
+      },
+      "modes": {
+        "unmasked": {
+          "native_agreement": {
+            "nominated_latents": 23133,
+            "fraction_of_all_latents": 0.3529815673828125,
+            "distinct_neurons": 12033,
+            "top_neurons": [
+              {
+                "neuron": 3872,
+                "count": 553
+              },
+              {
+                "neuron": 16260,
+                "count": 76
+              },
+              {
+                "neuron": 2991,
+                "count": 68
+              },
+              {
+                "neuron": 7033,
+                "count": 66
+              },
+              {
+                "neuron": 25701,
+                "count": 40
+              },
+              {
+                "neuron": 5549,
+                "count": 36
+              },
+              {
+                "neuron": 12097,
+                "count": 36
+              },
+              {
+                "neuron": 4878,
+                "count": 30
+              },
+              {
+                "neuron": 1072,
+                "count": 29
+              },
+              {
+                "neuron": 10507,
+                "count": 29
+              }
+            ]
+          },
+          "joint_product": {
+            "nominated_latents": 63070,
+            "fraction_of_all_latents": 0.962371826171875,
+            "distinct_neurons": 20902,
+            "top_neurons": [
+              {
+                "neuron": 3872,
+                "count": 1112
+              },
+              {
+                "neuron": 16260,
+                "count": 115
+              },
+              {
+                "neuron": 2991,
+                "count": 113
+              },
+              {
+                "neuron": 7526,
+                "count": 107
+              },
+              {
+                "neuron": 7033,
+                "count": 99
+              },
+              {
+                "neuron": 12097,
+                "count": 77
+              },
+              {
+                "neuron": 4878,
+                "count": 63
+              },
+              {
+                "neuron": 5549,
+                "count": 57
+              },
+              {
+                "neuron": 25701,
+                "count": 56
+              },
+              {
+                "neuron": 26457,
+                "count": 53
+              }
+            ]
+          },
+          "encoder_top": {
+            "nominated_latents": 54926,
+            "fraction_of_all_latents": 0.838104248046875,
+            "distinct_neurons": 19661,
+            "top_neurons": [
+              {
+                "neuron": 3872,
+                "count": 872
+              },
+              {
+                "neuron": 16260,
+                "count": 111
+              },
+              {
+                "neuron": 2991,
+                "count": 107
+              },
+              {
+                "neuron": 7033,
+                "count": 106
+              },
+              {
+                "neuron": 12097,
+                "count": 69
+              },
+              {
+                "neuron": 25701,
+                "count": 57
+              },
+              {
+                "neuron": 26457,
+                "count": 57
+              },
+              {
+                "neuron": 4878,
+                "count": 50
+              },
+              {
+                "neuron": 1531,
+                "count": 47
+              },
+              {
+                "neuron": 13125,
+                "count": 47
+              }
+            ]
+          },
+          "decoder_top": {
+            "nominated_latents": 55980,
+            "fraction_of_all_latents": 0.85418701171875,
+            "distinct_neurons": 18774,
+            "top_neurons": [
+              {
+                "neuron": 3872,
+                "count": 2919
+              },
+              {
+                "neuron": 7526,
+                "count": 504
+              },
+              {
+                "neuron": 6279,
+                "count": 320
+              },
+              {
+                "neuron": 1734,
+                "count": 204
+              },
+              {
+                "neuron": 25352,
+                "count": 196
+              },
+              {
+                "neuron": 2381,
+                "count": 195
+              },
+              {
+                "neuron": 13081,
+                "count": 193
+              },
+              {
+                "neuron": 23831,
+                "count": 193
+              },
+              {
+                "neuron": 26966,
+                "count": 192
+              },
+              {
+                "neuron": 14101,
+                "count": 156
+              }
+            ]
+          },
+          "native_agreement_independent_marginal_fraction": 0.0006846005562692881
+        },
+        "outlier_masked": {
+          "native_agreement": {
+            "nominated_latents": 23364,
+            "fraction_of_all_latents": 0.35650634765625,
+            "distinct_neurons": 12259,
+            "top_neurons": [
+              {
+                "neuron": 16260,
+                "count": 77
+              },
+              {
+                "neuron": 2991,
+                "count": 68
+              },
+              {
+                "neuron": 7033,
+                "count": 67
+              },
+              {
+                "neuron": 25701,
+                "count": 41
+              },
+              {
+                "neuron": 12097,
+                "count": 37
+              },
+              {
+                "neuron": 5549,
+                "count": 36
+              },
+              {
+                "neuron": 4878,
+                "count": 30
+              },
+              {
+                "neuron": 1072,
+                "count": 29
+              },
+              {
+                "neuron": 10507,
+                "count": 29
+              },
+              {
+                "neuron": 13125,
+                "count": 27
+              }
+            ]
+          },
+          "joint_product": {
+            "nominated_latents": 63062,
+            "fraction_of_all_latents": 0.962249755859375,
+            "distinct_neurons": 21009,
+            "top_neurons": [
+              {
+                "neuron": 16260,
+                "count": 115
+              },
+              {
+                "neuron": 2991,
+                "count": 113
+              },
+              {
+                "neuron": 7526,
+                "count": 109
+              },
+              {
+                "neuron": 7033,
+                "count": 101
+              },
+              {
+                "neuron": 12097,
+                "count": 78
+              },
+              {
+                "neuron": 4878,
+                "count": 64
+              },
+              {
+                "neuron": 5549,
+                "count": 58
+              },
+              {
+                "neuron": 6279,
+                "count": 58
+              },
+              {
+                "neuron": 25701,
+                "count": 58
+              },
+              {
+                "neuron": 26457,
+                "count": 54
+              }
+            ]
+          },
+          "encoder_top": {
+            "nominated_latents": 54862,
+            "fraction_of_all_latents": 0.837127685546875,
+            "distinct_neurons": 19765,
+            "top_neurons": [
+              {
+                "neuron": 16260,
+                "count": 112
+              },
+              {
+                "neuron": 2991,
+                "count": 108
+              },
+              {
+                "neuron": 7033,
+                "count": 108
+              },
+              {
+                "neuron": 12097,
+                "count": 69
+              },
+              {
+                "neuron": 25701,
+                "count": 59
+              },
+              {
+                "neuron": 26457,
+                "count": 58
+              },
+              {
+                "neuron": 4878,
+                "count": 53
+              },
+              {
+                "neuron": 1531,
+                "count": 48
+              },
+              {
+                "neuron": 13125,
+                "count": 47
+              },
+              {
+                "neuron": 5549,
+                "count": 46
+              }
+            ]
+          },
+          "decoder_top": {
+            "nominated_latents": 55660,
+            "fraction_of_all_latents": 0.84930419921875,
+            "distinct_neurons": 19068,
+            "top_neurons": [
+              {
+                "neuron": 7526,
+                "count": 533
+              },
+              {
+                "neuron": 6279,
+                "count": 363
+              },
+              {
+                "neuron": 1734,
+                "count": 237
+              },
+              {
+                "neuron": 26966,
+                "count": 237
+              },
+              {
+                "neuron": 13081,
+                "count": 221
+              },
+              {
+                "neuron": 2381,
+                "count": 219
+              },
+              {
+                "neuron": 23831,
+                "count": 207
+              },
+              {
+                "neuron": 25352,
+                "count": 205
+              },
+              {
+                "neuron": 14101,
+                "count": 191
+              },
+              {
+                "neuron": 26456,
+                "count": 159
+              }
+            ]
+          },
+          "native_agreement_independent_marginal_fraction": 0.00010027945972979069
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "unmasked": {
+      "native_agreement": {
+        "shared_neurons": 853,
+        "union_neurons": 12367,
+        "jaccard": 0.06897388210560362,
+        "fraction_32k_neurons_shared": 0.7186183656276327,
+        "fraction_64k_neurons_shared": 0.070888390260118,
+        "total_variation": 0.8424812397232748,
+        "matched_latents": {
+          "draws": 200,
+          "sample_size": 32768,
+          "source_size": 65536,
+          "interval_type": "empirical subsampling percentiles, not confidence intervals",
+          "metrics": {
+            "shared_neurons": {
+              "valid_draws": 200,
+              "p025": 654.95,
+              "median": 673.0,
+              "p975": 692.025
+            },
+            "jaccard": {
+              "valid_draws": 200,
+              "p025": 0.08148123673422995,
+              "median": 0.0838790192274257,
+              "p975": 0.08648533529055502
+            },
+            "fraction_32k_neurons_shared": {
+              "valid_draws": 200,
+              "p025": 0.5517691659646167,
+              "median": 0.5669755686604886,
+              "p975": 0.5830033698399326
+            },
+            "fraction_64k_neurons_shared": {
+              "valid_draws": 200,
+              "p025": 0.08725255430357196,
+              "median": 0.08964917490044869,
+              "p975": 0.09212375041647072
+            },
+            "total_variation": {
+              "valid_draws": 200,
+              "p025": 0.8424626249626248,
+              "median": 0.8467258628362637,
+              "p975": 0.8504861878039222
+            },
+            "sampled_nomination_count": {
+              "valid_draws": 200,
+              "p025": 11444.95,
+              "median": 11572.5,
+              "p975": 11697.225
+            }
+          }
+        }
+      },
+      "joint_product": {
+        "shared_neurons": 6511,
+        "union_neurons": 22380,
+        "jaccard": 0.29092940125111705,
+        "fraction_32k_neurons_shared": 0.8149956189760921,
+        "fraction_64k_neurons_shared": 0.311501291742417,
+        "total_variation": 0.6732594711617329,
+        "matched_latents": {
+          "draws": 200,
+          "sample_size": 32768,
+          "source_size": 65536,
+          "interval_type": "empirical subsampling percentiles, not confidence intervals",
+          "metrics": {
+            "shared_neurons": {
+              "valid_draws": 200,
+              "p025": 5047.0,
+              "median": 5095.0,
+              "p975": 5153.025
+            },
+            "jaccard": {
+              "valid_draws": 200,
+              "p025": 0.27681969997854294,
+              "median": 0.27996697455657715,
+              "p975": 0.2834384764771659
+            },
+            "fraction_32k_neurons_shared": {
+              "valid_draws": 200,
+              "p025": 0.6317436475153336,
+              "median": 0.6377519088747027,
+              "p975": 0.6450150206533984
+            },
+            "fraction_64k_neurons_shared": {
+              "valid_draws": 200,
+              "p025": 0.3301238737512497,
+              "median": 0.3330495108086875,
+              "p975": 0.336233381711615
+            },
+            "total_variation": {
+              "valid_draws": 200,
+              "p025": 0.6879336188020891,
+              "median": 0.6905567175385965,
+              "p975": 0.6935845819490746
+            },
+            "sampled_nomination_count": {
+              "valid_draws": 200,
+              "p025": 31492.975,
+              "median": 31534.0,
+              "p975": 31577.125
+            }
+          }
+        }
+      }
+    },
+    "outlier_masked": {
+      "native_agreement": {
+        "shared_neurons": 1158,
+        "union_neurons": 12802,
+        "jaccard": 0.09045461646617715,
+        "fraction_32k_neurons_shared": 0.6807760141093474,
+        "fraction_64k_neurons_shared": 0.09446121217065014,
+        "total_variation": 0.8239930621632626,
+        "matched_latents": {
+          "draws": 200,
+          "sample_size": 32768,
+          "source_size": 65536,
+          "interval_type": "empirical subsampling percentiles, not confidence intervals",
+          "metrics": {
+            "shared_neurons": {
+              "valid_draws": 200,
+              "p025": 872.0,
+              "median": 894.5,
+              "p975": 915.025
+            },
+            "jaccard": {
+              "valid_draws": 200,
+              "p025": 0.1024458261761229,
+              "median": 0.10547583500102088,
+              "p975": 0.10834749956601522
+            },
+            "fraction_32k_neurons_shared": {
+              "valid_draws": 200,
+              "p025": 0.5126396237507349,
+              "median": 0.525867136978248,
+              "p975": 0.5379335684891241
+            },
+            "fraction_64k_neurons_shared": {
+              "valid_draws": 200,
+              "p025": 0.11344401104915124,
+              "median": 0.11649286065693268,
+              "p975": 0.11944047571988128
+            },
+            "total_variation": {
+              "valid_draws": 200,
+              "p025": 0.8225413969497484,
+              "median": 0.8267955370131373,
+              "p975": 0.8309660916377505
+            },
+            "sampled_nomination_count": {
+              "valid_draws": 200,
+              "p025": 11540.925,
+              "median": 11683.5,
+              "p975": 11794.175
+            }
+          }
+        }
+      },
+      "joint_product": {
+        "shared_neurons": 7458,
+        "union_neurons": 22738,
+        "jaccard": 0.32799718532852495,
+        "fraction_32k_neurons_shared": 0.8117992815935561,
+        "fraction_64k_neurons_shared": 0.3549907182636013,
+        "total_variation": 0.6395736463262527,
+        "matched_latents": {
+          "draws": 200,
+          "sample_size": 32768,
+          "source_size": 65536,
+          "interval_type": "empirical subsampling percentiles, not confidence intervals",
+          "metrics": {
+            "shared_neurons": {
+              "valid_draws": 200,
+              "p025": 5760.95,
+              "median": 5820.5,
+              "p975": 5882.075
+            },
+            "jaccard": {
+              "valid_draws": 200,
+              "p025": 0.3061466477593458,
+              "median": 0.30999600505032576,
+              "p975": 0.31416908218398765
+            },
+            "fraction_32k_neurons_shared": {
+              "valid_draws": 200,
+              "p025": 0.6270763034722978,
+              "median": 0.63355828888647,
+              "p975": 0.6402606944595625
+            },
+            "fraction_64k_neurons_shared": {
+              "valid_draws": 200,
+              "p025": 0.3741601798735428,
+              "median": 0.377805973252728,
+              "p975": 0.381742679537483
+            },
+            "total_variation": {
+              "valid_draws": 200,
+              "p025": 0.6556823240822991,
+              "median": 0.6586887116894513,
+              "p975": 0.6619985957892653
+            },
+            "sampled_nomination_count": {
+              "valid_draws": 200,
+              "p025": 31494.775,
+              "median": 31531.0,
+              "p975": 31572.05
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+name: tools
+
+on:
+  pull_request:
+    paths: ["tools/**", ".github/workflows/tools.yml"]
+  push:
+    branches: [main]
+    paths: ["tools/**", ".github/workflows/tools.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  # The analysis on synthetic families with known geometry (numpy only). The MLX recording tests need a Mac and skip here.
+  concept-geometry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest ./tools/concept-geometry
+      - run: python -m pytest -q
+        working-directory: tools/concept-geometry

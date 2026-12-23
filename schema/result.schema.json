@@ -17,8 +17,10 @@
     "gpu": {"type": "string"},
     "date": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
     "seconds": {"type": "number"},
+    "public_page": {"type": "string", "pattern": "^https://spacesheep\\.dev/"},
     "atlas_stats": {"type": "object"},
     "baseline_neurons": {"type": "array", "items": {"type": "integer"}},
-    "baseline_sets": {"type": "array", "items": {"type": "array", "items": {"type": "string"}}}
+    "baseline_sets": {"type": "array", "items": {"type": "array", "items": {"type": "string"}}},
+    "baseline_effects": {"type": "array", "items": {"type": "number"}}
   }
 }

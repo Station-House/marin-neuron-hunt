@@ -20,7 +20,7 @@ CUSTOM_ID = re.compile(r"^[a-z][a-z0-9]*(?:-[a-z0-9]+)*-\d{3}$")
 
 
 def load_schemas():
-    schemas = {name: json.loads((ROOT / "schema" / f"{name}.schema.json").read_text())
+    schemas = {name: json.loads((ROOT / "schema" / f"{name}.schema.json").read_text(encoding="utf-8"))
                for name in ("explanation", "request", "result")}
     registry = Registry().with_resources(
         (f"{name}.schema.json", Resource.from_contents(schema)) for name, schema in schemas.items()
@@ -30,7 +30,7 @@ def load_schemas():
 
 def load_yaml(path, errors):
     try:
-        data = yaml.safe_load(path.read_text())
+        data = yaml.safe_load(path.read_text(encoding="utf-8"))
     except yaml.YAMLError as err:
         errors.append(f"{path}: not valid YAML ({err})")
         return None
@@ -87,6 +87,13 @@ def main():
     errors = []
     count = 0
     for path in sorted((ROOT / "explanations").rglob("*")):
+        # SAE analysis reports follow the Markdown format specified by task #19.
+        if (
+            path.is_file()
+            and path.parent == ROOT / "explanations" / "sae"
+            and path.suffix == ".md"
+        ):
+            continue
         if path.is_file() and path.name != ".gitkeep" and path.suffix not in (".yaml", ".yml"):
             errors.append(f"{path}: explanation files must end in .yaml")
         if path.is_file() and path.suffix in (".yaml", ".yml"):
@@ -97,8 +104,8 @@ def main():
             if data is not None:
                 check_explanation(path, data, validators["explanation"], errors)
     for folder in ("requests", "results"):
-        for path in sorted((ROOT / folder).iterdir()):
-            if path.is_file() and not path.suffix and path.name != ".gitkeep":
+        for path in sorted((ROOT / folder).rglob("*")):
+            if path.is_file() and not path.suffix and not path.name.startswith("."):
                 errors.append(f"{path}: has no file extension; request and result files must end in .yaml")
     for path in sorted((ROOT / "requests").glob("*.y*ml")):
         count += 1

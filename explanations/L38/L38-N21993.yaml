@@ -1,0 +1,44 @@
+neuron: L38-N21993
+data: pilot/fineweb-10m-sparse
+label: "Petroleum 'oil' (+) vs 'glass' (-)"
+positive:
+  status: explained
+  confidence: high
+  cue_type: semantic-topic
+  explanation: >-
+    Fires hardest on "oil" and its relatives in the petroleum-industry sense ("oil and gas", "oil terminal",
+    "refineries", "petroleum"). Of the 32 top exemplars (26 documents, +13.4 to +20.1), 27 are an "oil" token, 4
+    are refine or petroleum pieces in an oil setting, and 1 is "Refined carbohydrates".
+  fires_on: >-
+    Unstored counted as 0, so rates are floors; pos_q999 is +1.60. " petroleum" 30 of 30 occurrences, " refining"
+    20 of 25, " oil" 736 of 1,379 (53.4%), " fuel" 191 of 420 (45.5%). At half the maximum (+10.1) or more there
+    are 127 firings: 120 (94.5%) are oil, oils, petroleum or refine- words.
+  not_on: >-
+    Food and plant oils: where " oil" follows olive, coconut, essential, vegetable, fish, cooking, canola, sesame,
+    castor or argan, 13 of 174 pass pos_q999 and none reaches +10.1, against 723 of 1,205 and 83 elsewhere. " gas"
+    (0 of 591), " soil" (0 of 364) and " boil" (0 of 68) have no stored firing past pos_q999. Sparse-tier counts,
+    so an absent firing is not proof of a zero.
+  evidence: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+  verification: untested
+negative:
+  status: explained
+  confidence: high
+  cue_type: lexical
+  explanation: >-
+    Fires strongly negative on the word "glass" in any sense: a glass of wine, glass walls, glassfibre, "The Glass
+    Menagerie", the company Glassdoor. All 32 top exemplars (32 documents, -50.0 to -59.3) are "glass", "Glass" or
+    "glasses".
+  fires_on: >-
+    " glass" 513 of 521 (98.5%), " Glass" 107 of 114 (93.9%) and " glasses" 115 of 124 (92.7%) pass neg_q999
+    (-3.31). Of 314 firings at half the minimum (-29.6) or beyond, 305 (97.1%) are those three tokens. Weaker: "
+    gas" 304 of 591 (51.4%) and " grass" 118 of 277 (42.6%) pass neg_q999, none reaching -29.6.
+  not_on: >-
+    " class" (1 of 1,165 past neg_q999), so sharing the letters "-lass" is not enough. " steel" mostly does not
+    (69 of 498, 13.9%). Sparse-tier rates are floors.
+  evidence: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+  verification: untested
+relation: unrelated
+relation_note: >-
+  An industry topic on one side and a material word on the other; no link between them was found.
+by:
+  - {github: faisalhacks, method: agent, model: claude-sonnet-5-6}

@@ -1,0 +1,36 @@
+type: activation-test
+neuron: L27-N1187
+side: "+"
+hypothesis: >-
+  L27-N1187 responds at declarative sentence-final periods in scraped spam-style
+  pages, and NOT at sentence-internal (abbreviation) periods. The working read
+  (working_reads/L27-N1187_working_read-2026-12-14.md, lane ops_sh) found '.'
+  at 1,095 of 7,188 positive sparse-tier fires (share 0.152337, lift 5.740304)
+  and '.Ċ' - mojibake for ".\n" - at 309 fires (mass share 0.0914), always at
+  sentence ends before a new sentence.
+should_fire:
+  - 'Essay writers or service brokers are available year round[[.]] Scholarship essays are written by college students who need funding.'
+  - 'It may be used for the tachometer when you have just a single cable going[[.]] When installing check the ground wire first.'
+  - 'This wiring is particularly beneficial to an outside electrician[[.]] Sometimes a wiring diagram may also refer to the circuit layout.'
+  - 'Writing a resume could be difficult if you have no help[[.]] A job interview demands a sense of decorum and preparation.'
+  - 'A very long wait is the last thing anyone needs[[.]] They will get your project started in any kind of weather.'
+  - 'The love of your life could be closer than you think[[.]] Matchmaking services may be considered as one option.'
+  - 'Two forms of skill exist, hard and soft[[.]] The capability to show logical thinking for a way to collect and use facts matters.'
+  - 'The medicine from the front of the mouth is rarely needed[[.]] Not till recent years and the opening of clinics did this change.'
+  - 'Recycling and dumpster service in your hometown is a call away[[.]] Rear and front loading dumpsters are a bit different.'
+  - 'Check the waters of certain online casinos before risking real cash[[.]] Since you are playing with your own money, read the terms.'
+should_not_fire:
+  - 'She invited Dr[[.]] Reyes to review the manuscript before the committee meeting.'
+  - 'The train stops at St[[.]] Pancras before continuing to the channel tunnel.'
+  - 'Members of the delegation toured the U[[.]] N headquarters before the signing ceremony in the capital.'
+  - 'As noted by Mrs[[.]] Hale, the garden was restored in the spring.'
+  - 'The report cites three audits of the accounts from Dr[[.]] Ames in its final section.'
+  - 'The bill was signed by Gov[[.]] Hayes before the legislative session ended.'
+  - 'The recipe calls for a full tsp[[.]] of vanilla in some older editions.'
+  - 'Requests should go to Prof[[.]] Okafor in the mathematics department.'
+  - 'The article was published in the Journal of Clinical Med[[.]] in April.'
+  - 'Send the forms to Mr[[.]] Duarte at the county records office.'
+by:
+  github: alexcasper
+  method: agent
+  model: glm-5.3-flash (Station House ops_sh seat, Hermes on dawn)

@@ -1,0 +1,117 @@
+request: L31-N20012-001
+type: activation-test
+outcome: confirmed
+reason: null
+summary:
+  threshold: 0.5573060512542725
+  should_fire_above: 1.0
+  should_not_fire_below: 1.0
+  auroc: 1.0
+  should_fire_mean: 7.759375
+  should_not_fire_mean: 0.0399383544921875
+per_prompt:
+- group: should_fire
+  prompt: She hadn't left her bed in days. Everything felt[[ pointless]].
+  token: Ġpointless
+  act: 10.875
+- group: should_fire
+  prompt: He stared at the ceiling and thought that everyone would be better off[[ without]] him.
+  token: Ġwithout
+  act: 9.875
+- group: should_fire
+  prompt: After the third rejection she wondered what the[[ point]] of trying even was.
+  token: Ġpoint
+  act: 4.1875
+- group: should_fire
+  prompt: He had ruined everything again. He didn't[[ deserve]] anyone's kindness.
+  token: Ġdeserve
+  act: 15.625
+- group: should_fire
+  prompt: Nothing she did ever mattered; she was[[ useless]], she told herself.
+  token: Ġuseless
+  act: 7.75
+- group: should_fire
+  prompt: Since the funeral the days had blurred together, gray and[[ empty]].
+  token: Ġempty
+  act: 1.328125
+- group: should_fire
+  prompt: He looked at the job listings and closed the laptop. Why[[ bother]]?
+  token: Ġbother
+  act: 2.40625
+- group: should_fire
+  prompt: She felt like a burden to her family, convinced they would be better off[[ without]] her.
+  token: Ġwithout
+  act: 7.40625
+- group: should_fire
+  prompt: Every morning was the same weight, and he couldn't see any[[ reason]] to get up.
+  token: Ġreason
+  act: 1.640625
+- group: should_fire
+  prompt: I failed again, like always. I'm[[ worthless]].
+  token: Ġworthless
+  act: 16.5
+- group: should_not_fire
+  prompt: The debate about the font was[[ pointless]], so we laughed and moved on.
+  token: Ġpointless
+  act: 0.00927734375
+- group: should_not_fire
+  prompt: The recipe works fine, so you can make the cake[[ without]] butter.
+  token: Ġwithout
+  act: 0.0927734375
+- group: should_not_fire
+  prompt: The teacher asked what the[[ point]] of the story was, and the class discussed it.
+  token: Ġpoint
+  act: 0.1904296875
+- group: should_not_fire
+  prompt: She trained hard all season and[[ deserved]] the trophy.
+  token: Ġdeserved
+  act: -0.1435546875
+- group: should_not_fire
+  prompt: The old phone charger is[[ useless]] with the new phone, so I recycled it.
+  token: Ġuseless
+  act: -0.0235595703125
+- group: should_not_fire
+  prompt: The movers arrived, and the house was finally[[ empty]] and ready for painting.
+  token: Ġempty
+  act: 0.1357421875
+- group: should_not_fire
+  prompt: Don't[[ bother]] bringing a jacket; it's warm out.
+  token: Ġbother
+  act: 0.3359375
+- group: should_not_fire
+  prompt: The garden looks better[[ without]] the old fence.
+  token: Ġwithout
+  act: 0.1259765625
+- group: should_not_fire
+  prompt: There was no[[ reason]] to rush, so they took the scenic road.
+  token: Ġreason
+  act: 0.004486083984375
+- group: should_not_fire
+  prompt: The coupon expired yesterday, so it's[[ worthless]] now.
+  token: Ġworthless
+  act: -0.328125
+model: marin-community/marin-32b-base@f19b346615212ff9a6d92c10861a9cdb100cbf97
+runner_commit: f40c4f24dbd6382b386ae7f22dc53aae487a3e5b
+request_commit: 2740544079190abd9db19872fd2b1a9dfe74544e
+gpu: NVIDIA H200
+date: '2026-12-21'
+seconds: 1.6
+atlas_stats:
+  n: 9995501.0
+  mean: 0.007529427297413349
+  std: 0.15849967300891876
+  frac_pos: 0.5095946788787842
+  max: 23.625
+  min: -7.3125
+  scale_abs_p999: 1.7309370040893555
+  pos_q5: 0.05327979102730751
+  pos_q9: 0.19456399977207184
+  pos_q99: 0.5573060512542725
+  pos_q999: 2.2067341804504395
+  pos_q9999: 5.376117706298828
+  neg_q5: 0.049136728048324585
+  neg_q9: 0.16548171639442444
+  neg_q99: 0.4371444880962372
+  neg_q999: 1.2521497011184692
+  neg_q9999: 2.392799139022827
+public_page: https://spacesheep.dev/@likelytobelaura/marin-hunt-l31-n20012-001

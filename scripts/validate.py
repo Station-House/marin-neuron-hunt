@@ -104,8 +104,8 @@ def main():
             if data is not None:
                 check_explanation(path, data, validators["explanation"], errors)
     for folder in ("requests", "results"):
-        for path in sorted((ROOT / folder).iterdir()):
-            if path.is_file() and not path.suffix and path.name != ".gitkeep":
+        for path in sorted((ROOT / folder).rglob("*")):
+            if path.is_file() and not path.suffix and not path.name.startswith("."):
                 errors.append(f"{path}: has no file extension; request and result files must end in .yaml")
     for path in sorted((ROOT / "requests").glob("*.y*ml")):
         count += 1

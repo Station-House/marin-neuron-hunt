@@ -1,0 +1,122 @@
+request: L27-N1187-001
+type: activation-test
+outcome: refuted
+reason: null
+summary:
+  threshold: 0.342891126871109
+  should_fire_above: 0.2
+  should_not_fire_below: 1.0
+  auroc: 0.67
+  should_fire_mean: 0.068218994140625
+  should_not_fire_mean: -0.008831787109375
+per_prompt:
+- group: should_fire
+  prompt: Essay writers or service brokers are available year round[[.]] Scholarship essays are written by college students
+    who need funding.
+  token: .
+  act: -0.875
+- group: should_fire
+  prompt: It may be used for the tachometer when you have just a single cable going[[.]] When installing check the ground
+    wire first.
+  token: .
+  act: 0.609375
+- group: should_fire
+  prompt: This wiring is particularly beneficial to an outside electrician[[.]] Sometimes a wiring diagram may also refer
+    to the circuit layout.
+  token: .
+  act: 0.52734375
+- group: should_fire
+  prompt: Writing a resume could be difficult if you have no help[[.]] A job interview demands a sense of decorum and preparation.
+  token: .
+  act: 0.287109375
+- group: should_fire
+  prompt: A very long wait is the last thing anyone needs[[.]] They will get your project started in any kind of weather.
+  token: .
+  act: 0.0830078125
+- group: should_fire
+  prompt: The love of your life could be closer than you think[[.]] Matchmaking services may be considered as one option.
+  token: .
+  act: 0.1708984375
+- group: should_fire
+  prompt: Two forms of skill exist, hard and soft[[.]] The capability to show logical thinking for a way to collect and use
+    facts matters.
+  token: .
+  act: -0.12890625
+- group: should_fire
+  prompt: The medicine from the front of the mouth is rarely needed[[.]] Not till recent years and the opening of clinics
+    did this change.
+  token: .
+  act: -0.0341796875
+- group: should_fire
+  prompt: Recycling and dumpster service in your hometown is a call away[[.]] Rear and front loading dumpsters are a bit different.
+  token: .
+  act: -0.00946044921875
+- group: should_fire
+  prompt: Check the waters of certain online casinos before risking real cash[[.]] Since you are playing with your own money,
+    read the terms.
+  token: .
+  act: 0.052001953125
+- group: should_not_fire
+  prompt: She invited Dr[[.]] Reyes to review the manuscript before the committee meeting.
+  token: .
+  act: -0.07421875
+- group: should_not_fire
+  prompt: The train stops at St[[.]] Pancras before continuing to the channel tunnel.
+  token: .
+  act: -0.01171875
+- group: should_not_fire
+  prompt: Members of the delegation toured the U[[.]] N headquarters before the signing ceremony in the capital.
+  token: .
+  act: 0.08251953125
+- group: should_not_fire
+  prompt: As noted by Mrs[[.]] Hale, the garden was restored in the spring.
+  token: .
+  act: 0.026123046875
+- group: should_not_fire
+  prompt: The report cites three audits of the accounts from Dr[[.]] Ames in its final section.
+  token: .
+  act: 0.052978515625
+- group: should_not_fire
+  prompt: The bill was signed by Gov[[.]] Hayes before the legislative session ended.
+  token: .
+  act: -0.044677734375
+- group: should_not_fire
+  prompt: The recipe calls for a full tsp[[.]] of vanilla in some older editions.
+  token: .
+  act: -0.10107421875
+- group: should_not_fire
+  prompt: Requests should go to Prof[[.]] Okafor in the mathematics department.
+  token: .
+  act: 0.0234375
+- group: should_not_fire
+  prompt: The article was published in the Journal of Clinical Med[[.]] in April.
+  token: .
+  act: -0.01287841796875
+- group: should_not_fire
+  prompt: Send the forms to Mr[[.]] Duarte at the county records office.
+  token: .
+  act: -0.02880859375
+model: marin-community/marin-32b-base@f19b346615212ff9a6d92c10861a9cdb100cbf97
+runner_commit: 9f966693dee5038d8a24e04e3cd7b76e95f49e80
+request_commit: 08f578c9c394659f88c652cdba939883b10833ae
+gpu: NVIDIA H200
+date: '2026-12-23'
+seconds: 2.2
+atlas_stats:
+  n: 9995501.0
+  mean: 0.013825248926877975
+  std: 0.22202828526496887
+  frac_pos: 0.5427358746528625
+  max: 46.75
+  min: -6.0
+  scale_abs_p999: 1.2521497011184692
+  pos_q5: 0.05327979102730751
+  pos_q9: 0.16548171639442444
+  pos_q99: 0.342891126871109
+  pos_q999: 2.035137414932251
+  pos_q9999: 13.097472190856934
+  neg_q5: 0.04531583562493324
+  neg_q9: 0.14074645936489105
+  neg_q99: 0.2689598798751831
+  neg_q999: 0.7104974389076233
+  neg_q9999: 1.5963385105133057

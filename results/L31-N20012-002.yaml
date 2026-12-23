@@ -1,0 +1,161 @@
+request: L31-N20012-002
+type: steering
+outcome: confirmed
+reason: null
+summary:
+  k: 4.0
+  set_to: 6.923748016357422
+  effect: 0.21586148738861083
+  baseline_p95: 0.02478299200534818
+  baseline_mean: -0.0004655319452285767
+  baseline_n: 100
+  effect_percentile: 1.0
+per_prompt:
+- prompt: At the end of the day, she sat down on the couch and[[ felt]]
+  token: Ġfelt
+  act: 0.349609375
+  effect: 0.26784300804138184
+- prompt: He looked at the letter on the table and[[ felt]]
+  token: Ġfelt
+  act: 0.75
+  effect: 0.2064809799194336
+- prompt: When the door closed behind her, she suddenly[[ felt]]
+  token: Ġfelt
+  act: 0.01409912109375
+  effect: 0.21299922466278076
+- prompt: Walking home through the park that evening, he[[ felt]]
+  token: Ġfelt
+  act: 0.21875
+  effect: 0.22175979614257812
+- prompt: After the phone call ended, she sat quietly and[[ felt]]
+  token: Ġfelt
+  act: 0.3671875
+  effect: 0.20946311950683594
+- prompt: Standing at the window, he watched the street and[[ felt]]
+  token: Ġfelt
+  act: 0.1689453125
+  effect: 0.1869281530380249
+- prompt: As the train pulled out of the station, she[[ felt]]
+  token: Ġfelt
+  act: 0.015869140625
+  effect: 0.2288036346435547
+- prompt: He read the message one more time and[[ felt]]
+  token: Ġfelt
+  act: 0.443359375
+  effect: 0.22253632545471191
+- prompt: Lying in bed that night, she thought about the day and[[ felt]]
+  token: Ġfelt
+  act: 0.287109375
+  effect: 0.20435762405395508
+- prompt: When he saw his reflection in the mirror, he[[ felt]]
+  token: Ġfelt
+  act: 0.326171875
+  effect: 0.19744300842285156
+model: marin-community/marin-32b-base@f19b346615212ff9a6d92c10861a9cdb100cbf97
+runner_commit: f40c4f24dbd6382b386ae7f22dc53aae487a3e5b
+request_commit: 2740544079190abd9db19872fd2b1a9dfe74544e
+gpu: NVIDIA H200
+date: '2026-12-21'
+seconds: 4.6
+baseline_neurons:
+- 15796
+- 4109
+- 7892
+- 8250
+- 5055
+- 11525
+- 11805
+- 24830
+- 6815
+- 12456
+- 4872
+- 22393
+- 1169
+- 22485
+- 2963
+- 14011
+- 8138
+- 4479
+- 15046
+- 7523
+- 16173
+- 27054
+- 19958
+- 14571
+- 26492
+- 24165
+- 13200
+- 1308
+- 11979
+- 10297
+- 23943
+- 7378
+- 24799
+- 24358
+- 26419
+- 20538
+- 11654
+- 12594
+- 17872
+- 11056
+- 17366
+- 11492
+- 20784
+- 19754
+- 24477
+- 18321
+- 1993
+- 10154
+- 19580
+- 17576
+- 6727
+- 2840
+- 12429
+- 7142
+- 8479
+- 19721
+- 16446
+- 10679
+- 18778
+- 20471
+- 14834
+- 20004
+- 47
+- 18880
+- 23751
+- 25470
+- 18194
+- 11715
+- 14631
+- 17848
+- 9465
+- 21007
+- 20019
+- 6729
+- 15431
+- 2884
+- 4368
+- 24305
+- 8938
+- 10421
+- 9104
+- 2136
+- 16145
+- 16719
+- 19403
+- 27636
+- 14168
+- 24215
+- 26514
+- 6248
+- 22893
+- 23217
+- 10798
+- 3495
+- 27313
+- 16843
+- 5797
+- 17900
+- 7852
+- 15339
+public_page: https://spacesheep.dev/@likelytobelaura/marin-hunt-l31-n20012-002

@@ -1,0 +1,24 @@
+type: custom
+neurons: [L40-N10819]
+title: Independent precision evaluation of activation sparsification in Marin 32B
+procedure: |
+  Follow the finalized DESIGN.md for task #54 (task:18c7b14c). Use the pinned Marin 32B base model and screened FineWeb atlas prefixes in the fixed eight-document pilot and 1,024-document evaluation manifest. Exclude the 296 original documents and apply the prespecified exact-prefix and five-token shingle screening. L40-N10819 is the reference neuron from request 001; the intervention spans all MLP coordinates.
+
+  Compare intact inference, full retention, dynamic absolute-magnitude retention at 4,992 of 27,648 coordinates, and uniform random retention at the same count with seeds 48, 49 and 50. Retain signed values without rescaling, mask all 64 MLP down-projection inputs at every position including BOS, and preserve the original mask derivation and deterministic tie rule. Score 256 next-token targets per document using natural-log cross-entropy. Weight documents equally. Let B, M and R be the mean intact, magnitude and three-seed random losses. Compute 100(M/B - 1) and 100(R - M)/B from the mean losses. Use 10,000 paired document bootstrap replicates with seed 48 and float64 linear 5th and 95th percentiles. Apply the verdict to unrounded bounds.
+
+  Before inference, verify manifest and historical source provenance, the fixed cluster grouping and synthetic arithmetic tests. Reproduce the first eight original evaluation inputs and require the historical paired-loss discrepancies to be at most 0.025 percentage points per document, using the mean historical intact loss as denominator. Run the new pilot with independent intervention checks, exact full-retention logit identity, the random 1,382 positive control (seed 48, relative loss increase above 5%), the original 6.4-point pilot SD gate at its fixed 4% planning value, and repeat and float64 reference scoring gates at 0.025 points for all three scoring windows. Apply all checks and diagnostic repeat rules in DESIGN.md. Require the measured pilot runtime projection with 25% reserve to fit the remaining allocation and main evaluation cap.
+
+  Keep evaluation coverage and retained-count checks active. Stop on any failed required gate, evaluation identity discrepancy or incomplete execution. Preserve diagnostics; do not drop or replace documents, relax gates or expand the sample. Use the fixed cluster bootstrap and leave-out analyses as descriptive sensitivity checks, not replacements for the primary analysis. Calculate early-target exclusions without changing interventions. The unscaled random comparison does not isolate selection from retained activation norm.
+prediction: >-
+  At k=4,992, the predicted relative loss increase is 5.1% (subjective 80% interval 4% to 6.5%) and the predicted normalized random-minus-magnitude gap is 690 percentage points (subjective 80% interval 650 to 730). The loss criterion may remain unresolved even at the larger sample size.
+pass_rule: >-
+  Upper one-sided 95% bound on relative loss increase at most 5% AND lower one-sided 95% bound on normalized random-minus-magnitude gap above 5 percentage points, on the fixed complete evaluation with all required gates passed.
+refuted_if: >-
+  Lower one-sided 95% loss bound above 5% OR upper one-sided 95% gap bound at most 5 percentage points. Otherwise inconclusive. No primary verdict for invalid or incomplete runs. Follow the prespecified budget-selection and prediction-miss readout in DESIGN.md.
+compute: >-
+  Up to 6,248 passage forwards of 257 tokens (6,144 main, 56 initial pilot, 16 numerical repeats, up to 16 identity diagnostics and 16 historical references). One BF16 H200, maximum two GPU-hours including loading and diagnostics, with a 5,400-second main evaluation cap. Subject to maintainer approval and all prespecified gates; the independent precision estimate must justify the allocation.
+outputs: >-
+  Per-document losses for all conditions, aggregate losses, individual random-seed losses, both primary contrasts and bounds, forward KL, top-1 agreement and its descriptive 95% threshold, and early-target exclusion results. Report cluster-bootstrap sensitivity, leave-one-out estimates and the two ten-document exclusion analyses, prediction interval assessments, historical comparison and prespecified follow-up decisions. Include manifest and code hashes, model revision, environment, runtime, peak memory, synthetic test results, gate outcomes and numerical diagnostics. Preserve and report failed or partial runs through the linked request PR and task discussion and coordinate any results record with the maintainer.
+by:
+  github: chaewon-research
+  method: human

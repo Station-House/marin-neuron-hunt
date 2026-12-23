@@ -1,0 +1,28 @@
+type: contrast
+neuron: L27-N1187
+side: "+"
+pairs:
+  - high: "It may be used for the tachometer when you have just a single cable going[[.\n]]When you have just a single cable going to the starter."
+    low: "Make gambling money, there are many types of rewards when it comes to slots[[,\n]]and the machines pay out at random intervals."
+  - high: "Very important to consider your upcoming technology plans[[.\n]]Installing a tachometer on your vehicles is a simple job."
+    low: "Attendance sheet formats are easy to download and print[[,\n]]The transcript is going to be emailed for you after the session ends."
+  - high: "Writing a resume could be difficult if you have no help[[.\n]]A job interview demands a sense of decorum and preparation."
+    low: "Google users found us today by entering these math terms in the box[[,\n]]Blitzer college algebra sixth edition torrent downloads are common."
+  - high: "The transcript is going to be emailed for you after the session ends[[.\n]]What is truly going with attendance sheet formats."
+    low: "On the reverse side, if you have got a sheet of the forms[[,\n]]Annually until faculty, your child brings the form back home."
+  - high: "Newspaper page text from Charlotte[[.\n]]Lift the border on tax reduction was the headline that morning."
+    low: "The St. Louis Republican, a Democratic newspaper, has secured letters[[,\n]]Hon. John G. Carlisle of Kentucky replied this week."
+  - high: "Scholarship essays are written by college students who need funding[[.\n]]Most people now believe scholarships are just for seniors."
+    low: "Subscription one dollar a year, entered at the post office at Pickens[[,\n]]A new post office has been established at the store."
+  - high: "It is alright to buy a used part of furniture at the sale[[.\n]]New Thomasville bedroom sets portrait your style at a fraction of the cost."
+    low: "If you are contemplating getting a utilized part of the set[[,\n]]The people journal printed the notice in its Tuesday edition."
+  - high: "Try our free online math solver before the term starts[[.\n]]Google users found us today by entering these math terms in the search box."
+    low: "The Peoples Journal printed the daily editorial list[[,\n]]T. J. Martin was the editor and W. L. Maheny the business manager."
+  - high: "A two letter brief example is included for every section of the guide[[.\n]]If you are thinking about how to compose an invitation, read on."
+    low: "Vordruck zum Ausfullen of the German letter examples page continues[[,\n]]Most people now believe scholarships are just for seniors."
+  - high: "The people journal announced the new subscription rates for members[[.\n]]Read more about the four hundred and ten English pages."
+    low: "Charlotte is the largest city in the county of the same name[[,\n]]Samuel S. Aikens and other members signed the public letter of reply."
+by:
+  github: alexcasper
+  method: agent
+  model: glm-5.3-flash (Station House ops_sh seat, Hermes on dawn)

@@ -38,7 +38,7 @@ negative:
     Min -61.3 (weaker than the positive max of +74.0 but the same size order). Of the 32 top exemplars (31 documents,
     -61.3 to -38.5), 31 are on the word "did" (22 " did", 6 " Did", 2 "Did", 1 "did"); the 32nd is the "d" of
     "d|idactic". Several exemplars are "did" as the opening piece of "didactic" ("a didactic purpose", "didactic
-    role"). The side is the past-tense counterpart of the positive "do".
+    role"). The main contrast with the positive side is "do" against "did"; "does" fires more weakly.
   fires_on: >-
     ' did': 50.9% of 4,641 pass neg_q999 (-8.74), median -9.3. ' Did' 62.9% of 202, 'Did' 75.2% of 129 (97/129).
     ' does' is weaker: 625 of 3,736 (16.7%), median 0. Of 3,542 firings past neg_q999, 3,284 (92.7%) are on did/does
@@ -57,7 +57,7 @@ negative:
   verification: untested
 relation: variant
 relation_note: >-
-  Both sides are the same auxiliary verb in two tenses: the positive side marks present-tense "do" (and "Do"), the
-  negative side marks past-tense "did" and, less, "does", so the pair carries opposite signs for the do/did contrast.
+  Both sides are forms of the same auxiliary verb: the positive side marks "do" (and "Do"), the negative side marks
+  past-tense "did" and, more weakly, "does", so the pair carries opposite signs for the do/did contrast.
 by:
   - {github: faisalhacks, method: agent, model: claude-sonnet-5-5}

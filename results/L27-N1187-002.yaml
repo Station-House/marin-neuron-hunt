@@ -1,0 +1,130 @@
+request: L27-N1187-002
+type: activation-test
+outcome: refuted
+reason: null
+summary:
+  threshold: 0.342891126871109
+  should_fire_above: 0.3
+  should_not_fire_below: 1.0
+  auroc: 0.69
+  should_fire_mean: 0.580523681640625
+  should_not_fire_mean: 0.037847900390625
+per_prompt:
+- group: should_fire
+  prompt: Essay writers or service brokers are available year round[[.]] Scholarship essays are written by college students
+    who need funding.
+  token: .
+  act: -0.875
+- group: should_fire
+  prompt: It may be used for the tachometer when you have just a single cable going[[.]] When installing check the ground
+    wire first.
+  token: .
+  act: 0.609375
+- group: should_fire
+  prompt: This wiring is particularly beneficial to an outside electrician[[.]] Sometimes a wiring diagram may also refer
+    to the circuit layout.
+  token: .
+  act: 0.52734375
+- group: should_fire
+  prompt: Writing a resume could be difficult if you have no help[[.]] A job interview demands a sense of decorum and preparation.
+  token: .
+  act: 0.287109375
+- group: should_fire
+  prompt: The love of your life could be closer than you think[[.]] Matchmaking services may be considered as one option.
+  token: .
+  act: 0.1708984375
+- group: should_fire
+  prompt: Recycling and dumpster service in your hometown is a call away[[.]] Rear and front loading dumpsters are a bit different.
+  token: .
+  act: -0.00946044921875
+- group: should_fire
+  prompt: Check the waters of certain online casinos before risking real cash[[.]] Since you are playing with your own money,
+    read the terms.
+  token: .
+  act: 0.052001953125
+- group: should_fire
+  prompt: Our experts found thousand of reviews online for the best mugs[[.]] This suggestion is for those looking for their
+    ideal products.
+  token: .
+  act: 0.185546875
+- group: should_fire
+  prompt: The online casino has a good reputation whether you own an iOS device[[.]] Free spins are by way of example a pretty
+    good time.
+  token: .
+  act: -0.455078125
+- group: should_fire
+  prompt: Har Houston Homes has no free of cost trial and you simply obtain a quote[[.]] A number of people notice the difference
+    right away.
+  token: .
+  act: 5.3125
+- group: should_not_fire
+  prompt: The mitochondrion is the site of oxidative phosphorylation in eukaryotic cells[[.]] Adenosine triphosphate is produced
+    there.
+  token: .
+  act: -0.021240234375
+- group: should_not_fire
+  prompt: The treaty entered into force in 1998 and established a permanent court[[.]] Its jurisdiction covers genocide and
+    war crimes.
+  token: .
+  act: -0.01531982421875
+- group: should_not_fire
+  prompt: Photosynthesis converts carbon dioxide and water into glucose and oxygen[[.]] Chlorophyll absorbs light in the blue
+    and red regions.
+  token: .
+  act: 0.0908203125
+- group: should_not_fire
+  prompt: The novel was published in 1925 and is widely considered a classic[[.]] Critics praised its structure and prose
+    style.
+  token: .
+  act: -0.05859375
+- group: should_not_fire
+  prompt: Standard atmospheric pressure equals 101.325 kilopascals at sea level[[.]] This value varies with altitude and weather.
+  token: .
+  act: -0.0419921875
+- group: should_not_fire
+  prompt: The railway opened in 1863 and carried freight between the two capitals[[.]] Passenger service followed two years
+    later.
+  token: .
+  act: 0.04345703125
+- group: should_not_fire
+  prompt: Enzymes lower the activation energy of biochemical reactions[[.]] Their activity depends strongly on temperature
+    and pH.
+  token: .
+  act: -0.03857421875
+- group: should_not_fire
+  prompt: The constitution guarantees freedom of expression and of the press[[.]] Amendments must pass by a two-thirds majority.
+  token: .
+  act: 0.068359375
+- group: should_not_fire
+  prompt: Vaccination programmes reduced child mortality across the region[[.]] Coverage rose from forty to eighty percent
+    in a decade.
+  token: .
+  act: 0.033203125
+- group: should_not_fire
+  prompt: The algorithm sorts the input in quadratic time[[.]] Faster methods exist for nearly sorted sequences.
+  token: .
+  act: 0.318359375
+model: marin-community/marin-32b-base@f19b346615212ff9a6d92c10861a9cdb100cbf97
+runner_commit: 9f966693dee5038d8a24e04e3cd7b76e95f49e80
+request_commit: 08f578c9c394659f88c652cdba939883b10833ae
+gpu: NVIDIA H200
+date: '2026-12-23'
+seconds: 0.2
+atlas_stats:
+  n: 9995501.0
+  mean: 0.013825248926877975
+  std: 0.22202828526496887
+  frac_pos: 0.5427358746528625
+  max: 46.75
+  min: -6.0
+  scale_abs_p999: 1.2521497011184692
+  pos_q5: 0.05327979102730751
+  pos_q9: 0.16548171639442444
+  pos_q99: 0.342891126871109
+  pos_q999: 2.035137414932251
+  pos_q9999: 13.097472190856934
+  neg_q5: 0.04531583562493324
+  neg_q9: 0.14074645936489105
+  neg_q99: 0.2689598798751831
+  neg_q999: 0.7104974389076233
+  neg_q9999: 1.5963385105133057

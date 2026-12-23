@@ -1,0 +1,57 @@
+neuron: L40-N23343
+data: pilot/fineweb-10m-sparse
+label: "Year prefix tokens: '201' (+) vs '200' (-)"
+positive:
+  status: explained
+  confidence: weak
+  cue_type: numeric-id
+  explanation: >-
+    Fires on the three-digit token "201", the first piece of a year in the 2010s ("(2011)", "© 2010 Wiley",
+    "2012;"): Marin splits the year into "201" plus a last digit, and the neuron fires on the "201" piece before the
+    last digit is seen. All 32 top exemplars (27 documents, +22.4 to +28.1, max +28.1) are the "201" token. Weaker
+    cousins are the earlier decade pieces "199", "198", "197", "195". It is the weaker side (max +28.1 vs min -91.0),
+    and only about 3 in 10 "201" tokens pass the threshold; what separates the ones that fire from the ones that do
+    not was not found.
+  fires_on: >-
+    '201' (unstored counted as 0, so rates are floors): 28.6% of 9,351 '201' tokens (2,674) pass pos_q999 (+7.43), the
+    75th percentile is +8.2 and the median 0. After "(" 39.6% of 326, after a bare space token 29.7% of 8,022, after
+    "-" 17.1% of 246, after "/" 16.2% of 328. Other decade pieces fire less often: '199' 7.2% of 2,774 (200), '198'
+    8.5% of 1,582 (135), '197' 8.5% of 1,186 (101), '195' 10.1% of 736 (74). Of 3,217 firings past pos_q999, 2,674
+    (83.1%) are '201'. Held-out check: in the 1,153 documents that contain no exemplar of either side, 2,417 of 2,892
+    firings (83.6%) are '201'; of the 585 held-out firings at half the maximum (+14.1) or more, 573 (97.9%) are '201'.
+    Split by parity of doc_id, '201' covers 84.6% of firings on even documents and 81.7% on odd ones.
+  not_on: >-
+    '202' (0 of 1,635 past pos_q999), '196' (4 of 1,091), '210' (0 of 83), the year-start pieces "20", "19",
+    "2", and "100" (0 of 2,378 past pos_q999). The next digit is not seen by the neuron: "201" fires or not whatever follows.
+    One '201' token passes the negative threshold. Sparse-tier rates (top 64 neurons per token), so these are floors.
+  evidence: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+  verification: untested
+negative:
+  status: explained
+  confidence: high
+  cue_type: numeric-id
+  explanation: >-
+    Fires strongly negative on the token "200", the first piece of a year in the 2000s ("in 2006,", "the 2000
+    murder", "May 2006.", "Arthur (2004)"). All 32 top exemplars (24 documents, -77.0 to -91.0, min -91.0) are the "200"
+    token, and the activation is about 3x larger than the positive side's best. It is the mirror image of the positive
+    side for the neighbouring decade.
+  fires_on: >-
+    '200' (unstored counted as 0): 86.2% of 6,865 '200' tokens (5,921) pass neg_q999 (-12.08), median -31.5, 75th
+    percentile -21.8. After "(" 95.0% of 338, after a bare space token 89.6% of 5,790, after "/" 82.5% of 103, after
+    "-" 72.9% of 166. Of 6,406 firings past neg_q999, 5,921 (92.4%) are '200'; at twice the threshold or more
+    (-24.2), 4,788 of 4,817 (99.4%) are '200'. Held-out check: in the 1,701 documents with no exemplar of either side
+    on 6,033 firings, 5,557 (92.1%) are '200', and 1,475 of 1,477 firings at half the minimum (-45.5) or beyond (99.9%)
+    are '200'. By parity of doc_id, recall is 87.9% on even documents and 84.8% on odd ones.
+  not_on: >-
+    '200' when it follows "$" (10.0% of 90) or "," (3.7% of 81), where it is an amount or a list item rather than a
+    year. Neighbouring pieces: '180' is the only other piece with a real negative rate (9.3% of 289), '201' and '199'
+    do not go negative. Of the firings past neg_q999 that are not '200', the largest groups are "/" (77), " Bush"
+    (76) and "-" (53), none above 1.2%. Sparse-tier rates are floors.
+  evidence: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+  verification: untested
+relation: variant
+relation_note: >-
+  Both sides read the first three digits of a four-digit year: the negative side marks the 2000s ("200") and the
+  positive side the 2010s ("201"), with the opposite sign.
+by:
+  - {github: faisalhacks, method: agent, model: claude-sonnet-5-5}

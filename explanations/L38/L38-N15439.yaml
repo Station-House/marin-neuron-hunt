@@ -1,0 +1,47 @@
+neuron: L38-N15439
+data: pilot/fineweb-10m-sparse
+label: "'Commonwealth' (+) vs 'bail' (-)"
+positive:
+  status: explained
+  confidence: high
+  cue_type: lexical
+  explanation: >-
+    Fires hardest on the word "Commonwealth" across many uses (Virginia, Puerto Rico, Commonwealth of Nations,
+    company names such as Commonwealth Edison), including the second piece when the word is split
+    ("common|wealth", "COMMONWE|ALTH"). All 32 top exemplars (27 documents, +20.4 to +45.8) are that word. Weaker
+    firings spread to other words for states and unions ("Federal", "Republic").
+  fires_on: >-
+    " Commonwealth" (unstored counted as 0, so rates are floors): 53 of 56 occurrences (94.6%) pass pos_q999
+    (+2.04). All 29 firings at half the maximum (+22.9) or more are "Commonwealth" pieces. Weaker: " Federal" 188
+    of 403 (46.7%), " Republic" 56 of 215 (26.0%), " federal" 119 of 644 (18.5%), none of them reaching +22.9. Of
+    all 3,075 firings past pos_q999, "federal" in either case is the largest group (322, 10.5%), so the low
+    threshold covers much more than the one word.
+  not_on: >-
+    The two halves of the word on their own: " common" 20 of 1,564 (1.3%) and " wealth" 1 of 291 (0.3%) pass
+    pos_q999, and neither reaches +22.9. No stored "Commonwealth" token passes neg_q999. Sparse-tier rates (top 64
+    neurons per token), so an absent firing is not proof of a zero.
+  evidence: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+  verification: untested
+negative:
+  status: explained
+  confidence: high
+  cue_type: lexical
+  explanation: >-
+    Fires strongly negative on "bail" in both the court sense ("Bail was set at", "bail bonds") and the rescue
+    sense ("bailout", "bail you out"), and on the "ail" piece of split forms ("b|ailed", "B|ailly"). All 32 top
+    exemplars (29 documents, -32.3 to -68.0) are these pieces.
+  fires_on: >-
+    " bail" 89 of 89 and " Bail" 35 of 35 occurrences pass neg_q999 (-3.05). All 45 firings at half the minimum
+    (-34.0) or beyond are "bail" pieces. Weaker, on police and court words: " jail" 127 of 131 (96.9%), "
+    arrested" 141 of 160 (88.1%), " arrest" 161 of 202 (79.7%), " sheriff" 37 of 56 (66.1%), none of them reaching
+    -34.0.
+  not_on: >-
+    The surname " Bailey" (4 of 63 past neg_q999), " bait" (1 of 64), " barn" (0 of 44 stored). Sparse-tier rates
+    are floors.
+  evidence: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+  verification: untested
+relation: unrelated
+relation_note: >-
+  Both sides are single-word detectors, one for 'Commonwealth' and one for 'bail', with no shared job that I can show.
+by:
+  - {github: faisalhacks, method: agent, model: claude-sonnet-5-6}

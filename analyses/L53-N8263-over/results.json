@@ -1,0 +1,133 @@
+{
+  "neuron": "L53-N8263",
+  "thresholds": {
+    "positive": 18.1,
+    "negative": -11.14
+  },
+  "runs": {
+    "fineweb-10m-sparse": {
+      "tokens": 10000384,
+      "stored_firings": 25246,
+      "groups": {
+        "+ amount directly": {
+          "cases": 685,
+          "pass": 259,
+          "stored": 324,
+          "pass_percent": 37.8
+        },
+        "+ anything else": {
+          "cases": 21609,
+          "pass": 623,
+          "stored": 1548,
+          "pass_percent": 2.9
+        },
+        "+ comparison and amount": {
+          "cases": 159,
+          "pass": 140,
+          "stored": 143,
+          "pass_percent": 88.1
+        },
+        "- over, amount": {
+          "cases": 1598,
+          "pass": 572,
+          "stored": 671,
+          "pass_percent": 35.8
+        },
+        "- over, anything else": {
+          "cases": 7013,
+          "pass": 143,
+          "stored": 172,
+          "pass_percent": 2
+        },
+        "- over, time span": {
+          "cases": 1186,
+          "pass": 349,
+          "stored": 381,
+          "pass_percent": 29.4
+        },
+        "- than, amount": {
+          "cases": 2097,
+          "pass": 315,
+          "stored": 496,
+          "pass_percent": 15
+        },
+        "- than, anything else": {
+          "cases": 7993,
+          "pass": 17,
+          "stored": 42,
+          "pass_percent": 0.2
+        }
+      }
+    },
+    "fineweb-1m": {
+      "tokens": 1001472,
+      "stored_firings": 2623,
+      "groups": {
+        "+ amount directly": {
+          "cases": 60,
+          "pass": 23,
+          "stored": 30,
+          "proven_below": 34,
+          "undecided": 3,
+          "pass_percent": 38.3
+        },
+        "+ anything else": {
+          "cases": 2138,
+          "pass": 68,
+          "stored": 176,
+          "proven_below": 2031,
+          "undecided": 39,
+          "pass_percent": 3.2
+        },
+        "+ comparison and amount": {
+          "cases": 23,
+          "pass": 20,
+          "stored": 20,
+          "proven_below": 3,
+          "undecided": 0,
+          "pass_percent": 87
+        },
+        "- over, amount": {
+          "cases": 167,
+          "pass": 61,
+          "stored": 73,
+          "proven_below": 37,
+          "undecided": 69,
+          "pass_percent": 36.5
+        },
+        "- over, anything else": {
+          "cases": 725,
+          "pass": 8,
+          "stored": 16,
+          "proven_below": 397,
+          "undecided": 320,
+          "pass_percent": 1.1
+        },
+        "- over, time span": {
+          "cases": 137,
+          "pass": 39,
+          "stored": 42,
+          "proven_below": 60,
+          "undecided": 38,
+          "pass_percent": 28.5
+        },
+        "- than, amount": {
+          "cases": 179,
+          "pass": 22,
+          "stored": 43,
+          "proven_below": 88,
+          "undecided": 69,
+          "pass_percent": 12.3
+        },
+        "- than, anything else": {
+          "cases": 760,
+          "pass": 1,
+          "stored": 3,
+          "proven_below": 605,
+          "undecided": 154,
+          "pass_percent": 0.1
+        }
+      }
+    }
+  }
+}

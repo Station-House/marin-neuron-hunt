@@ -37,3 +37,4 @@ Include `run_custom.py` and `screen_overlap.py` under this request directory. Be
 they were. -->
 
 The exploratory atlas screen is recorded in `atlas-screen.json`; no evaluation activations were measured.
+The token preflight and exact-overlap audit are recorded in `overlap-report.json`; all 58 prompts were retained.

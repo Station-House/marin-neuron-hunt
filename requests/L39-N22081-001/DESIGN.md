@@ -35,3 +35,5 @@ Include `run_custom.py` and `screen_overlap.py` under this request directory. Be
 
 <!-- After the run: anything you changed from the plan above, and why. Leave the sections above as
 they were. -->
+
+The exploratory atlas screen is recorded in `atlas-screen.json`; no evaluation activations were measured.

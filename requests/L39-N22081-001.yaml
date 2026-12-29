@@ -1,0 +1,29 @@
+# Design: requests/L39-N22081-001/DESIGN.md
+type: custom
+neurons: [L39-N22081]
+title: "L39-N22081+ prefix selectivity against random layer-39 neurons"
+procedure: |
+  Use the pre-registered prompt groups in requests/L39-N22081-001/prompts.yaml. Model: marin-community/marin-32b-base @ f19b346615212ff9a6d92c10861a9cdb100cbf97, bf16. Activation is silu(gate) * up at the input to layers[39].mlp.down_proj, read at each marked token.
+
+  Load positive-side q99 values for L39-N22081 and all layer-39 neurons from pilot/fineweb-10m-sparse/summaries/pole_stats.parquet, pinned to atlas dataset revision 6402b9eb747e285b2809d0c51a1b1b8bc2da27a8. Derive a deterministic seed from this request ID using SHA-256; sample 100 distinct random layer-39 neurons without replacement, excluding N22081. Run the 23 "as far" prompts, 20 other-"far" controls (including 5 interrupted-"as" near misses), 15 prompts targeting "long", "soon", and "well" after "as", and the rank-0 stored strong-firing exemplar for N22081+ (source token_idx 617190; stored act 107.0 vs pos_q99 1.2521497). The exact sanity prompt is in prompts.yaml. Read target and all 100 baseline activations in the same forward passes. The exemplar is only a pipeline sanity check, not scored.
+
+  Before the GPU run, compare each prompt's complete available pre-target token sequence with the corresponding suffix of the preceding context for each of L39-N22081+'s 32 stored exemplars, from the pinned atlas revision. Exclude exact matches without replacement; preserve all prompt text and recalculate group denominators and 80% cutoffs. If any group falls below 10 prompts, do not run.
+
+  Save the offline screen report in the PR. The prompt wording remains frozen. A maintainer reviews the screen report and the original forecast; any revised forecast must be written with its rationale and approved before H200. If the screen does not justify an approved forecast meeting all pass bars, document the no-go in the PR and close it without publishing a results file.
+
+  For each neuron, count fractions above its own pos_q99 in all three evaluation groups. Compute raw-activation AUROC for the "as far" prompts versus each of the two control groups. The specificity score is the lower of those two AUROCs; compare the target score with the 95th percentile of the 100 random-neuron scores.
+
+  Run the retained prompt rows twice in bf16 at batch size 16, once in their registered order and once in a request-ID-seeded shuffled order. Record the maximum absolute activation change divided by that neuron's pos_q99; require a maximum of 5% or less and no changes in q99 hit/miss classifications.
+
+  Run 10,000 deterministic bootstrap replicates: resample each of the three prompt groups with replacement within group, and resample the 100 baseline neurons with replacement; recompute target worst-group AUROC minus random-neuron p95 each replicate. Report the 10th and 90th percentiles as the 80% interval.
+prediction: >-
+  The contributor's pre-screen forecast, locked before the atlas screen, is 18/23 "as far" positives above q99 (80% interval 14–22), 16/20 other-"far" controls at or below q99 (interval 12–19), 12/15 other-word-after-"as" controls at or below q99 (interval 9–15), and a target-minus-random-p95 worst-group AUROC gap of +0.05 (80% interval −0.20 to +0.30). This forecast does not meet the GPU go/no-go rule. A revised forecast requires a written rationale and maintainer approval; otherwise do not run this request.
+pass_rule: >-
+  Pass only if at least 19/23 "as far" positives are above the target's pos_q99, at least 16/20 other-"far" controls and 12/15 other-word-after-"as" controls are at or below q99, and the target's worst-group AUROC beats the random-neuron p95 with the 80% bootstrap interval for that gap entirely above zero.
+refuted_if: >-
+  If token plumbing, batch stability, or the pipeline sanity exemplar fails, report inconclusive. Otherwise, failure of any pass criterion refutes the combined selectivity claim. Revise the explanation to a narrower cue only if the per-group results clearly support one; otherwise mark the positive side unclear. Do not rerun this same claim with these prompts.
+compute: >-
+  59 prompt rows (58 evaluation prompts plus one sanity exemplar) run twice, eight model batches at batch size 16 on one H200, reading 101 layer-39 neurons per prompt in the same forward passes; 10,000 bootstrap replicates run offline on CPU. The exact-context overlap screen is a CPU/data-only preflight.
+outputs: >-
+  Save the overlap-screen report and excluded prompt IDs, pre-screen forecast and any maintainer-approved revision, token map and positions, random seed and neuron IDs, exact model commit and atlas revision, GPU/runtime details, per-prompt activations for all 101 neurons from both batch orders, maximum activation drift relative to q99 and any hit/miss flips, each neuron's pos_q99 and hit rates for all three groups, both group AUROCs and the worst-group score, the random-neuron p95, bootstrap gap distribution and 80% interval, pipeline-check result, and final outcome. If the go/no-go fails, record the screen and no-run decision in the PR; do not publish a results file.
+by: {github: Vivian0108, method: agent, model: "GPT-6 Luna (OpenCode)"}

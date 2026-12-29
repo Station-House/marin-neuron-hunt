@@ -1,0 +1,1188 @@
+{
+  "atlas_revision": "6402b9eb747e285b2809d0c51a1b1b8bc2da27a8",
+  "prompts_sha256": "d54433103875b5433879cc28c76e3e03a55cc0022c92c011fbc20eed0cfff7cf",
+  "exemplar_count": 32,
+  "retained": {
+    "positive": 23,
+    "far_control": 20,
+    "other_as": 15
+  },
+  "cutoffs": {
+    "positive": 19,
+    "far_control": 16,
+    "other_as": 12
+  },
+  "minimum_group_size_passed": true,
+  "sanity": {
+    "target_token": "\u0120far",
+    "target_id": 3117,
+    "expected_token": "\u0120far",
+    "target_position": 743,
+    "previous_token": "\u0120as",
+    "prefix_group_check": "passed"
+  },
+  "prompts": [
+    {
+      "id": "should_fire/01",
+      "group": "should_fire",
+      "marked_text": "For now, as[[ far]] as I know, the meeting is still on.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 5,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        2520,
+        1457,
+        11,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/02",
+      "group": "should_fire",
+      "marked_text": "The shortcut seems safe, as[[ far]] as the ranger could tell.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 7,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        791,
+        38215,
+        5084,
+        6220,
+        11,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/03",
+      "group": "should_fire",
+      "marked_text": "Beyond the hills, as[[ far]] as the eye can see, the fields are flat.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 6,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        56441,
+        279,
+        35231,
+        11,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/04",
+      "group": "should_fire",
+      "marked_text": "It worked, as[[ far]] as anyone could tell.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 5,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        2181,
+        6575,
+        11,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/05",
+      "group": "should_fire",
+      "marked_text": "By then, as[[ far]] as her family knew, she was still in Portland.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 5,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        1383,
+        1243,
+        11,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/06",
+      "group": "should_fire",
+      "marked_text": "The rules apply here, as[[ far]] as the new hires are concerned.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 7,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        791,
+        5718,
+        3881,
+        1618,
+        11,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/07",
+      "group": "should_fire",
+      "marked_text": "After the loss, as[[ far]] as the coach was concerned, the season was over.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 6,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        6153,
+        279,
+        4814,
+        11,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/08",
+      "group": "should_fire",
+      "marked_text": "The repairs went fine, as[[ far]] as I could see.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 7,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        791,
+        31286,
+        4024,
+        7060,
+        11,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/09",
+      "group": "should_fire",
+      "marked_text": "The treaty negotiations were long; as[[ far]] as the treaty is concerned, both sides agreed to keep their fleets.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 8,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        791,
+        38997,
+        24345,
+        1051,
+        1317,
+        26,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/10",
+      "group": "should_fire",
+      "marked_text": "I checked the instructions; as[[ far]] as the recipe goes, the order of steps matters.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 7,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        40,
+        10273,
+        279,
+        11470,
+        26,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/11",
+      "group": "should_fire",
+      "marked_text": "Nothing went wrong, as[[ far]] as the pilot reported.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 6,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        24714,
+        4024,
+        5076,
+        11,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/12",
+      "group": "should_fire",
+      "marked_text": "Until the sale, as[[ far]] as the neighbors knew, the house was empty.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 6,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        25503,
+        279,
+        6412,
+        11,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/13",
+      "group": "should_fire",
+      "marked_text": "The budget holds, as[[ far]] as this quarter goes.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 6,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        791,
+        8199,
+        10187,
+        11,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/14",
+      "group": "should_fire",
+      "marked_text": "On paper, as[[ far]] as the students knew, the quiz was optional.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 5,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        1966,
+        5684,
+        11,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/15",
+      "group": "should_fire",
+      "marked_text": "His memory is fine, as[[ far]] as the doctors can tell.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 7,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        16366,
+        5044,
+        374,
+        7060,
+        11,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/16",
+      "group": "should_fire",
+      "marked_text": "In the end, as[[ far]] as the record shows, no one filed a complaint.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 6,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        644,
+        279,
+        842,
+        11,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/17",
+      "group": "should_fire",
+      "marked_text": "Past the lake, as[[ far]] as the map goes, the trail ends at the ridge.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 6,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        51213,
+        279,
+        22553,
+        11,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/18",
+      "group": "should_fire",
+      "marked_text": "The coastal trail runs as[[ far]] as the lighthouse before turning inland.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 6,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        791,
+        35335,
+        9025,
+        8640,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/19",
+      "group": "should_fire",
+      "marked_text": "Legally, as[[ far]] as the contract reads, the deadline is firm.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 5,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        19444,
+        750,
+        11,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/20",
+      "group": "should_fire",
+      "marked_text": "In the catalog, as[[ far]] as the archive shows, the letter survived.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 6,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        644,
+        279,
+        16808,
+        11,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/21",
+      "group": "should_fire",
+      "marked_text": "Records show that as[[ far]] back as the 1990s, the mill employed half the town.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 5,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        26962,
+        1501,
+        430,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/22",
+      "group": "should_fire",
+      "marked_text": "From here, go as[[ far]] north as the bridge, then turn inland.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 6,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        3915,
+        1618,
+        11,
+        733,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "should_fire/23",
+      "group": "should_fire",
+      "marked_text": "He read as[[ far]] into the report as the charts allowed.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 4,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        1548,
+        1373,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_far/01",
+      "group": "other_far",
+      "marked_text": "The station is [[ far]] from the harbor.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 5,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120",
+      "prefix_ids": [
+        791,
+        8216,
+        374,
+        220
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_far/02",
+      "group": "other_far",
+      "marked_text": "They hiked [[ far]] into the hills before noon.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 5,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120",
+      "prefix_ids": [
+        7009,
+        305,
+        43708,
+        220
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_far/03",
+      "group": "other_far",
+      "marked_text": "The nearest clinic is [[ far]] away in the valley.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 6,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120",
+      "prefix_ids": [
+        791,
+        24379,
+        28913,
+        374,
+        220
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_far/04",
+      "group": "other_far",
+      "marked_text": "We walked [[ far]] past the old mill.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 4,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120",
+      "prefix_ids": [
+        1687,
+        15203,
+        220
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_far/05",
+      "group": "other_far",
+      "marked_text": "Her new school is [[ far]] across town.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 6,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120",
+      "prefix_ids": [
+        21364,
+        502,
+        2978,
+        374,
+        220
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_far/06",
+      "group": "other_far",
+      "marked_text": "The echo carried [[ far]] down the canyon.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 5,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120",
+      "prefix_ids": [
+        791,
+        1722,
+        11953,
+        220
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_far/07",
+      "group": "other_far",
+      "marked_text": "The repairs have gone smoothly so[[ far]] this week.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 7,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120so",
+      "prefix_ids": [
+        791,
+        31286,
+        617,
+        8208,
+        39511,
+        779
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_far/08",
+      "group": "other_far",
+      "marked_text": "Sales are up so[[ far]] this month.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 5,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120so",
+      "prefix_ids": [
+        36518,
+        527,
+        709,
+        779
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_far/09",
+      "group": "other_far",
+      "marked_text": "The negotiations have progressed [[ far]] enough to schedule a vote.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 6,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120",
+      "prefix_ids": [
+        791,
+        24345,
+        617,
+        62916,
+        220
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_far/10",
+      "group": "other_far",
+      "marked_text": "Prices have fallen [[ far]] below last year's level.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 5,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120",
+      "prefix_ids": [
+        63818,
+        617,
+        21536,
+        220
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_far/11",
+      "group": "other_far",
+      "marked_text": "That remark went [[ far]] beyond a joke.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 5,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120",
+      "prefix_ids": [
+        4897,
+        14162,
+        4024,
+        220
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_far/12",
+      "group": "other_far",
+      "marked_text": "This is [[ far]] better than the first draft.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 4,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120",
+      "prefix_ids": [
+        2028,
+        374,
+        220
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_far/13",
+      "group": "other_far",
+      "marked_text": "Their influence spread [[ far]] and wide.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 5,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120",
+      "prefix_ids": [
+        35897,
+        10383,
+        9041,
+        220
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_far/14",
+      "group": "other_far",
+      "marked_text": "The light shone [[ far]] out to sea.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 6,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120",
+      "prefix_ids": [
+        791,
+        3177,
+        559,
+        606,
+        220
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_far/15",
+      "group": "other_far",
+      "marked_text": "The research is [[ far]]-reaching in its implications.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 5,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120",
+      "prefix_ids": [
+        791,
+        3495,
+        374,
+        220
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "interrupted_as_far/01",
+      "group": "interrupted_as_far",
+      "marked_text": "The station is, as you can see, [[ far]] from the harbor.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 11,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120",
+      "prefix_ids": [
+        791,
+        8216,
+        374,
+        11,
+        439,
+        499,
+        649,
+        1518,
+        11,
+        220
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "interrupted_as_far/02",
+      "group": "interrupted_as_far",
+      "marked_text": "The village is, as I recall, [[ far]] from the coast.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 10,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120",
+      "prefix_ids": [
+        791,
+        14458,
+        374,
+        11,
+        439,
+        358,
+        19635,
+        11,
+        220
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "interrupted_as_far/03",
+      "group": "interrupted_as_far",
+      "marked_text": "The route was, as the map confirms, [[ far]] longer than the old one.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 11,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120",
+      "prefix_ids": [
+        791,
+        6149,
+        574,
+        11,
+        439,
+        279,
+        2472,
+        43496,
+        11,
+        220
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "interrupted_as_far/04",
+      "group": "interrupted_as_far",
+      "marked_text": "They stayed, as we planned, [[ far]] from the main road.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 9,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120",
+      "prefix_ids": [
+        7009,
+        20186,
+        11,
+        439,
+        584,
+        13205,
+        11,
+        220
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "interrupted_as_far/05",
+      "group": "interrupted_as_far",
+      "marked_text": "The cabin was, as the guide mentioned, [[ far]] from the trailhead.",
+      "target_token": "\u0120far",
+      "target_id": 3117,
+      "target_position": 11,
+      "expected_token": "\u0120far",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120",
+      "prefix_ids": [
+        791,
+        13691,
+        574,
+        11,
+        439,
+        279,
+        8641,
+        9932,
+        11,
+        220
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_words_after_as/01",
+      "group": "other_words_after_as",
+      "marked_text": "The hike was as[[ long]] as the guide predicted.",
+      "target_token": "\u0120long",
+      "target_id": 1317,
+      "target_position": 5,
+      "expected_token": "\u0120long",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        791,
+        35331,
+        574,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_words_after_as/02",
+      "group": "other_words_after_as",
+      "marked_text": "The queue stretched as[[ long]] as the station platform.",
+      "target_token": "\u0120long",
+      "target_id": 1317,
+      "target_position": 5,
+      "expected_token": "\u0120long",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        791,
+        7325,
+        41398,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_words_after_as/03",
+      "group": "other_words_after_as",
+      "marked_text": "The report is almost as[[ long]] as the previous draft.",
+      "target_token": "\u0120long",
+      "target_id": 1317,
+      "target_position": 6,
+      "expected_token": "\u0120long",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        791,
+        1934,
+        374,
+        4661,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_words_after_as/04",
+      "group": "other_words_after_as",
+      "marked_text": "The wait was not as[[ long]] as the crew expected.",
+      "target_token": "\u0120long",
+      "target_id": 1317,
+      "target_position": 6,
+      "expected_token": "\u0120long",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        791,
+        3868,
+        574,
+        539,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_words_after_as/05",
+      "group": "other_words_after_as",
+      "marked_text": "The bridge is as[[ long]] as the old one, but much narrower.",
+      "target_token": "\u0120long",
+      "target_id": 1317,
+      "target_position": 5,
+      "expected_token": "\u0120long",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        791,
+        14497,
+        374,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_words_after_as/06",
+      "group": "other_words_after_as",
+      "marked_text": "The driver called as[[ soon]] as the bus left the depot.",
+      "target_token": "\u0120soon",
+      "target_id": 5246,
+      "target_position": 5,
+      "expected_token": "\u0120soon",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        791,
+        5696,
+        2663,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_words_after_as/07",
+      "group": "other_words_after_as",
+      "marked_text": "We can begin as[[ soon]] as everyone is seated.",
+      "target_token": "\u0120soon",
+      "target_id": 5246,
+      "target_position": 5,
+      "expected_token": "\u0120soon",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        1687,
+        649,
+        3240,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_words_after_as/08",
+      "group": "other_words_after_as",
+      "marked_text": "The clinic will call as[[ soon]] as the results are ready.",
+      "target_token": "\u0120soon",
+      "target_id": 5246,
+      "target_position": 6,
+      "expected_token": "\u0120soon",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        791,
+        28913,
+        690,
+        1650,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_words_after_as/09",
+      "group": "other_words_after_as",
+      "marked_text": "Repairs should finish as[[ soon]] as the spare part arrives.",
+      "target_token": "\u0120soon",
+      "target_id": 5246,
+      "target_position": 6,
+      "expected_token": "\u0120soon",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        18833,
+        4825,
+        1288,
+        6381,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_words_after_as/10",
+      "group": "other_words_after_as",
+      "marked_text": "The lights came back on as[[ soon]] as the storm passed.",
+      "target_token": "\u0120soon",
+      "target_id": 5246,
+      "target_position": 7,
+      "expected_token": "\u0120soon",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        791,
+        13001,
+        3782,
+        1203,
+        389,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_words_after_as/11",
+      "group": "other_words_after_as",
+      "marked_text": "She explains the process as[[ well]] as her supervisor does.",
+      "target_token": "\u0120well",
+      "target_id": 1664,
+      "target_position": 6,
+      "expected_token": "\u0120well",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        8100,
+        15100,
+        279,
+        1920,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_words_after_as/12",
+      "group": "other_words_after_as",
+      "marked_text": "The new phone performs as[[ well]] as the older model.",
+      "target_token": "\u0120well",
+      "target_id": 1664,
+      "target_position": 6,
+      "expected_token": "\u0120well",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        791,
+        502,
+        4641,
+        27772,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_words_after_as/13",
+      "group": "other_words_after_as",
+      "marked_text": "He writes as[[ well]] as anyone on the team.",
+      "target_token": "\u0120well",
+      "target_id": 1664,
+      "target_position": 4,
+      "expected_token": "\u0120well",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        1548,
+        14238,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_words_after_as/14",
+      "group": "other_words_after_as",
+      "marked_text": "The garden grows as[[ well]] in shade as it does in sunlight.",
+      "target_token": "\u0120well",
+      "target_id": 1664,
+      "target_position": 5,
+      "expected_token": "\u0120well",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        791,
+        13863,
+        28815,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    },
+    {
+      "id": "other_words_after_as/15",
+      "group": "other_words_after_as",
+      "marked_text": "This method works as[[ well]] under pressure as it does in practice.",
+      "target_token": "\u0120well",
+      "target_id": 1664,
+      "target_position": 5,
+      "expected_token": "\u0120well",
+      "prefix_group_check": "passed",
+      "previous_token": "\u0120as",
+      "prefix_ids": [
+        2028,
+        1749,
+        4375,
+        439
+      ],
+      "matching_exemplar_ranks": [],
+      "excluded": false
+    }
+  ]
+}

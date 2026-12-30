@@ -1,0 +1,42 @@
+neuron: L40-N25546
+data: pilot/fineweb-1m
+label: "anticipates a converse statement: 'vice versa', 'conversely'"
+positive:
+  status: explained
+  confidence: weak
+  cue_type: next-token
+  explanation: >-
+    Fires where the text is about to state the converse of what it just said, and its output favours that
+    vocabulary. Six of its ten strongest firings are the "vice" of "vice versa"; the rest are
+    "and"/"or"/"," introducing a balancing or consequential clause ("and hence", "and a wider insurer network",
+    "and that's okay"). The logit lens agrees, though it reads what the neuron outputs rather than showing what
+    it causes: the favoured tokens are "convers-" (+14.0), " vice" (+10.9), "Conversely" (+10.8), "converse"
+    (+9.0), "vice" (+8.7), "versa" (+6.3), "likewise" (+6.0).
+    The label is the next-token preference, not a condition on firing: a third of the strong firings are ordinary
+    conjunctions, so the reversal reading is a tendency rather than a rule.
+  fires_on: "'vice' in 'vice versa' (6 of the 10 strongest firings); 'and'/'or'/',' where the next clause gives the converse or a balancing consequence"
+  not_on: "not restricted to reversals: the single strongest firing (93.0) is 'and' in 'lower out-of-pocket costs and a wider insurer network', an ordinary conjunction"
+  evidence: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  verification: untested
+negative:
+  status: unclear
+  cue_type: discourse-structure
+  explanation: >-
+    Much weaker than the positive side: the minimum is -14.0 against a maximum of +93.0, and the top 0.01% of
+    negative activations reach about 5 against about 29 on the positive side. Its strongest firings sit on "other"
+    in "on the other hand" (four of the ten) and on a full stop or comma just before a contrastive pivot ("After
+    all", "The other will be captured"). That reads as a marker of the pivot to a contrasting side, but its
+    logit-lens bottom tokens ("fact", "positions", "graphs", "Capability", "Anonymous") form no coherent family, so
+    the reading is low confidence and the side may be doing no job of its own.
+  fires_on: "'other' in 'on the other hand'; sentence punctuation immediately before a contrastive pivot"
+  not_on: "untested"
+  evidence: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  verification: untested
+relation: variant
+relation_note: >-
+  Both sides mark two-sided discourse, at different points in it: the positive side anticipates the reciprocal
+  statement itself ("vice versa", "conversely"), the negative side marks the pivot to the contrasting side ("on the
+  other hand"). The positive side is an order of magnitude stronger, so if only one side has a job it is the
+  positive one.
+by:
+  - {github: PRSadmin, method: agent, model: instinct-agent}

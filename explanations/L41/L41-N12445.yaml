@@ -1,0 +1,42 @@
+neuron: L41-N12445
+data: pilot/fineweb-1m
+label: "expects list/entry vocabulary: 'listed', 'entries'"
+positive:
+  status: explained
+  confidence: weak
+  cue_type: next-token
+  explanation: >-
+    Its logit lens reads as a preference for the vocabulary of lists and records in the next token: " listed"
+    (+7.1), " entries" (+6.3), " entry" (+6.1), " listings" (+6.0), " listing" (+5.9), "listed" (+5.7), "Listed"
+    (+5.3), "Entries" (+5.2), "Entry" (+5.0), "entries" (+5.0). That is what its output favours, which says
+    what it reads out, not that it causes the behaviour: the logit lens is a correlational read, and the case
+    for the label rests on the firings below. Its strong firings sit where something is being enumerated or recorded: "one of the least exciting
+    and unusual meats on this list" (25.0 and 25.1), "his name appeared on the act incorporating" (28.4), and
+    "make sure they are on the release form" (43.5 and 40.3, its two strongest). The label is a preference over
+    the next token, not a condition on firing: several strong firings are on ordinary function words ("yet",
+    "now", "off") with no list nearby, so this side is explained only at weak confidence.
+  fires_on: "points where an item is about to be named in a list or a record (a form, a list of foods, a name on a legal act); the next-token distribution favours 'listed', 'entries', 'entry' and 'listing' at the top"
+  not_on: "not only list contexts: strong firings also occur on 'yet', 'now' and 'off' with no enumeration nearby, so the firing set is broader than the next-token preference"
+  evidence: [0, 1, 3, 4, 6, 7, 8, 9]
+  verification: untested
+negative:
+  status: unclear
+  cue_type: mixed
+  explanation: >-
+    Weak (minimum -7.9 against a maximum of +43.5) and heterogeneous. Its strongest firings are "it" before
+    "into a stock hub", "lined" before "up right behind it", "like" before "a copy of the shopping list", "not"
+    before "work with other commands", and "is" before "finite". What they share is a position, a short word
+    just before a phrase, not a part of speech: "lined" is a verb and "is" a copula, but "it", "like" and "not"
+    are not, so the pattern named below holds for two of the five and the side is better described as mixed.
+    Its logit-lens bottom tokens ("ellas", "hind", "Frame", "pe", ".Role", "ocy") form no coherent family, so
+    this side may be doing no job of its own.
+  fires_on: "short words immediately before a phrase: a verb or copula in 'lined up' and 'is finite', but also a pronoun in 'it into' and function words in 'not ...' and 'like ...'"
+  not_on: "not a part-of-speech pattern: three of its five strongest firings ('it', 'like', 'not') are neither verbs nor copulas, so this is a positional tendency at best and is untested as a rule"
+  evidence: [0, 1, 2, 3, 6, 7, 8, 9]
+  verification: untested
+relation: none
+relation_note: >-
+  The two sides do not look related: the positive side is a next-token preference for list and entry words, and
+  the negative side is a weak, mixed pattern around verbs and copulas with no coherent promoted family.
+by:
+  - {github: PRSadmin, method: agent, model: instinct-agent}

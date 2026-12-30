@@ -6,9 +6,12 @@ positive:
   confidence: weak
   cue_type: next-token
   explanation: >-
-    Strong positive values are enriched on stems just before a separate s or es token,
-    including plural nouns and third-person singular verbs. The association could reflect
-    spelling or predictability rather than grammatical agreement.
+    In the discovery data, strong positive activations sometimes precede a separate
+    s or es token. The contrast test refuted the prediction that grammatical cues
+    would increase activation by the required amount. Although 20 of 24 pairs
+    showed the predicted direction, the mean gap was 3.061198, below the required
+    3.160467. The role of grammatical agreement remains unclear.
+    See https://github.com/Station-House/marin-neuron-hunt/pull/338
   fires_on: >-
     In 15 of the top 32 positive examples the next token is s or es, including
     surpass + es and pouch + es. Those are also the top two positive logit-lens tokens.
@@ -17,7 +20,7 @@ positive:
     285 positions before s or es fall below the 10M positive q99.9 cutoff under
     the sparse bound. Conversely, the strongest 10M example is singular pouch.
   evidence: [1, 2, 4, 7, 8, 10, 15, 16, 20, 21, 22, 26, 27, 29, 30]
-  verification: untested
+  verification: refuted
 negative:
   status: unclear
   cue_type: mixed

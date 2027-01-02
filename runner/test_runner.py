@@ -3,13 +3,15 @@
 import json
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 import numpy as np
 import torch
 import yaml
 from jsonschema import Draft202012Validator
 
-from runner import experiments, pick, report
+from runner import experiments, pages, pick, report
+from runner.clean_check import independent_logprobs
 from runner.model import Marin, Row, Stats
 from runner.prompts import PromptError, check, encode, load_tokenizer
 
@@ -235,6 +237,73 @@ class TestPassRules(unittest.TestCase):
         self.assertEqual(schema["properties"]["baseline_effects"],
                          {"type": "array", "items": {"type": "number"}})
         self.assertEqual(list(Draft202012Validator(schema).iter_errors(saved)), [])
+
+
+class TestCleanCheck(unittest.TestCase):
+    def test_cpu_forward(self):
+        model = tiny_model()
+        m = Marin(model, FakeTok(), None)
+        rows = [Row([0, 4, 3, 2], 2), Row([0, 6], 1)] * 9
+        batch = rows + [Row([0, 2, 4, 5, 3], 1, [(0, 1, 9.)])] * 14
+        _, lp, _ = m.run(batch, reads=[(0, 1)], tokens=[3, 6])
+        self.assertFalse(any(layer.mlp.down_proj._forward_pre_hooks for layer in m.layers))
+        actual = independent_logprobs(m, batch, len(rows), [3, 6])
+        np.testing.assert_allclose(actual, lp[:len(rows)], atol=1e-6, rtol=0)
+
+    def test_steering_with_real_hooks(self):
+        from runner.prompts import Encoded
+
+        m = Marin(tiny_model(), FakeTok(), lambda *_: {"scale_abs_p999": 1.0})
+        req = dict(neuron="L1-N7", side="+", k=2, prompts=[PROMPT] * 5, expect_up=[" vice"])
+        enc = Encoded(PROMPT, [0, 4, 3, 2], 2, "mat")
+        with patch.object(experiments, "BASELINE_N", 4), patch.object(experiments, "encode", return_value=enc), \
+                patch.object(experiments, "single_token", return_value=3):
+            res = experiments.steering(m, req, "L1-N7-001", verify_clean=True)
+        self.assertLessEqual(res["summary"]["audit_max_error"], 1e-6)
+        self.assertFalse(res["summary"]["audit_review"])
+        for row in res["per_prompt"]:
+            self.assertAlmostEqual(row["effect"], row["steered_logprob"][0] - row["clean_logprob"][0])
+
+    def run_case(self, drift, gain=0.102, down=False):
+        req = dict(type="steering", neuron="L3-N7", side="+", prompts=[PROMPT] * 10,
+                   expect_up=[" vice"], expect_down=[" cat"] if down else [])
+        lp = np.full((1020, 2 if down else 1), -3.)
+        lp[10:20, 0] += gain
+        ref = lp[:10].copy()
+        ref[:, 0] += drift
+        args = (FakeMarin(lps=lp), req, "L3-N7-001")
+        with patch("runner.clean_check.independent_logprobs") as check_clean:
+            original = experiments.steering(*args)
+            check_clean.assert_not_called()
+        self.assertNotIn("audit_review", original["summary"])
+        self.assertNotIn("clean_logprob", original["per_prompt"][0])
+        with patch("runner.clean_check.independent_logprobs", return_value=ref):
+            res = experiments.steering(*args, verify_clean=True, minimum_effect=0.10)
+        self.assertEqual(res["outcome"], original["outcome"])
+        self.assertEqual(res["baseline_neurons"], original["baseline_neurons"])
+        self.assertEqual(res["summary"]["effect"], original["summary"]["effect"])
+        return req, res
+
+    def test_review(self):
+        for drift, gain, change, review in [(0., .102, False, False), (.005, .102, True, True),
+                                            (.005, .003, True, True), (.02, .2, False, True)]:
+            s = self.run_case(drift, gain)[1]["summary"]
+            self.assertEqual(s["audit_verdict_changed"], change)
+            self.assertEqual(s["audit_review"], review)
+            self.assertAlmostEqual(s["audit_baseline_p95"], -drift)
+
+    def test_invalid(self):
+        with self.assertRaises(ValueError):
+            self.run_case(float("nan"))
+
+    def test_report(self):
+        req, res = self.run_case(0., down=True)
+        rec = report.record(dict(id="L3-N7-001", request=req, commit="test"), res, "test", "2026-12-26", "cpu")
+        restored = yaml.safe_load(report.dump(rec))
+        Draft202012Validator(json.loads((ROOT / "schema/result.schema.json").read_text())).validate(restored)
+        self.assertEqual(restored["per_prompt"][0]["clean_logprob"], [-3., -3.])
+        self.assertIn("audit", pages.render(restored, req))
+        self.assertIn("audit", report.comment(restored))
 
 
 class TestPrompts(unittest.TestCase):

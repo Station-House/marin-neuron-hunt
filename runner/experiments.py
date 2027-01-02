@@ -88,7 +88,14 @@ def contrast(m, req, request_id):
     return result("confirmed" if ok else "refuted", summary, per, atlas_stats=stats)
 
 
-def steering(m, req, request_id):
+def steering(m, req, request_id, *, verify_clean=False, minimum_effect=None):
+    """Set verify_clean=True in Python to repeat clean batches without runner hooks.
+
+    Flag any token discrepancy above 0.01 nats or a changed pass decision, optionally
+    including a study-specific minimum_effect. The official outcome uses the original clean rows.
+    """
+    if minimum_effect is not None and (not verify_clean or not np.isfinite(minimum_effect)):
+        raise ValueError("minimum_effect requires verify_clean and a finite value")
     layer, neuron = parse_neuron(req["neuron"])
     sign = side_sign(req["side"])
     k = float(req.get("k", DEFAULT_K))
@@ -112,16 +119,40 @@ def steering(m, req, request_id):
     acts, lps, _ = m.run(rows, reads=[(layer, neuron)], tokens=tokens)
     p = len(enc)
     clean = lps[:p]
-    target_e = effect(lps[p:2 * p], clean)
-    base = np.array([effect(lps[(2 + i) * p:(3 + i) * p], clean).mean() for i in range(len(baseline))])
-    p95 = float(np.quantile(base, 0.95))
-    score = float(target_e.mean())
+
+    def score_against(reference):
+        gains = effect(lps[p:2 * p], reference)
+        controls = [effect(lps[(2 + i) * p:(3 + i) * p], reference).mean() for i in range(len(baseline))]
+        score = float(gains.mean())
+        p95 = float(np.quantile(controls, 0.95))
+        return gains, np.asarray(controls), score, p95, score > 0 and score > p95
+
+    target_e, base, score, p95, ok = score_against(clean)
     per = [dict(prompt=e.text, token=e.token, act=float(a), effect=float(x))
            for e, a, x in zip(enc, acts[:p, 0], target_e)]
-    ok = score > 0 and score > p95
     summary = dict(k=k, set_to=sign * k * m.stats(layer, neuron)["scale_abs_p999"], effect=score,
                    baseline_p95=p95, baseline_mean=float(base.mean()), baseline_n=len(baseline),
                    effect_percentile=float(np.mean(base < score)))
+    if verify_clean:
+        from runner.clean_check import independent_logprobs
+
+        reference = independent_logprobs(m, rows, p, tokens)
+        if reference.shape != clean.shape or not all(np.isfinite(x).all() for x in (reference, lps)):
+            raise ValueError("Invalid steering log probabilities")
+        errors = np.abs(reference - clean)
+        gains, _, alt_score, alt_p95, alt_ok = score_against(reference)
+        changed = ok != alt_ok
+        if minimum_effect is not None:
+            changed |= (ok and score >= minimum_effect) != (alt_ok and alt_score >= minimum_effect)
+            summary["audit_minimum_effect"] = minimum_effect
+        summary.update(audit_token_ids=tokens, audit_max_error=float(errors.max()),
+                       audit_effect=alt_score, audit_baseline_p95=alt_p95,
+                       audit_verdict_changed=changed, audit_review=changed or bool(errors.max() > 0.01))
+        for i, row in enumerate(per):
+            # Token order is expect_up followed by expect_down, including for a single token.
+            row.update(clean_logprob=clean[i].tolist(), steered_logprob=lps[p + i].tolist(),
+                       hook_free_logprob=reference[i].tolist(), audit_error=float(errors[i].max()),
+                       audit_effect=float(gains[i]))
     return result("confirmed" if ok else "refuted", summary, per, baseline_neurons=baseline)
 
 
